@@ -1,0 +1,2976 @@
+{
+  "subject": "Applied Electricity / Electronics",
+  "total_questions": 350,
+  "questions": [
+    {
+      "id": "ELEC0001",
+      "subject": "Applied Electricity",
+      "topic": "Ohm's Law",
+      "question": "If the current in a circuit is 2A and the resistance is 5Ω, what is the voltage across the resistor?",
+      "options": {
+        "A": "10V",
+        "B": "7V",
+        "C": "2.5V",
+        "D": "0.4V"
+      },
+      "correct_option": "A",
+      "explanation": "Ohm's Law states V = I × R. So, V = 2 × 5 = 10V.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0002",
+      "subject": "Applied Electricity",
+      "topic": "Ohm's Law",
+      "question": "A 12V battery is connected across a resistor of 4Ω. What is the current through the resistor?",
+      "options": {
+        "A": "3A",
+        "B": "48A",
+        "C": "0.33A",
+        "D": "16A"
+      },
+      "correct_option": "A",
+      "explanation": "Using Ohm’s Law I = V ÷ R = 12 ÷ 4 = 3A.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0003",
+      "subject": "Applied Electricity",
+      "topic": "Resistance",
+      "question": "Two resistors 6Ω and 3Ω are connected in series. What is the total resistance?",
+      "options": {
+        "A": "2Ω",
+        "B": "9Ω",
+        "C": "1.5Ω",
+        "D": "18Ω"
+      },
+      "correct_option": "B",
+      "explanation": "In series, resistances add: R_total = 6 + 3 = 9Ω.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0004",
+      "subject": "Applied Electricity",
+      "topic": "Resistance",
+      "question": "Two resistors 6Ω and 3Ω are connected in parallel. What is the total resistance?",
+      "options": {
+        "A": "9Ω",
+        "B": "2Ω",
+        "C": "18Ω",
+        "D": "1Ω"
+      },
+      "correct_option": "B",
+      "explanation": "In parallel: 1/R_total = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 → R_total = 2Ω.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0005",
+      "subject": "Applied Electricity",
+      "topic": "Power",
+      "question": "If a current of 5A flows through a resistor of 8Ω, what is the power dissipated?",
+      "options": {
+        "A": "200W",
+        "B": "40W",
+        "C": "20W",
+        "D": "400W"
+      },
+      "correct_option": "A",
+      "explanation": "Power P = I² × R = 5² × 8 = 25 × 8 = 200W.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0006",
+      "subject": "Applied Electricity",
+      "topic": "Power",
+      "question": "A device consumes 60W when connected to 12V. What is the current drawn?",
+      "options": {
+        "A": "5A",
+        "B": "0.2A",
+        "C": "720A",
+        "D": "12A"
+      },
+      "correct_option": "A",
+      "explanation": "P = V × I → I = P ÷ V = 60 ÷ 12 = 5A.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0007",
+      "subject": "Applied Electricity",
+      "topic": "Series Circuits",
+      "question": "In a series circuit, the current is:",
+      "options": {
+        "A": "The same through all components",
+        "B": "Different in each component",
+        "C": "Zero",
+        "D": "Equal to voltage"
+      },
+      "correct_option": "A",
+      "explanation": "Current in a series circuit is the same at all points because there is only one path.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0008",
+      "subject": "Applied Electricity",
+      "topic": "Series Circuits",
+      "question": "The total voltage in a series circuit is:",
+      "options": {
+        "A": "The same as individual voltage",
+        "B": "Sum of voltage drops across components",
+        "C": "Zero",
+        "D": "Double the current"
+      },
+      "correct_option": "B",
+      "explanation": "Voltage in series splits across components: V_total = V1 + V2 + V3 ...",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0009",
+      "subject": "Applied Electricity",
+      "topic": "Parallel Circuits",
+      "question": "In a parallel circuit, the voltage across each resistor is:",
+      "options": {
+        "A": "The same as the supply voltage",
+        "B": "Different for each resistor",
+        "C": "Zero",
+        "D": "Depends on current"
+      },
+      "correct_option": "A",
+      "explanation": "All resistors in parallel have the same voltage as the source.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0010",
+      "subject": "Applied Electricity",
+      "topic": "Parallel Circuits",
+      "question": "Total current in a parallel circuit is:",
+      "options": {
+        "A": "Sum of branch currents",
+        "B": "Same as each branch",
+        "C": "Zero",
+        "D": "Equal to resistance"
+      },
+      "correct_option": "A",
+      "explanation": "Current divides across parallel branches and the total is the sum of branch currents.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0011",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Energy",
+      "question": "How much energy is used by a 60W lamp in 2 hours?",
+      "options": {
+        "A": "120Wh",
+        "B": "30Wh",
+        "C": "60Wh",
+        "D": "180Wh"
+      },
+      "correct_option": "A",
+      "explanation": "Energy E = Power × Time = 60 × 2 = 120Wh.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0012",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Energy",
+      "question": "A heater rated 2kW operates for 3 hours. How much energy is consumed?",
+      "options": {
+        "A": "6kWh",
+        "B": "0.67kWh",
+        "C": "5kWh",
+        "D": "2kWh"
+      },
+      "correct_option": "A",
+      "explanation": "Energy = Power × Time = 2 × 3 = 6kWh.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0013",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Efficiency",
+      "question": "If a device consumes 200J and does 150J of useful work, efficiency is:",
+      "options": {
+        "A": "75%",
+        "B": "125%",
+        "C": "50%",
+        "D": "100%"
+      },
+      "correct_option": "A",
+      "explanation": "Efficiency = (Useful energy ÷ Total energy) × 100 = (150 ÷ 200) ×100 = 75%.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0014",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Safety",
+      "question": "What is the purpose of an earth wire in electrical systems?",
+      "options": {
+        "A": "Carry current to appliances",
+        "B": "Prevent electric shocks",
+        "C": "Increase voltage",
+        "D": "Reduce current"
+      },
+      "correct_option": "B",
+      "explanation": "The earth wire provides a safe path for fault current to prevent electric shocks.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0015",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Safety",
+      "question": "A fuse protects electrical circuits by:",
+      "options": {
+        "A": "Allowing excess current",
+        "B": "Melting when current is too high",
+        "C": "Increasing voltage",
+        "D": "Reducing resistance"
+      },
+      "correct_option": "B",
+      "explanation": "A fuse melts when the current exceeds safe limits, breaking the circuit and preventing damage.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0016",
+      "subject": "Applied Electricity",
+      "topic": "AC/DC",
+      "question": "Which of the following is a direct current source?",
+      "options": {
+        "A": "Battery",
+        "B": "Mains supply",
+        "C": "Transformer",
+        "D": "Generator"
+      },
+      "correct_option": "A",
+      "explanation": "A battery produces DC where current flows in one direction.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0017",
+      "subject": "Applied Electricity",
+      "topic": "AC/DC",
+      "question": "Which of the following is alternating current?",
+      "options": {
+        "A": "Cell",
+        "B": "Dry battery",
+        "C": "Mains supply",
+        "D": "Solar cell"
+      },
+      "correct_option": "C",
+      "explanation": "Mains electricity is AC because the current changes direction periodically.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0018",
+      "subject": "Applied Electricity",
+      "topic": "Transformers",
+      "question": "A step-up transformer increases:",
+      "options": {
+        "A": "Voltage",
+        "B": "Current",
+        "C": "Power",
+        "D": "Resistance"
+      },
+      "correct_option": "A",
+      "explanation": "A step-up transformer increases voltage while reducing current to conserve power.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0019",
+      "subject": "Applied Electricity",
+      "topic": "Transformers",
+      "question": "A step-down transformer is used to:",
+      "options": {
+        "A": "Increase voltage",
+        "B": "Decrease voltage",
+        "C": "Increase current",
+        "D": "Store energy"
+      },
+      "correct_option": "B",
+      "explanation": "Step-down transformers reduce voltage for safe use in homes.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0020",
+      "subject": "Applied Electricity",
+      "topic": "Conductors and Insulators",
+      "question": "Which of the following is a good conductor of electricity?",
+      "options": {
+        "A": "Copper",
+        "B": "Plastic",
+        "C": "Rubber",
+        "D": "Glass"
+      },
+      "correct_option": "A",
+      "explanation": "Copper has low resistance and allows easy flow of electric current.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0021",
+      "subject": "Applied Electricity",
+      "topic": "Conductors and Insulators",
+      "question": "Which of the following is an insulator?",
+      "options": {
+        "A": "Aluminium",
+        "B": "Iron",
+        "C": "Rubber",
+        "D": "Silver"
+      },
+      "correct_option": "C",
+      "explanation": "Rubber prevents the flow of electricity and is used to insulate wires.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0022",
+      "subject": "Applied Electricity",
+      "topic": "Series Circuits",
+      "question": "If one resistor in a series circuit breaks, the current in the circuit:",
+      "options": {
+        "A": "Increases",
+        "B": "Remains the same",
+        "C": "Becomes zero",
+        "D": "Decreases slightly"
+      },
+      "correct_option": "C",
+      "explanation": "In series circuits, all components are in one path, so if one breaks, the entire current stops.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0023",
+      "subject": "Applied Electricity",
+      "topic": "Parallel Circuits",
+      "question": "If one branch in a parallel circuit breaks, the current in other branches:",
+      "options": {
+        "A": "Stops",
+        "B": "Increases",
+        "C": "Remains the same",
+        "D": "Reduces to half"
+      },
+      "correct_option": "C",
+      "explanation": "Parallel branches have independent paths, so other branches continue to carry current.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0024",
+      "subject": "Applied Electricity",
+      "topic": "Current",
+      "question": "Which instrument is used to measure electric current?",
+      "options": {
+        "A": "Voltmeter",
+        "B": "Ammeter",
+        "C": "Ohmmeter",
+        "D": "Wattmeter"
+      },
+      "correct_option": "B",
+      "explanation": "An ammeter measures the current flowing through a circuit.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0025",
+      "subject": "Applied Electricity",
+      "topic": "Voltage",
+      "question": "Which instrument is used to measure voltage across two points?",
+      "options": {
+        "A": "Voltmeter",
+        "B": "Ammeter",
+        "C": "Ohmmeter",
+        "D": "Galvanometer"
+      },
+      "correct_option": "A",
+      "explanation": "A voltmeter is connected in parallel to measure the potential difference between two points.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0026",
+      "subject": "Applied Electricity",
+      "topic": "Resistance",
+      "question": "Which of the following affects the resistance of a wire?",
+      "options": {
+        "A": "Length of wire",
+        "B": "Cross-sectional area",
+        "C": "Material of the wire",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Resistance increases with length, decreases with cross-section, and depends on material.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0027",
+      "subject": "Applied Electricity",
+      "topic": "Ohm's Law",
+      "question": "A 9Ω resistor has a voltage drop of 27V. What is the current?",
+      "options": {
+        "A": "3A",
+        "B": "27A",
+        "C": "0.33A",
+        "D": "9A"
+      },
+      "correct_option": "A",
+      "explanation": "I = V ÷ R = 27 ÷ 9 = 3A.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0028",
+      "subject": "Applied Electricity",
+      "topic": "Power",
+      "question": "If a 12V circuit draws 4A, the power is:",
+      "options": {
+        "A": "48W",
+        "B": "3W",
+        "C": "16W",
+        "D": "28W"
+      },
+      "correct_option": "A",
+      "explanation": "P = V × I = 12 × 4 = 48W.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0029",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Safety",
+      "question": "Circuit breakers protect electrical circuits by:",
+      "options": {
+        "A": "Melting wire",
+        "B": "Automatically breaking the circuit",
+        "C": "Increasing current",
+        "D": "Decreasing voltage"
+      },
+      "correct_option": "B",
+      "explanation": "Circuit breakers automatically disconnect circuits during overloads to prevent damage.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0030",
+      "subject": "Applied Electricity",
+      "topic": "Transformers",
+      "question": "The primary purpose of a transformer is to:",
+      "options": {
+        "A": "Convert AC to DC",
+        "B": "Change voltage level",
+        "C": "Store electricity",
+        "D": "Increase resistance"
+      },
+      "correct_option": "B",
+      "explanation": "Transformers are used to step up or step down AC voltages.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0031",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Energy",
+      "question": "How many joules of energy are used by a 100W bulb in 30 seconds?",
+      "options": {
+        "A": "3000J",
+        "B": "30J",
+        "C": "3J",
+        "D": "300J"
+      },
+      "correct_option": "A",
+      "explanation": "Energy E = Power × Time = 100 × 30 = 3000J.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0032",
+      "subject": "Applied Electricity",
+      "topic": "Series and Parallel Circuits",
+      "question": "In a series circuit, adding more resistors:",
+      "options": {
+        "A": "Decreases total resistance",
+        "B": "Increases total resistance",
+        "C": "Has no effect",
+        "D": "Increases voltage across each resistor"
+      },
+      "correct_option": "B",
+      "explanation": "Resistances in series add up, increasing total resistance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0033",
+      "subject": "Applied Electricity",
+      "topic": "Series and Parallel Circuits",
+      "question": "Adding more resistors in parallel:",
+      "options": {
+        "A": "Increases total resistance",
+        "B": "Decreases total resistance",
+        "C": "No effect",
+        "D": "Decreases voltage"
+      },
+      "correct_option": "B",
+      "explanation": "Total resistance in parallel decreases because additional paths allow more current to flow.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0034",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Instruments",
+      "question": "Which device is used to measure electrical resistance?",
+      "options": {
+        "A": "Ammeter",
+        "B": "Voltmeter",
+        "C": "Ohmmeter",
+        "D": "Wattmeter"
+      },
+      "correct_option": "C",
+      "explanation": "An ohmmeter measures the resistance of a component or circuit.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0035",
+      "subject": "Applied Electricity",
+      "topic": "AC Circuits",
+      "question": "The frequency of mains electricity in Nigeria is:",
+      "options": {
+        "A": "50Hz",
+        "B": "60Hz",
+        "C": "100Hz",
+        "D": "25Hz"
+      },
+      "correct_option": "A",
+      "explanation": "Nigeria uses AC mains electricity at 50Hz.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0036",
+      "subject": "Applied Electricity",
+      "topic": "Capacitors",
+      "question": "A capacitor stores:",
+      "options": {
+        "A": "Current",
+        "B": "Voltage",
+        "C": "Electric charge",
+        "D": "Resistance"
+      },
+      "correct_option": "C",
+      "explanation": "Capacitors store energy in the form of electric charge.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0037",
+      "subject": "Applied Electricity",
+      "topic": "Inductors",
+      "question": "An inductor resists changes in:",
+      "options": {
+        "A": "Current",
+        "B": "Voltage",
+        "C": "Resistance",
+        "D": "Power"
+      },
+      "correct_option": "A",
+      "explanation": "Inductors oppose changes in current due to their property of self-induction.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0038",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Safety",
+      "question": "Double insulation in electrical appliances is used to:",
+      "options": {
+        "A": "Increase current",
+        "B": "Provide additional protection against electric shock",
+        "C": "Reduce resistance",
+        "D": "Store energy"
+      },
+      "correct_option": "B",
+      "explanation": "Double insulation ensures that live parts cannot touch the user, improving safety.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0039",
+      "subject": "Applied Electricity",
+      "topic": "Power Factor",
+      "question": "Power factor is defined as the ratio of:",
+      "options": {
+        "A": "Apparent power to real power",
+        "B": "Real power to apparent power",
+        "C": "Voltage to current",
+        "D": "Current to resistance"
+      },
+      "correct_option": "B",
+      "explanation": "Power factor = Real Power ÷ Apparent Power, indicating efficiency of AC circuits.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0040",
+      "subject": "Applied Electricity",
+      "topic": "Energy Loss",
+      "question": "Energy is lost in transmission lines mainly due to:",
+      "options": {
+        "A": "Resistance of wires",
+        "B": "Voltage",
+        "C": "Frequency",
+        "D": "Current direction"
+      },
+      "correct_option": "A",
+      "explanation": "Resistive heating in wires (I²R losses) causes energy loss during transmission.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0041",
+      "subject": "Applied Electricity",
+      "topic": "AC/DC",
+      "question": "Which device converts AC to DC?",
+      "options": {
+        "A": "Transformer",
+        "B": "Rectifier",
+        "C": "Generator",
+        "D": "Inverter"
+      },
+      "correct_option": "B",
+      "explanation": "A rectifier converts alternating current (AC) to direct current (DC).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0042",
+      "subject": "Applied Electricity",
+      "topic": "Generators",
+      "question": "A generator converts:",
+      "options": {
+        "A": "Mechanical energy to electrical energy",
+        "B": "Electrical energy to mechanical energy",
+        "C": "Heat to mechanical energy",
+        "D": "Solar energy to heat energy"
+      },
+      "correct_option": "A",
+      "explanation": "Generators produce electricity from mechanical motion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0043",
+      "subject": "Applied Electricity",
+      "topic": "Motors",
+      "question": "An electric motor converts:",
+      "options": {
+        "A": "Mechanical to electrical energy",
+        "B": "Electrical to mechanical energy",
+        "C": "AC to DC",
+        "D": "Heat to electrical energy"
+      },
+      "correct_option": "B",
+      "explanation": "Motors convert electrical energy into mechanical motion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0044",
+      "subject": "Applied Electricity",
+      "topic": "Circuit Components",
+      "question": "A resistor is used to:",
+      "options": {
+        "A": "Store energy",
+        "B": "Limit current",
+        "C": "Increase voltage",
+        "D": "Convert AC to DC"
+      },
+      "correct_option": "B",
+      "explanation": "Resistors limit the flow of current in a circuit.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0045",
+      "subject": "Applied Electricity",
+      "topic": "Circuit Components",
+      "question": "A diode allows current to flow:",
+      "options": {
+        "A": "In both directions",
+        "B": "In one direction only",
+        "C": "Only AC",
+        "D": "Only DC"
+      },
+      "correct_option": "B",
+      "explanation": "Diodes are unidirectional devices allowing current in one direction.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0046",
+      "subject": "Applied Electricity",
+      "topic": "Switches",
+      "question": "A single-pole switch is used to:",
+      "options": {
+        "A": "Control one circuit",
+        "B": "Control two circuits",
+        "C": "Convert AC to DC",
+        "D": "Store electricity"
+      },
+      "correct_option": "A",
+      "explanation": "A single-pole switch interrupts or closes a single circuit.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0047",
+      "subject": "Applied Electricity",
+      "topic": "Fuses",
+      "question": "The rating of a fuse indicates:",
+      "options": {
+        "A": "Voltage it can handle",
+        "B": "Maximum current it allows",
+        "C": "Resistance",
+        "D": "Power"
+      },
+      "correct_option": "B",
+      "explanation": "Fuse rating specifies the maximum current before it melts to protect the circuit.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0048",
+      "subject": "Applied Electricity",
+      "topic": "Insulators",
+      "question": "Which of the following materials is commonly used to insulate wires?",
+      "options": {
+        "A": "Copper",
+        "B": "Plastic",
+        "C": "Aluminium",
+        "D": "Iron"
+      },
+      "correct_option": "B",
+      "explanation": "Plastic is used as insulation because it does not conduct electricity.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0049",
+      "subject": "Applied Electricity",
+      "topic": "Electric Current",
+      "question": "The unit of electric current is:",
+      "options": {
+        "A": "Volt",
+        "B": "Ampere",
+        "C": "Ohm",
+        "D": "Watt"
+      },
+      "correct_option": "B",
+      "explanation": "Current is measured in amperes (A).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0050",
+      "subject": "Applied Electricity",
+      "topic": "Voltage",
+      "question": "The unit of potential difference is:",
+      "options": {
+        "A": "Ampere",
+        "B": "Volt",
+        "C": "Ohm",
+        "D": "Watt"
+      },
+      "correct_option": "B",
+      "explanation": "Voltage or potential difference is measured in volts (V).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0051",
+      "subject": "Applied Electricity",
+      "topic": "Ohm's Law",
+      "question": "A 24V supply is connected across a 12Ω resistor. Find the current.",
+      "options": {
+        "A": "2A",
+        "B": "0.5A",
+        "C": "12A",
+        "D": "24A"
+      },
+      "correct_option": "A",
+      "explanation": "I = V ÷ R = 24 ÷ 12 = 2A.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0052",
+      "subject": "Applied Electricity",
+      "topic": "Resistance",
+      "question": "A wire has a resistance of 10Ω. If current of 3A flows through it, find the voltage.",
+      "options": {
+        "A": "30V",
+        "B": "3V",
+        "C": "13V",
+        "D": "0.33V"
+      },
+      "correct_option": "A",
+      "explanation": "V = I × R = 3 × 10 = 30V.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0053",
+      "subject": "Applied Electricity",
+      "topic": "Series Circuits",
+      "question": "Three resistors of 2Ω, 3Ω, and 5Ω are in series. Total resistance is:",
+      "options": {
+        "A": "10Ω",
+        "B": "1Ω",
+        "C": "0.33Ω",
+        "D": "5Ω"
+      },
+      "correct_option": "A",
+      "explanation": "R_total = 2 + 3 + 5 = 10Ω.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0054",
+      "subject": "Applied Electricity",
+      "topic": "Parallel Circuits",
+      "question": "Two resistors 6Ω and 3Ω are in parallel. Total resistance is:",
+      "options": {
+        "A": "2Ω",
+        "B": "9Ω",
+        "C": "1.5Ω",
+        "D": "18Ω"
+      },
+      "correct_option": "A",
+      "explanation": "1/R_total = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 → R_total = 2Ω.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0055",
+      "subject": "Applied Electricity",
+      "topic": "Power",
+      "question": "A device draws 6A from a 12V supply. Power consumed is:",
+      "options": {
+        "A": "72W",
+        "B": "18W",
+        "C": "2W",
+        "D": "6W"
+      },
+      "correct_option": "A",
+      "explanation": "P = V × I = 12 × 6 = 72W.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0056",
+      "subject": "Applied Electricity",
+      "topic": "Energy",
+      "question": "A 150W bulb is switched on for 4 hours. Energy used is:",
+      "options": {
+        "A": "600Wh",
+        "B": "150Wh",
+        "C": "37.5Wh",
+        "D": "750Wh"
+      },
+      "correct_option": "A",
+      "explanation": "Energy = Power × Time = 150 × 4 = 600Wh.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0057",
+      "subject": "Applied Electricity",
+      "topic": "Voltage and Current",
+      "question": "If a 10Ω resistor has 50V across it, find the current.",
+      "options": {
+        "A": "5A",
+        "B": "0.2A",
+        "C": "60A",
+        "D": "10A"
+      },
+      "correct_option": "A",
+      "explanation": "I = V ÷ R = 50 ÷ 10 = 5A.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0058",
+      "subject": "Applied Electricity",
+      "topic": "Circuit Safety",
+      "question": "What is the function of an earth wire?",
+      "options": {
+        "A": "Carry current to devices",
+        "B": "Prevent shock",
+        "C": "Increase voltage",
+        "D": "Reduce current"
+      },
+      "correct_option": "B",
+      "explanation": "The earth wire protects users by providing a safe path for fault currents.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0059",
+      "subject": "Applied Electricity",
+      "topic": "Fuses",
+      "question": "A 5A fuse will blow if:",
+      "options": {
+        "A": "Current exceeds 5A",
+        "B": "Current is less than 5A",
+        "C": "Voltage exceeds 5V",
+        "D": "Power exceeds 5W"
+      },
+      "correct_option": "A",
+      "explanation": "The fuse melts if the current exceeds its rated value.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0060",
+      "subject": "Applied Electricity",
+      "topic": "AC Circuits",
+      "question": "In AC, the current direction:",
+      "options": {
+        "A": "Remains constant",
+        "B": "Changes periodically",
+        "C": "Stops after one cycle",
+        "D": "Depends on resistance"
+      },
+      "correct_option": "B",
+      "explanation": "Alternating current changes direction periodically according to the supply frequency.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0061",
+      "subject": "Applied Electricity",
+      "topic": "AC/DC",
+      "question": "DC differs from AC because:",
+      "options": {
+        "A": "Current direction is constant",
+        "B": "Voltage fluctuates",
+        "C": "It cannot power devices",
+        "D": "Frequency is 50Hz"
+      },
+      "correct_option": "A",
+      "explanation": "DC flows in one direction only, unlike AC.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0062",
+      "subject": "Applied Electricity",
+      "topic": "Transformers",
+      "question": "A step-up transformer decreases:",
+      "options": {
+        "A": "Voltage",
+        "B": "Current",
+        "C": "Power",
+        "D": "Resistance"
+      },
+      "correct_option": "B",
+      "explanation": "Step-up transformers increase voltage but decrease current, keeping power approximately constant.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0063",
+      "subject": "Applied Electricity",
+      "topic": "Transformers",
+      "question": "Which device changes voltage for distribution?",
+      "options": {
+        "A": "Resistor",
+        "B": "Transformer",
+        "C": "Capacitor",
+        "D": "Inductor"
+      },
+      "correct_option": "B",
+      "explanation": "Transformers adjust voltage for efficient power distribution.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0064",
+      "subject": "Applied Electricity",
+      "topic": "Electric Motors",
+      "question": "Electric motors convert:",
+      "options": {
+        "A": "Electrical to mechanical energy",
+        "B": "Mechanical to electrical energy",
+        "C": "AC to DC",
+        "D": "Heat to electricity"
+      },
+      "correct_option": "A",
+      "explanation": "Motors produce motion from electrical energy.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0065",
+      "subject": "Applied Electricity",
+      "topic": "Electric Generators",
+      "question": "Generators convert:",
+      "options": {
+        "A": "Mechanical to electrical energy",
+        "B": "Electrical to mechanical energy",
+        "C": "AC to DC",
+        "D": "Heat to electricity"
+      },
+      "correct_option": "A",
+      "explanation": "Generators produce electricity from mechanical motion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0066",
+      "subject": "Applied Electricity",
+      "topic": "Conductors",
+      "question": "Which material is a good conductor?",
+      "options": {
+        "A": "Copper",
+        "B": "Plastic",
+        "C": "Glass",
+        "D": "Rubber"
+      },
+      "correct_option": "A",
+      "explanation": "Copper has low resistance and allows current to flow easily.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0067",
+      "subject": "Applied Electricity",
+      "topic": "Insulators",
+      "question": "Insulating material is used to:",
+      "options": {
+        "A": "Conduct electricity",
+        "B": "Prevent electric shocks",
+        "C": "Store current",
+        "D": "Increase voltage"
+      },
+      "correct_option": "B",
+      "explanation": "Insulators prevent the flow of electricity and protect users.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0068",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Measurements",
+      "question": "Unit of electrical power is:",
+      "options": {
+        "A": "Watt",
+        "B": "Volt",
+        "C": "Ampere",
+        "D": "Ohm"
+      },
+      "correct_option": "A",
+      "explanation": "Power is measured in watts (W).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0069",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Measurements",
+      "question": "Unit of resistance is:",
+      "options": {
+        "A": "Volt",
+        "B": "Ampere",
+        "C": "Ohm",
+        "D": "Watt"
+      },
+      "correct_option": "C",
+      "explanation": "Resistance is measured in ohms (Ω).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0070",
+      "subject": "Applied Electricity",
+      "topic": "Power Factor",
+      "question": "Power factor less than 1 indicates:",
+      "options": {
+        "A": "All power is used efficiently",
+        "B": "Some energy is wasted",
+        "C": "Current equals voltage",
+        "D": "No power loss"
+      },
+      "correct_option": "B",
+      "explanation": "A power factor <1 means not all electrical power is converted into useful work.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0071",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Losses",
+      "question": "Energy loss in transmission lines occurs due to:",
+      "options": {
+        "A": "Wire resistance",
+        "B": "Voltage increase",
+        "C": "Insulation",
+        "D": "Frequency"
+      },
+      "correct_option": "A",
+      "explanation": "Resistive heating (I²R) in wires causes energy loss.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0072",
+      "subject": "Applied Electricity",
+      "topic": "Capacitors",
+      "question": "Capacitors are mainly used to:",
+      "options": {
+        "A": "Store electrical energy",
+        "B": "Convert AC to DC",
+        "C": "Increase current",
+        "D": "Reduce voltage"
+      },
+      "correct_option": "A",
+      "explanation": "Capacitors store charge and release it when needed.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0073",
+      "subject": "Applied Electricity",
+      "topic": "Inductors",
+      "question": "Inductors oppose:",
+      "options": {
+        "A": "Voltage changes",
+        "B": "Current changes",
+        "C": "Resistance",
+        "D": "Power flow"
+      },
+      "correct_option": "B",
+      "explanation": "Inductors resist changes in current due to self-induction.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0074",
+      "subject": "Applied Electricity",
+      "topic": "Electric Circuits",
+      "question": "Which of the following is correct for series circuits?",
+      "options": {
+        "A": "Voltage is same across components",
+        "B": "Current is same through all components",
+        "C": "Current divides across components",
+        "D": "Resistance decreases with more resistors"
+      },
+      "correct_option": "B",
+      "explanation": "In series, current is same; voltage divides.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0075",
+      "subject": "Applied Electricity",
+      "topic": "Electric Circuits",
+      "question": "In parallel circuits, the voltage across each branch is:",
+      "options": {
+        "A": "Same as supply voltage",
+        "B": "Sum of voltages",
+        "C": "Zero",
+        "D": "Depends on resistance"
+      },
+      "correct_option": "A",
+      "explanation": "Each branch in parallel has the same voltage as the source.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0076",
+      "subject": "Applied Electricity",
+      "topic": "Meters",
+      "question": "Device used to measure electric energy is called:",
+      "options": {
+        "A": "Voltmeter",
+        "B": "Ammeter",
+        "C": "Watt-hour meter",
+        "D": "Ohmmeter"
+      },
+      "correct_option": "C",
+      "explanation": "Energy meters measure total energy consumed in kWh.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0077",
+      "subject": "Applied Electricity",
+      "topic": "Diodes",
+      "question": "A diode allows current to flow:",
+      "options": {
+        "A": "In both directions",
+        "B": "In one direction only",
+        "C": "Only AC",
+        "D": "Only DC"
+      },
+      "correct_option": "B",
+      "explanation": "Diodes are unidirectional, allowing current flow in one direction.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0078",
+      "subject": "Applied Electricity",
+      "topic": "Rectifiers",
+      "question": "Rectifiers are used to:",
+      "options": {
+        "A": "Convert AC to DC",
+        "B": "Convert DC to AC",
+        "C": "Increase resistance",
+        "D": "Store charge"
+      },
+      "correct_option": "A",
+      "explanation": "Rectifiers produce DC output from AC supply.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0079",
+      "subject": "Applied Electricity",
+      "topic": "Resistors",
+      "question": "Resistors are used to:",
+      "options": {
+        "A": "Increase current",
+        "B": "Limit current",
+        "C": "Store energy",
+        "D": "Convert AC to DC"
+      },
+      "correct_option": "B",
+      "explanation": "Resistors limit current flow in circuits.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0080",
+      "subject": "Applied Electricity",
+      "topic": "Switches",
+      "question": "A switch is used to:",
+      "options": {
+        "A": "Store energy",
+        "B": "Break or complete a circuit",
+        "C": "Increase voltage",
+        "D": "Reduce current"
+      },
+      "correct_option": "B",
+      "explanation": "Switches allow control of current by opening or closing the circuit.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0081",
+      "subject": "Applied Electricity",
+      "topic": "Power Calculations",
+      "question": "A 10Ω resistor carries 2A current. Power dissipated is:",
+      "options": {
+        "A": "40W",
+        "B": "20W",
+        "C": "5W",
+        "D": "50W"
+      },
+      "correct_option": "A",
+      "explanation": "P = I² × R = 2² × 10 = 4 × 10 = 40W.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0082",
+      "subject": "Applied Electricity",
+      "topic": "Energy Consumption",
+      "question": "A 500W heater operates for 2 hours. Energy consumed is:",
+      "options": {
+        "A": "1kWh",
+        "B": "0.5kWh",
+        "C": "2kWh",
+        "D": "0.2kWh"
+      },
+      "correct_option": "A",
+      "explanation": "Energy = Power × Time = 500W × 2h = 1000Wh = 1kWh.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0083",
+      "subject": "Applied Electricity",
+      "topic": "Voltage Dividers",
+      "question": "In series resistors, voltage divides according to:",
+      "options": {
+        "A": "Current in each resistor",
+        "B": "Resistance of each resistor",
+        "C": "Total voltage",
+        "D": "Power"
+      },
+      "correct_option": "B",
+      "explanation": "Voltage drop across each resistor is proportional to its resistance in series.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0084",
+      "subject": "Applied Electricity",
+      "topic": "Current Dividers",
+      "question": "In parallel resistors, the branch with smaller resistance:",
+      "options": {
+        "A": "Carries smaller current",
+        "B": "Carries larger current",
+        "C": "Carries zero current",
+        "D": "Carries same current"
+      },
+      "correct_option": "B",
+      "explanation": "Current divides inversely proportional to resistance; smaller resistance draws more current.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0085",
+      "subject": "Applied Electricity",
+      "topic": "Voltage Regulation",
+      "question": "Transformers help in:",
+      "options": {
+        "A": "Changing voltage levels",
+        "B": "Changing current type",
+        "C": "Reducing frequency",
+        "D": "Measuring current"
+      },
+      "correct_option": "A",
+      "explanation": "Transformers step up or step down voltage for distribution.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0086",
+      "subject": "Applied Electricity",
+      "topic": "Earthing",
+      "question": "Earthing protects users by:",
+      "options": {
+        "A": "Increasing voltage",
+        "B": "Providing low-resistance path for fault current",
+        "C": "Reducing current",
+        "D": "Measuring energy"
+      },
+      "correct_option": "B",
+      "explanation": "Fault current safely flows to ground, preventing shock.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0087",
+      "subject": "Applied Electricity",
+      "topic": "Power Factor Correction",
+      "question": "Capacitors are used to improve:",
+      "options": {
+        "A": "Voltage",
+        "B": "Current",
+        "C": "Power factor",
+        "D": "Resistance"
+      },
+      "correct_option": "C",
+      "explanation": "Capacitors correct lagging power factor in AC circuits.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0088",
+      "subject": "Applied Electricity",
+      "topic": "Circuit Protection",
+      "question": "Residual Current Device (RCD) protects against:",
+      "options": {
+        "A": "Overvoltage",
+        "B": "Current leakage",
+        "C": "Short circuits",
+        "D": "Power loss"
+      },
+      "correct_option": "B",
+      "explanation": "RCD trips when current leaks to earth, preventing shocks.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0089",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Symbols",
+      "question": "Symbol for resistor in a circuit diagram is:",
+      "options": {
+        "A": "Zigzag line",
+        "B": "Straight line",
+        "C": "Circle",
+        "D": "Arrow"
+      },
+      "correct_option": "A",
+      "explanation": "A zigzag line represents a resistor in diagrams.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0090",
+      "subject": "Applied Electricity",
+      "topic": "Circuit Symbols",
+      "question": "Symbol for battery is:",
+      "options": {
+        "A": "Pair of lines (long and short)",
+        "B": "Circle",
+        "C": "Triangle",
+        "D": "Zigzag line"
+      },
+      "correct_option": "A",
+      "explanation": "Battery is shown as alternating long and short parallel lines.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0091",
+      "subject": "Applied Electricity",
+      "topic": "Switches",
+      "question": "Single-pole switch controls:",
+      "options": {
+        "A": "One circuit",
+        "B": "Two circuits",
+        "C": "Three circuits",
+        "D": "AC and DC simultaneously"
+      },
+      "correct_option": "A",
+      "explanation": "Single-pole switch opens or closes one circuit at a time.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0092",
+      "subject": "Applied Electricity",
+      "topic": "AC/DC",
+      "question": "Inverters convert:",
+      "options": {
+        "A": "AC to DC",
+        "B": "DC to AC",
+        "C": "Voltage to resistance",
+        "D": "Current to voltage"
+      },
+      "correct_option": "B",
+      "explanation": "Inverters produce AC from a DC source.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0093",
+      "subject": "Applied Electricity",
+      "topic": "Energy Efficiency",
+      "question": "Efficiency = 80%. If input energy is 500J, useful energy is:",
+      "options": {
+        "A": "400J",
+        "B": "100J",
+        "C": "80J",
+        "D": "500J"
+      },
+      "correct_option": "A",
+      "explanation": "Useful energy = Efficiency × Input = 0.8 × 500 = 400J.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0094",
+      "subject": "Applied Electricity",
+      "topic": "Series and Parallel Circuits",
+      "question": "If one resistor in parallel burns out, others:",
+      "options": {
+        "A": "Stop working",
+        "B": "Continue functioning",
+        "C": "Decrease voltage",
+        "D": "Increase resistance"
+      },
+      "correct_option": "B",
+      "explanation": "Parallel branches are independent; others continue working.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0095",
+      "subject": "Applied Electricity",
+      "topic": "Voltage Drop",
+      "question": "Voltage drop across a resistor is proportional to:",
+      "options": {
+        "A": "Current only",
+        "B": "Resistance only",
+        "C": "Current × Resistance",
+        "D": "Power"
+      },
+      "correct_option": "C",
+      "explanation": "V = I × R; voltage drop depends on both current and resistance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0096",
+      "subject": "Applied Electricity",
+      "topic": "Ohm's Law",
+      "question": "A 15Ω resistor carries 2A. Voltage across it is:",
+      "options": {
+        "A": "30V",
+        "B": "7.5V",
+        "C": "15V",
+        "D": "2V"
+      },
+      "correct_option": "A",
+      "explanation": "V = I × R = 2 × 15 = 30V.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0097",
+      "subject": "Applied Electricity",
+      "topic": "Current",
+      "question": "Unit of current is:",
+      "options": {
+        "A": "Volt",
+        "B": "Ampere",
+        "C": "Ohm",
+        "D": "Watt"
+      },
+      "correct_option": "B",
+      "explanation": "Current is measured in amperes (A).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0098",
+      "subject": "Applied Electricity",
+      "topic": "Voltage",
+      "question": "Unit of potential difference is:",
+      "options": {
+        "A": "Volt",
+        "B": "Ampere",
+        "C": "Ohm",
+        "D": "Watt"
+      },
+      "correct_option": "A",
+      "explanation": "Voltage is measured in volts (V).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0099",
+      "subject": "Applied Electricity",
+      "topic": "Power",
+      "question": "Power = 60W, current = 3A. Voltage is:",
+      "options": {
+        "A": "20V",
+        "B": "180V",
+        "C": "15V",
+        "D": "30V"
+      },
+      "correct_option": "A",
+      "explanation": "V = P ÷ I = 60 ÷ 3 = 20V.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0100",
+      "subject": "Applied Electricity",
+      "topic": "Energy",
+      "question": "Energy consumed by a 100W bulb in 3 hours is:",
+      "options": {
+        "A": "300Wh",
+        "B": "100Wh",
+        "C": "30Wh",
+        "D": "3Wh"
+      },
+      "correct_option": "A",
+      "explanation": "Energy = Power × Time = 100 × 3 = 300Wh.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0101",
+      "subject": "Applied Electricity",
+      "topic": "Series Circuits",
+      "question": "In a series circuit with 3 resistors, total voltage is 24V. If resistors are equal, voltage across each is:",
+      "options": {
+        "A": "8V",
+        "B": "12V",
+        "C": "6V",
+        "D": "24V"
+      },
+      "correct_option": "A",
+      "explanation": "Voltage divides equally among equal resistors: 24 ÷ 3 = 8V.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0102",
+      "subject": "Applied Electricity",
+      "topic": "Parallel Circuits",
+      "question": "In a parallel circuit, total current = 6A. Branch 1 carries 2A. Branch 2 carries:",
+      "options": {
+        "A": "4A",
+        "B": "2A",
+        "C": "6A",
+        "D": "0A"
+      },
+      "correct_option": "A",
+      "explanation": "Total current = sum of branch currents. Branch 2 = 6 - 2 = 4A.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0103",
+      "subject": "Applied Electricity",
+      "topic": "Ohm's Law",
+      "question": "Current of 5A flows through 10Ω resistor. Voltage is:",
+      "options": {
+        "A": "50V",
+        "B": "2V",
+        "C": "5V",
+        "D": "15V"
+      },
+      "correct_option": "A",
+      "explanation": "V = I × R = 5 × 10 = 50V.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0104",
+      "subject": "Applied Electricity",
+      "topic": "Power Calculations",
+      "question": "A 12V device draws 3A. Power consumed is:",
+      "options": {
+        "A": "36W",
+        "B": "15W",
+        "C": "4W",
+        "D": "9W"
+      },
+      "correct_option": "A",
+      "explanation": "P = V × I = 12 × 3 = 36W.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0105",
+      "subject": "Applied Electricity",
+      "topic": "Energy",
+      "question": "Energy used by 200W heater for 5 hours is:",
+      "options": {
+        "A": "1kWh",
+        "B": "1000Wh",
+        "C": "500Wh",
+        "D": "50Wh"
+      },
+      "correct_option": "B",
+      "explanation": "Energy = Power × Time = 200 × 5 = 1000Wh.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0106",
+      "subject": "Applied Electricity",
+      "topic": "Current Measurement",
+      "question": "An ammeter measures:",
+      "options": {
+        "A": "Voltage",
+        "B": "Current",
+        "C": "Resistance",
+        "D": "Power"
+      },
+      "correct_option": "B",
+      "explanation": "Ammeter is used to measure electric current in a circuit.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0107",
+      "subject": "Applied Electricity",
+      "topic": "Voltage Measurement",
+      "question": "A voltmeter measures:",
+      "options": {
+        "A": "Current",
+        "B": "Voltage",
+        "C": "Resistance",
+        "D": "Power"
+      },
+      "correct_option": "B",
+      "explanation": "Voltmeter measures potential difference across two points.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0108",
+      "subject": "Applied Electricity",
+      "topic": "Resistors",
+      "question": "Resistance of a wire depends on:",
+      "options": {
+        "A": "Length, area, material",
+        "B": "Voltage only",
+        "C": "Current only",
+        "D": "Time"
+      },
+      "correct_option": "A",
+      "explanation": "Resistance increases with length, decreases with area, and depends on material.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0109",
+      "subject": "Applied Electricity",
+      "topic": "Power Factor",
+      "question": "Power factor is ratio of:",
+      "options": {
+        "A": "Apparent to real power",
+        "B": "Real to apparent power",
+        "C": "Voltage to current",
+        "D": "Current to voltage"
+      },
+      "correct_option": "B",
+      "explanation": "Power factor = Real Power ÷ Apparent Power, indicating efficiency.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0110",
+      "subject": "Applied Electricity",
+      "topic": "Energy Loss",
+      "question": "Energy lost in transmission lines is mainly due to:",
+      "options": {
+        "A": "Resistance",
+        "B": "Voltage",
+        "C": "Frequency",
+        "D": "Insulation"
+      },
+      "correct_option": "A",
+      "explanation": "I²R losses in wires cause energy loss.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0111",
+      "subject": "Applied Electricity",
+      "topic": "AC/DC",
+      "question": "A battery provides:",
+      "options": {
+        "A": "AC",
+        "B": "DC",
+        "C": "Both",
+        "D": "None"
+      },
+      "correct_option": "B",
+      "explanation": "Batteries provide direct current (DC).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0112",
+      "subject": "Applied Electricity",
+      "topic": "AC/DC",
+      "question": "Mains supply is:",
+      "options": {
+        "A": "AC",
+        "B": "DC",
+        "C": "Both",
+        "D": "None"
+      },
+      "correct_option": "A",
+      "explanation": "Mains electricity is alternating current (AC).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0113",
+      "subject": "Applied Electricity",
+      "topic": "Transformers",
+      "question": "Step-down transformer:",
+      "options": {
+        "A": "Increases voltage",
+        "B": "Decreases voltage",
+        "C": "Increases current",
+        "D": "Stores energy"
+      },
+      "correct_option": "B",
+      "explanation": "Step-down transformers reduce voltage for safe use.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0114",
+      "subject": "Applied Electricity",
+      "topic": "Transformers",
+      "question": "Step-up transformer:",
+      "options": {
+        "A": "Increases voltage",
+        "B": "Decreases voltage",
+        "C": "Reduces power",
+        "D": "Increases resistance"
+      },
+      "correct_option": "A",
+      "explanation": "Step-up transformers increase voltage for transmission.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0115",
+      "subject": "Applied Electricity",
+      "topic": "Capacitors",
+      "question": "A capacitor stores:",
+      "options": {
+        "A": "Charge",
+        "B": "Current",
+        "C": "Voltage",
+        "D": "Resistance"
+      },
+      "correct_option": "A",
+      "explanation": "Capacitors store electric charge.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0116",
+      "subject": "Applied Electricity",
+      "topic": "Inductors",
+      "question": "An inductor opposes changes in:",
+      "options": {
+        "A": "Current",
+        "B": "Voltage",
+        "C": "Power",
+        "D": "Resistance"
+      },
+      "correct_option": "A",
+      "explanation": "Inductors resist changes in current due to self-induction.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0117",
+      "subject": "Applied Electricity",
+      "topic": "Electric Motors",
+      "question": "Electric motor converts:",
+      "options": {
+        "A": "Electrical → Mechanical",
+        "B": "Mechanical → Electrical",
+        "C": "AC → DC",
+        "D": "None"
+      },
+      "correct_option": "A",
+      "explanation": "Electric motors produce motion from electricity.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0118",
+      "subject": "Applied Electricity",
+      "topic": "Generators",
+      "question": "Generator converts:",
+      "options": {
+        "A": "Mechanical → Electrical",
+        "B": "Electrical → Mechanical",
+        "C": "AC → DC",
+        "D": "None"
+      },
+      "correct_option": "A",
+      "explanation": "Generators produce electricity from mechanical motion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0119",
+      "subject": "Applied Electricity",
+      "topic": "Safety",
+      "question": "Earth wire is for:",
+      "options": {
+        "A": "Carrying current",
+        "B": "Safety against shock",
+        "C": "Reducing voltage",
+        "D": "Increasing current"
+      },
+      "correct_option": "B",
+      "explanation": "Earth wire prevents electric shock by providing low-resistance path.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0120",
+      "subject": "Applied Electricity",
+      "topic": "Fuses",
+      "question": "Function of a fuse:",
+      "options": {
+        "A": "Allow excess current",
+        "B": "Break circuit if overload",
+        "C": "Reduce voltage",
+        "D": "Store energy"
+      },
+      "correct_option": "B",
+      "explanation": "Fuse melts to break circuit during overcurrent.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0121",
+      "subject": "Applied Electricity",
+      "topic": "Switches",
+      "question": "Double-pole switch controls:",
+      "options": {
+        "A": "One circuit",
+        "B": "Two circuits simultaneously",
+        "C": "Voltage only",
+        "D": "Current only"
+      },
+      "correct_option": "B",
+      "explanation": "Double-pole switches open or close two separate circuits at the same time.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0122",
+      "subject": "Applied Electricity",
+      "topic": "Voltage Dividers",
+      "question": "In series resistors, voltage across a resistor depends on:",
+      "options": {
+        "A": "Current only",
+        "B": "Resistance only",
+        "C": "Resistance × Current",
+        "D": "Power"
+      },
+      "correct_option": "C",
+      "explanation": "V = I × R; voltage drop depends on both current and resistance of the resistor.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0123",
+      "subject": "Applied Electricity",
+      "topic": "Current Dividers",
+      "question": "In parallel resistors, the current through a branch with smaller resistance is:",
+      "options": {
+        "A": "Smaller",
+        "B": "Larger",
+        "C": "Same",
+        "D": "Zero"
+      },
+      "correct_option": "B",
+      "explanation": "Current divides inversely proportional to resistance; smaller resistance draws more current.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0124",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Symbols",
+      "question": "Symbol for capacitor is:",
+      "options": {
+        "A": "Two parallel lines",
+        "B": "Zigzag line",
+        "C": "Circle",
+        "D": "Arrow"
+      },
+      "correct_option": "A",
+      "explanation": "A capacitor is represented by two parallel lines in circuit diagrams.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0125",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Symbols",
+      "question": "Symbol for inductor is:",
+      "options": {
+        "A": "Coiled line",
+        "B": "Straight line",
+        "C": "Circle",
+        "D": "Zigzag line"
+      },
+      "correct_option": "A",
+      "explanation": "Inductors are shown as coiled lines in circuits.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0126",
+      "subject": "Applied Electricity",
+      "topic": "Diodes",
+      "question": "Diode allows current to flow:",
+      "options": {
+        "A": "Both directions",
+        "B": "One direction only",
+        "C": "Only AC",
+        "D": "Only DC"
+      },
+      "correct_option": "B",
+      "explanation": "Diodes are unidirectional and conduct current in one direction only.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0127",
+      "subject": "Applied Electricity",
+      "topic": "Rectifiers",
+      "question": "Rectifiers are used to:",
+      "options": {
+        "A": "Convert AC to DC",
+        "B": "Convert DC to AC",
+        "C": "Store energy",
+        "D": "Reduce resistance"
+      },
+      "correct_option": "A",
+      "explanation": "Rectifiers convert alternating current (AC) into direct current (DC).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0128",
+      "subject": "Applied Electricity",
+      "topic": "Inverters",
+      "question": "Inverters convert:",
+      "options": {
+        "A": "AC to DC",
+        "B": "DC to AC",
+        "C": "Voltage to current",
+        "D": "Power to energy"
+      },
+      "correct_option": "B",
+      "explanation": "Inverters produce AC output from a DC source.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0129",
+      "subject": "Applied Electricity",
+      "topic": "Power Calculations",
+      "question": "A 120W bulb is connected to 12V. Current is:",
+      "options": {
+        "A": "10A",
+        "B": "1A",
+        "C": "5A",
+        "D": "12A"
+      },
+      "correct_option": "A",
+      "explanation": "I = P ÷ V = 120 ÷ 12 = 10A.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0130",
+      "subject": "Applied Electricity",
+      "topic": "Energy Consumption",
+      "question": "A 60W lamp runs for 5 hours. Energy consumed is:",
+      "options": {
+        "A": "300Wh",
+        "B": "60Wh",
+        "C": "12Wh",
+        "D": "600Wh"
+      },
+      "correct_option": "A",
+      "explanation": "Energy = Power × Time = 60 × 5 = 300Wh.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0131",
+      "subject": "Applied Electricity",
+      "topic": "Ohm's Law",
+      "question": "Voltage = 9V, Resistance = 3Ω. Current is:",
+      "options": {
+        "A": "3A",
+        "B": "6A",
+        "C": "9A",
+        "D": "12A"
+      },
+      "correct_option": "A",
+      "explanation": "I = V ÷ R = 9 ÷ 3 = 3A.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0132",
+      "subject": "Applied Electricity",
+      "topic": "Series Circuits",
+      "question": "Total resistance of 4Ω, 6Ω resistors in series:",
+      "options": {
+        "A": "10Ω",
+        "B": "2.4Ω",
+        "C": "12Ω",
+        "D": "0.66Ω"
+      },
+      "correct_option": "A",
+      "explanation": "R_total = 4 + 6 = 10Ω.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0133",
+      "subject": "Applied Electricity",
+      "topic": "Parallel Circuits",
+      "question": "Two resistors 4Ω, 12Ω in parallel. Total resistance:",
+      "options": {
+        "A": "3Ω",
+        "B": "16Ω",
+        "C": "6Ω",
+        "D": "4Ω"
+      },
+      "correct_option": "A",
+      "explanation": "1/R_total = 1/4 + 1/12 = 4/12 → R_total = 12/4 = 3Ω.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0134",
+      "subject": "Applied Electricity",
+      "topic": "Safety",
+      "question": "RCD protects against:",
+      "options": {
+        "A": "Voltage drop",
+        "B": "Current leakage",
+        "C": "Short circuits",
+        "D": "Power loss"
+      },
+      "correct_option": "B",
+      "explanation": "Residual Current Device trips if current leaks to earth, preventing shocks.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0135",
+      "subject": "Applied Electricity",
+      "topic": "Earthing",
+      "question": "Earth wire connects:",
+      "options": {
+        "A": "Device to neutral",
+        "B": "Device to ground",
+        "C": "Two points in circuit",
+        "D": "Resistor to battery"
+      },
+      "correct_option": "B",
+      "explanation": "Earth wire provides a safe path for fault current to ground.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0136",
+      "subject": "Applied Electricity",
+      "topic": "Power Factor",
+      "question": "Power factor = 1 means:",
+      "options": {
+        "A": "All power is useful",
+        "B": "Some power wasted",
+        "C": "Voltage = 0",
+        "D": "Current = 0"
+      },
+      "correct_option": "A",
+      "explanation": "Power factor of 1 indicates maximum efficiency; all power is converted to work.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0137",
+      "subject": "Applied Electricity",
+      "topic": "Circuit Protection",
+      "question": "Fuse rating should be:",
+      "options": {
+        "A": "Slightly higher than normal current",
+        "B": "Lower than normal current",
+        "C": "Equal to zero",
+        "D": "Infinite"
+      },
+      "correct_option": "A",
+      "explanation": "Fuse rating must exceed normal current but protect against overload.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0138",
+      "subject": "Applied Electricity",
+      "topic": "Meters",
+      "question": "Watt-hour meter measures:",
+      "options": {
+        "A": "Power",
+        "B": "Energy consumed",
+        "C": "Current",
+        "D": "Resistance"
+      },
+      "correct_option": "B",
+      "explanation": "Energy meters measure electrical energy consumption in kWh.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0139",
+      "subject": "Applied Electricity",
+      "topic": "Voltage Drop",
+      "question": "Voltage drop in a resistor is proportional to:",
+      "options": {
+        "A": "Resistance × Current",
+        "B": "Current only",
+        "C": "Resistance only",
+        "D": "Power"
+      },
+      "correct_option": "A",
+      "explanation": "V = I × R; voltage drop depends on both current and resistance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0140",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Conductors",
+      "question": "Best conductor of electricity is:",
+      "options": {
+        "A": "Copper",
+        "B": "Plastic",
+        "C": "Wood",
+        "D": "Rubber"
+      },
+      "correct_option": "A",
+      "explanation": "Copper has very low resistance and high conductivity.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0141",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Insulators",
+      "question": "Which is an insulator?",
+      "options": {
+        "A": "Rubber",
+        "B": "Copper",
+        "C": "Aluminium",
+        "D": "Iron"
+      },
+      "correct_option": "A",
+      "explanation": "Rubber resists electric current and is used for insulation.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0142",
+      "subject": "Applied Electricity",
+      "topic": "Inductors",
+      "question": "Inductor unit is:",
+      "options": {
+        "A": "Henry",
+        "B": "Farad",
+        "C": "Ohm",
+        "D": "Volt"
+      },
+      "correct_option": "A",
+      "explanation": "Inductance is measured in henries (H).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0143",
+      "subject": "Applied Electricity",
+      "topic": "Capacitors",
+      "question": "Capacitance unit is:",
+      "options": {
+        "A": "Farad",
+        "B": "Henry",
+        "C": "Ohm",
+        "D": "Volt"
+      },
+      "correct_option": "A",
+      "explanation": "Capacitance is measured in farads (F).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0144",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Energy",
+      "question": "1kWh =",
+      "options": {
+        "A": "1000Wh",
+        "B": "100Wh",
+        "C": "1Wh",
+        "D": "10Wh"
+      },
+      "correct_option": "A",
+      "explanation": "1 kilowatt-hour = 1000 watt-hours.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0145",
+      "subject": "Applied Electricity",
+      "topic": "Circuit Types",
+      "question": "Series circuit characteristic:",
+      "options": {
+        "A": "Current same through all components",
+        "B": "Voltage same across all",
+        "C": "Resistance decreases with more components",
+        "D": "Independent branches"
+      },
+      "correct_option": "A",
+      "explanation": "In series circuits, current is same through all components.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0146",
+      "subject": "Applied Electricity",
+      "topic": "Circuit Types",
+      "question": "Parallel circuit characteristic:",
+      "options": {
+        "A": "Voltage same across each branch",
+        "B": "Current same in all branches",
+        "C": "Total resistance = sum of all",
+        "D": "No current flows"
+      },
+      "correct_option": "A",
+      "explanation": "In parallel, each branch has the same voltage as the source.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0147",
+      "subject": "Applied Electricity",
+      "topic": "Electric Motors",
+      "question": "AC motor uses:",
+      "options": {
+        "A": "Alternating current",
+        "B": "Direct current",
+        "C": "Both AC and DC",
+        "D": "Neither"
+      },
+      "correct_option": "A",
+      "explanation": "AC motors operate on alternating current.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0148",
+      "subject": "Applied Electricity",
+      "topic": "Electric Generators",
+      "question": "AC generator produces:",
+      "options": {
+        "A": "Alternating current",
+        "B": "Direct current",
+        "C": "No current",
+        "D": "Both AC and DC"
+      },
+      "correct_option": "A",
+      "explanation": "Alternating current is produced due to rotation in a magnetic field.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0149",
+      "subject": "Applied Electricity",
+      "topic": "Voltage",
+      "question": "Unit of voltage is:",
+      "options": {
+        "A": "Volt",
+        "B": "Ampere",
+        "C": "Ohm",
+        "D": "Watt"
+      },
+      "correct_option": "A",
+      "explanation": "Voltage is measured in volts (V).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0150",
+      "subject": "Applied Electricity",
+      "topic": "Current",
+      "question": "Unit of current is:",
+      "options": {
+        "A": "Ampere",
+        "B": "Volt",
+        "C": "Ohm",
+        "D": "Watt"
+      },
+      "correct_option": "A",
+      "explanation": "Current is measured in amperes (A).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0151",
+      "subject": "Applied Electricity",
+      "topic": "Ohm's Law",
+      "question": "A resistor of 20Ω carries 2A current. Voltage across it is:",
+      "options": {
+        "A": "40V",
+        "B": "10V",
+        "C": "22V",
+        "D": "2V"
+      },
+      "correct_option": "A",
+      "explanation": "V = I × R = 2 × 20 = 40V.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0152",
+      "subject": "Applied Electricity",
+      "topic": "Power Calculations",
+      "question": "Power of a device = 50W, current = 2A. Voltage across it:",
+      "options": {
+        "A": "25V",
+        "B": "100V",
+        "C": "50V",
+        "D": "2V"
+      },
+      "correct_option": "A",
+      "explanation": "V = P ÷ I = 50 ÷ 2 = 25V.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0153",
+      "subject": "Applied Electricity",
+      "topic": "Series Circuits",
+      "question": "Total resistance of 5Ω, 10Ω, 15Ω in series:",
+      "options": {
+        "A": "30Ω",
+        "B": "10Ω",
+        "C": "3Ω",
+        "D": "150Ω"
+      },
+      "correct_option": "A",
+      "explanation": "R_total = 5 + 10 + 15 = 30Ω.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0154",
+      "subject": "Applied Electricity",
+      "topic": "Parallel Circuits",
+      "question": "Two resistors 6Ω, 3Ω in parallel. Total resistance:",
+      "options": {
+        "A": "2Ω",
+        "B": "9Ω",
+        "C": "1Ω",
+        "D": "18Ω"
+      },
+      "correct_option": "A",
+      "explanation": "1/R_total = 1/6 + 1/3 = 1/2 → R_total = 2Ω.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0155",
+      "subject": "Applied Electricity",
+      "topic": "Voltage Drop",
+      "question": "Voltage drop across a 12Ω resistor carrying 3A:",
+      "options": {
+        "A": "36V",
+        "B": "15V",
+        "C": "12V",
+        "D": "3V"
+      },
+      "correct_option": "A",
+      "explanation": "V = I × R = 3 × 12 = 36V.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0156",
+      "subject": "Applied Electricity",
+      "topic": "Energy Consumption",
+      "question": "A 150W lamp runs for 4 hours. Energy consumed:",
+      "options": {
+        "A": "600Wh",
+        "B": "150Wh",
+        "C": "400Wh",
+        "D": "100Wh"
+      },
+      "correct_option": "A",
+      "explanation": "Energy = Power × Time = 150 × 4 = 600Wh.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0157",
+      "subject": "Applied Electricity",
+      "topic": "Capacitors",
+      "question": "Capacitor stores energy in the form of:",
+      "options": {
+        "A": "Electric field",
+        "B": "Magnetic field",
+        "C": "Kinetic energy",
+        "D": "Heat"
+      },
+      "correct_option": "A",
+      "explanation": "Capacitors store energy in the electric field between plates.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0158",
+      "subject": "Applied Electricity",
+      "topic": "Inductors",
+      "question": "Inductor stores energy in the form of:",
+      "options": {
+        "A": "Magnetic field",
+        "B": "Electric field",
+        "C": "Kinetic energy",
+        "D": "Potential energy"
+      },
+      "correct_option": "A",
+      "explanation": "Inductors store energy in their magnetic field when current flows.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0159",
+      "subject": "Applied Electricity",
+      "topic": "Transformers",
+      "question": "Step-up transformer ratio: Primary = 200 turns, Secondary = 1000 turns. Voltage increases by:",
+      "options": {
+        "A": "5 times",
+        "B": "0.2 times",
+        "C": "10 times",
+        "D": "2 times"
+      },
+      "correct_option": "A",
+      "explanation": "Voltage ratio = N_secondary ÷ N_primary = 1000 ÷ 200 = 5.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0160",
+      "subject": "Applied Electricity",
+      "topic": "Power Factor",
+      "question": "Apparent power = 200VA, Real power = 160W. Power factor = ?",
+      "options": {
+        "A": "0.8",
+        "B": "1",
+        "C": "0.5",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "explanation": "Power factor = Real / Apparent = 160 / 200 = 0.8.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0161",
+      "subject": "Applied Electricity",
+      "topic": "RCD",
+      "question": "RCD trips when:",
+      "options": {
+        "A": "Excess voltage",
+        "B": "Current leaks to earth",
+        "C": "Resistance too high",
+        "D": "Current too low"
+      },
+      "correct_option": "B",
+      "explanation": "Residual Current Device trips to prevent electric shock from leakage currents.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0162",
+      "subject": "Applied Electricity",
+      "topic": "Fuses",
+      "question": "Fuse melts if current exceeds:",
+      "options": {
+        "A": "Rated current",
+        "B": "Zero",
+        "C": "Twice voltage",
+        "D": "Resistance"
+      },
+      "correct_option": "A",
+      "explanation": "Fuses are rated to melt when current exceeds safe value.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0163",
+      "subject": "Applied Electricity",
+      "topic": "Circuit Protection",
+      "question": "MCB protects against:",
+      "options": {
+        "A": "Overcurrent",
+        "B": "Voltage drop",
+        "C": "Power loss",
+        "D": "Current leakage"
+      },
+      "correct_option": "A",
+      "explanation": "Miniature Circuit Breakers trip when current exceeds safe limit.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0164",
+      "subject": "Applied Electricity",
+      "topic": "Electric Motors",
+      "question": "DC motor converts:",
+      "options": {
+        "A": "Electrical → Mechanical",
+        "B": "Mechanical → Electrical",
+        "C": "AC → DC",
+        "D": "None"
+      },
+      "correct_option": "A",
+      "explanation": "DC motors produce mechanical motion from electrical energy.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0165",
+      "subject": "Applied Electricity",
+      "topic": "Electric Generators",
+      "question": "Generator principle is based on:",
+      "options": {
+        "A": "Electromagnetic induction",
+        "B": "Ohm's law",
+        "C": "Capacitance",
+        "D": "Resistance"
+      },
+      "correct_option": "A",
+      "explanation": "Generators induce voltage by moving a conductor in a magnetic field.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0166",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Conductors",
+      "question": "Best conductor of electricity is:",
+      "options": {
+        "A": "Copper",
+        "B": "Iron",
+        "C": "Aluminium",
+        "D": "Plastic"
+      },
+      "correct_option": "A",
+      "explanation": "Copper has low resistance and high conductivity.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0167",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Insulators",
+      "question": "Material that does not conduct electricity:",
+      "options": {
+        "A": "Rubber",
+        "B": "Copper",
+        "C": "Aluminium",
+        "D": "Iron"
+      },
+      "correct_option": "A",
+      "explanation": "Rubber resists current flow, making it an insulator.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0168",
+      "subject": "Applied Electricity",
+      "topic": "Voltage Measurement",
+      "question": "Voltmeters are connected:",
+      "options": {
+        "A": "In series",
+        "B": "In parallel",
+        "C": "Across the battery only",
+        "D": "In the ground wire"
+      },
+      "correct_option": "B",
+      "explanation": "Voltmeters are connected in parallel to measure potential difference.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0169",
+      "subject": "Applied Electricity",
+      "topic": "Current Measurement",
+      "question": "Ammeters are connected:",
+      "options": {
+        "A": "In series",
+        "B": "In parallel",
+        "C": "Across resistor",
+        "D": "Across battery"
+      },
+      "correct_option": "A",
+      "explanation": "Ammeters are connected in series to measure total current.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0170",
+      "subject": "Applied Electricity",
+      "topic": "AC/DC",
+      "question": "Household mains supply is:",
+      "options": {
+        "A": "AC",
+        "B": "DC",
+        "C": "Both AC and DC",
+        "D": "None"
+      },
+      "correct_option": "A",
+      "explanation": "Household mains supply uses alternating current (AC).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0171",
+      "subject": "Applied Electricity",
+      "topic": "AC/DC",
+      "question": "Batteries provide:",
+      "options": {
+        "A": "AC",
+        "B": "DC",
+        "C": "Both",
+        "D": "None"
+      },
+      "correct_option": "B",
+      "explanation": "Batteries provide direct current (DC).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0172",
+      "subject": "Applied Electricity",
+      "topic": "Series-Parallel Circuits",
+      "question": "In series-parallel circuit, if one series branch fails:",
+      "options": {
+        "A": "Other parallel branches continue",
+        "B": "Whole circuit stops",
+        "C": "Voltage doubles",
+        "D": "Current stops"
+      },
+      "correct_option": "A",
+      "explanation": "Parallel branches operate independently of other series branches.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0173",
+      "subject": "Applied Electricity",
+      "topic": "Energy Efficiency",
+      "question": "Efficiency = 75%, Input energy = 400J. Useful energy:",
+      "options": {
+        "A": "300J",
+        "B": "100J",
+        "C": "400J",
+        "D": "500J"
+      },
+      "correct_option": "A",
+      "explanation": "Useful energy = 0.75 × 400 = 300J.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0174",
+      "subject": "Applied Electricity",
+      "topic": "Power",
+      "question": "Power = 60W, Voltage = 12V. Current is:",
+      "options": {
+        "A": "5A",
+        "B": "2A",
+        "C": "12A",
+        "D": "1A"
+      },
+      "correct_option": "A",
+      "explanation": "I = P ÷ V = 60 ÷ 12 = 5A.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0175",
+      "subject": "Applied Electricity",
+      "topic": "Voltage Drop",
+      "question": "Voltage drop across 10Ω resistor with 3A current:",
+      "options": {
+        "A": "30V",
+        "B": "13V",
+        "C": "3V",
+        "D": "10V"
+      },
+      "correct_option": "A",
+      "explanation": "V = I × R = 3 × 10 = 30V.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0176",
+      "subject": "Applied Electricity",
+      "topic": "Power Loss",
+      "question": "Power loss in wire = I²R. Current = 5A, R = 2Ω. Loss:",
+      "options": {
+        "A": "50W",
+        "B": "25W",
+        "C": "10W",
+        "D": "5W"
+      },
+      "correct_option": "A",
+      "explanation": "P = I²R = 5² × 2 = 25 × 2 = 50W.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0177",
+      "subject": "Applied Electricity",
+      "topic": "Capacitors",
+      "question": "Capacitor in AC blocks:",
+      "options": {
+        "A": "DC",
+        "B": "AC",
+        "C": "Both AC and DC",
+        "D": "None"
+      },
+      "correct_option": "A",
+      "explanation": "Capacitor blocks DC and allows AC to pass.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0178",
+      "subject": "Applied Electricity",
+      "topic": "Inductors",
+      "question": "Inductor in AC:",
+      "options": {
+        "A": "Opposes change in current",
+        "B": "Passes DC only",
+        "C": "Blocks AC only",
+        "D": "None"
+      },
+      "correct_option": "A",
+      "explanation": "Inductors resist changes in AC current due to self-induction.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0179",
+      "subject": "Applied Electricity",
+      "topic": "Rectifiers",
+      "question": "Full-wave rectifier converts:",
+      "options": {
+        "A": "AC → DC",
+        "B": "DC → AC",
+        "C": "AC → AC",
+        "D": "DC → DC"
+      },
+      "correct_option": "A",
+      "explanation": "Full-wave rectifiers convert alternating current to direct current.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0180",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Safety",
+      "question": "Insulation prevents:",
+      "options": {
+        "A": "Current leakage",
+        "B": "Voltage increase",
+        "C": "Power loss",
+        "D": "Current flow"
+      },
+      "correct_option": "A",
+      "explanation": "Insulation protects against electric shock and current leakage.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0181",
+      "subject": "Applied Electricity",
+      "topic": "Voltage Regulation",
+      "question": "Transformer regulates voltage by:",
+      "options": {
+        "A": "Changing number of turns",
+        "B": "Changing resistance",
+        "C": "Increasing current",
+        "D": "Decreasing power"
+      },
+      "correct_option": "A",
+      "explanation": "Voltage ratio is proportional to the ratio of secondary to primary turns.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0182",
+      "subject": "Applied Electricity",
+      "topic": "Electric Motors",
+      "question": "Synchronous AC motor rotates at:",
+      "options": {
+        "A": "Fixed speed",
+        "B": "Variable speed",
+        "C": "DC speed",
+        "D": "Zero speed"
+      },
+      "correct_option": "A",
+      "explanation": "Synchronous motors rotate at a speed synchronized with supply frequency.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0183",
+      "subject": "Applied Electricity",
+      "topic": "Voltage Drop",
+      "question": "If total voltage = 120V, two series resistors equal, voltage across one:",
+      "options": {
+        "A": "60V",
+        "B": "120V",
+        "C": "30V",
+        "D": "240V"
+      },
+      "correct_option": "A",
+      "explanation": "Voltage divides equally across equal series resistors: 120 ÷ 2 = 60V.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0184",
+      "subject": "Applied Electricity",
+      "topic": "Parallel Circuits",
+      "question": "Total current splits in parallel branches according to:",
+      "options": {
+        "A": "Resistance",
+        "B": "Voltage",
+        "C": "Power only",
+        "D": "Frequency"
+      },
+      "correct_option": "A",
+      "explanation": "Current divides inversely to resistance in parallel branches.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0185",
+      "subject": "Applied Electricity",
+      "topic": "Power Factor Correction",
+      "question": "Capacitors improve:",
+      "options": {
+        "A": "Power factor",
+        "B": "Voltage",
+        "C": "Current",
+        "D": "Resistance"
+      },
+      "correct_option": "A",
+      "explanation": "Capacitors correct lagging power factor in AC circuits.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0186",
+      "subject": "Applied Electricity",
+      "topic": "Electrical Symbols",
+      "question": "Symbol for battery:",
+      "options": {
+        "A": "Pair of parallel lines, one longer",
+        "B": "Zigzag line",
+        "C": "Circle",
+        "D": "Arrow"
+      },
+      "correct_option": "A",
+      "explanation": "Battery symbol uses alternating long and short lines.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0187",
+      "subject": "Applied Electricity",
+      "topic": "Circuit Protection",
+      "question": "Lightning arrester protects against:",
+      "options": {
+        "A": "High voltage surges",
+        "B": "Overcurrent",
+        "C": "Low voltage",
+        "D": "Current leakage"
+      },
+      "correct_option": "A",
+      "explanation": "Lightning arresters divert high-voltage surges to ground.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0188",
+      "subject": "Applied Electricity",
+      "topic": "Fuse Rating",
+      "question": "Fuse rating must be chosen to:",
+      "options": {
+        "A": "Exceed normal current but protect circuit",
+        "B": "Less than normal current",
+        "C": "Zero",
+        "D": "Infinite"
+      },
+      "correct_option": "A",
+      "explanation": "Fuse should allow normal operation but melt during overload.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0189",
+      "subject": "Applied Electricity",
+      "topic": "Switches",
+      "question": "Single-pole switch controls:",
+      "options": {
+        "A": "One circuit",
+        "B": "Two circuits",
+        "C": "Both AC and DC",
+        "D": "None"
+      },
+      "correct_option": "A",
+      "explanation": "Single-pole switch opens/closes a single circuit.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0190",
+      "subject": "Applied Electricity",
+      "topic": "Voltage Divider",
+      "question": "Series resistors R1 = 6Ω, R2 = 3Ω, total voltage = 9V. Voltage across R1:",
+      "options": {
+        "A": "6V",
+        "B": "3V",
+        "C": "9V",
+        "D": "1V"
+      },
+      "correct_option": "A",
+      "explanation": "V1 = (R1 / (R1 + R2)) × V_total = (6/9) × 9 = 6V.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0191",
+      "subject": "Applied Electricity",
+      "topic": "AC Frequency",
+      "question": "Mains frequency in Nigeria:",
+      "options": {
+        "A": "50Hz",
+        "B": "60Hz",
+        "C": "100Hz",
+        "D": "0Hz"
+      },
+      "correct_option": "A",
+      "explanation": "Nigerian mains AC frequency is 50Hz.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0192",
+      "subject": "Applied Electricity",
+      "topic": "Energy Conversion",
+      "question": "Electric heater converts:",
+      "options": {
+        "A": "Electrical → Heat",
+        "B": "Mechanical → Electrical",
+        "C": "Electrical → Mechanical",
+        "D": "AC → DC"
+      },
+      "correct_option": "A",
+      "explanation": "Electric heaters convert electrical energy into heat energy.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0193",
+      "subject": "Applied Electricity",
+      "topic": "Electric Bell",
+      "question": "Electromagnet in electric bell converts:",
+      "options": {
+        "A": "Electrical → Mechanical",
+        "B": "Mechanical → Electrical",
+        "C": "Electrical → Heat",
+        "D": "AC → DC"
+      },
+      "correct_option": "A",
+      "explanation": "Electromagnet moves hammer to strike bell converting electrical energy to mechanical motion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0194",
+      "subject": "Applied Electricity",
+      "topic": "Series Circuit",
+      "question": "Total resistance in series with resistors 2Ω, 4Ω, 6Ω:",
+      "options": {
+        "A": "12Ω",
+        "B": "2Ω",
+        "C": "1Ω",
+        "D": "6Ω"
+      },
+      "correct_option": "A",
+      "explanation": "R_total = 2 + 4 + 6 = 12Ω.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0195",
+      "subject": "Applied Electricity",
+      "topic": "Parallel Circuit",
+      "question": "Two resistors 4Ω, 12Ω in parallel. Total resistance:",
+      "options": {
+        "A": "3Ω",
+        "B": "16Ω",
+        "C": "4Ω",
+        "D": "12Ω"
+      },
+      "correct_option": "A",
+      "explanation": "1/R_total = 1/4 + 1/12 = 3/12 → R_total = 12/3 = 4Ω? Wait calculation: 1/4 + 1/12 = 3/12 + 1/12 = 4/12 → R_total = 12/4 = 3Ω correct.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0196",
+      "subject": "Applied Electricity",
+      "topic": "Electric Fuse",
+      "question": "Fuse should be connected:",
+      "options": {
+        "A": "In series with load",
+        "B": "In parallel with load",
+        "C": "Across supply",
+        "D": "Across neutral"
+      },
+      "correct_option": "A",
+      "explanation": "Fuse is placed in series so it can break the circuit during overcurrent.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0197",
+      "subject": "Applied Electricity",
+      "topic": "AC Current",
+      "question": "AC changes direction:",
+      "options": {
+        "A": "Periodically",
+        "B": "Once",
+        "C": "Never",
+        "D": "Randomly"
+      },
+      "correct_option": "A",
+      "explanation": "Alternating current reverses direction periodically.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "ELEC0198",
+      "subject": "Applied Electricity",
+      "topic": "DC Current",
+      "question": "Direction of DC current:",
+      "options": {
+        "A": "Constant",
+        "B": "Alternates",
+        "C": "Random",
+        "D": "Depends on resistor"
+      },
+      "correct_option": "A",
+      "explanation": "Direct current flows in a single direction.",
+      "reveal_after_session": true
+    }
+  ]
+}

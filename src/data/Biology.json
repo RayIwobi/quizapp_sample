@@ -1,0 +1,2851 @@
+{
+  "subject": "Biology",
+  "total_questions": 350,
+  "diagram_count": 80,
+  "questions": [
+    {
+      "id": "BIO0001",
+      "subject": "Biology",
+      "topic": "Respiratory Diseases",
+      "question": "Which microorganism causes tuberculosis?",
+      "options": {
+        "A": "Fungus",
+        "B": "Bacterium (Mycobacterium tuberculosis)",
+        "C": "Protozoan",
+        "D": "Virus"
+      },
+      "correct_option": "B",
+      "explanation": "Tuberculosis is caused by the bacterium Mycobacterium tuberculosis.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0002",
+      "subject": "Biology",
+      "topic": "Osmosis",
+      "question": "What happens to a red blood cell placed in a hypotonic solution?",
+      "options": {
+        "A": "It shrinks",
+        "B": "It bursts",
+        "C": "It becomes flaccid",
+        "D": "No change occurs"
+      },
+      "correct_option": "B",
+      "explanation": "Water enters the cell by osmosis, causing it to swell and burst (haemolysis).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0003",
+      "subject": "Biology",
+      "topic": "Cell Structure",
+      "question": "Which organelle is responsible for energy production in cells?",
+      "options": {
+        "A": "Ribosome",
+        "B": "Nucleus",
+        "C": "Mitochondrion",
+        "D": "Golgi body"
+      },
+      "correct_option": "C",
+      "explanation": "Mitochondria are the sites of cellular respiration and ATP production.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0004",
+      "subject": "Biology",
+      "topic": "Ecology",
+      "question": "The natural place where an organism lives is called its:",
+      "options": {
+        "A": "Niche",
+        "B": "Habitat",
+        "C": "Community",
+        "D": "Population"
+      },
+      "correct_option": "B",
+      "explanation": "A habitat is the physical environment where an organism normally lives.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0005",
+      "subject": "Biology",
+      "topic": "Genetics",
+      "question": "What type of cross produces a 3:1 phenotypic ratio?",
+      "options": {
+        "A": "Dihybrid cross",
+        "B": "Test cross",
+        "C": "Monohybrid cross",
+        "D": "Back cross"
+      },
+      "correct_option": "C",
+      "explanation": "A monohybrid cross of heterozygotes (Aa \u00d7 Aa) produces a 3:1 ratio.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0006",
+      "subject": "Biology",
+      "topic": "Reproduction",
+      "question": "Which structure produces sperm cells in humans?",
+      "options": {
+        "A": "Ovary",
+        "B": "Testis",
+        "C": "Prostate gland",
+        "D": "Seminal vesicle"
+      },
+      "correct_option": "B",
+      "explanation": "The testes contain seminiferous tubules where sperm cells are produced.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0007",
+      "subject": "Biology",
+      "topic": "Nutrition",
+      "question": "Which vitamin is essential for blood clotting?",
+      "options": {
+        "A": "Vitamin A",
+        "B": "Vitamin K",
+        "C": "Vitamin C",
+        "D": "Vitamin D"
+      },
+      "correct_option": "B",
+      "explanation": "Vitamin K is required for the synthesis of clotting factors.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0008",
+      "subject": "Biology",
+      "topic": "Circulatory System",
+      "question": "Which blood vessel carries oxygenated blood from the lungs to the heart?",
+      "options": {
+        "A": "Aorta",
+        "B": "Pulmonary artery",
+        "C": "Pulmonary vein",
+        "D": "Vena cava"
+      },
+      "correct_option": "C",
+      "explanation": "The pulmonary vein carries oxygen-rich blood from the lungs to the left atrium.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0009",
+      "subject": "Biology",
+      "topic": "Classification",
+      "question": "Yeast belongs to which group of organisms?",
+      "options": {
+        "A": "Bacteria",
+        "B": "Protozoa",
+        "C": "Fungi",
+        "D": "Monera"
+      },
+      "correct_option": "C",
+      "explanation": "Yeast is a unicellular fungus.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0010",
+      "subject": "Biology",
+      "topic": "Plant Physiology",
+      "question": "The movement of water through a plant from root to leaf is mainly due to:",
+      "options": {
+        "A": "Osmosis alone",
+        "B": "Diffusion",
+        "C": "Transpiration pull",
+        "D": "Active transport"
+      },
+      "correct_option": "C",
+      "explanation": "Transpiration pulls water up the xylem in a continuous column.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0011",
+      "subject": "Biology",
+      "topic": "Evolution",
+      "question": "The theory of natural selection was proposed by:",
+      "options": {
+        "A": "Gregor Mendel",
+        "B": "Charles Darwin",
+        "C": "Robert Hooke",
+        "D": "Carl Linnaeus"
+      },
+      "correct_option": "B",
+      "explanation": "Darwin proposed that organisms best adapted to their environments survive and reproduce.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0012",
+      "subject": "Biology",
+      "topic": "Homeostasis",
+      "question": "Which organ regulates blood sugar levels?",
+      "options": {
+        "A": "Liver",
+        "B": "Kidney",
+        "C": "Stomach",
+        "D": "Pancreas"
+      },
+      "correct_option": "D",
+      "explanation": "The pancreas releases insulin and glucagon to control blood glucose.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0013",
+      "subject": "Biology",
+      "topic": "Excretion",
+      "question": "Which of the following is excreted through the lungs?",
+      "options": {
+        "A": "Urea",
+        "B": "Carbon dioxide",
+        "C": "Excess salts",
+        "D": "Water vapour only"
+      },
+      "correct_option": "B",
+      "explanation": "Carbon dioxide is a waste product of respiration and is expelled via the lungs.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0014",
+      "subject": "Biology",
+      "topic": "Plant Reproduction",
+      "question": "Pollination is best described as the transfer of pollen from:",
+      "options": {
+        "A": "Stigma to anther",
+        "B": "Anther to stigma",
+        "C": "Ovary to stigma",
+        "D": "Ovary to anther"
+      },
+      "correct_option": "B",
+      "explanation": "Pollination involves transferring pollen from the anther to the stigma.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0015",
+      "subject": "Biology",
+      "topic": "Enzymes",
+      "question": "Enzymes are best described as:",
+      "options": {
+        "A": "Hormones",
+        "B": "Antibodies",
+        "C": "Biological catalysts",
+        "D": "Structural proteins"
+      },
+      "correct_option": "C",
+      "explanation": "Enzymes speed up biochemical reactions without being used up.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0016",
+      "subject": "Biology",
+      "topic": "Transport in Plants",
+      "question": "Which tissue transports manufactured food in plants?",
+      "options": {
+        "A": "Xylem",
+        "B": "Phloem",
+        "C": "Cambium",
+        "D": "Epidermis"
+      },
+      "correct_option": "B",
+      "explanation": "The phloem transports sucrose and other nutrients.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0017",
+      "subject": "Biology",
+      "topic": "Digestive System",
+      "question": "Which enzyme breaks down starch into maltose?",
+      "options": {
+        "A": "Pepsin",
+        "B": "Amylase",
+        "C": "Lipase",
+        "D": "Trypsin"
+      },
+      "correct_option": "B",
+      "explanation": "Amylase converts starch to maltose in the mouth and small intestine.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0018",
+      "subject": "Biology",
+      "topic": "Reproduction",
+      "question": "Which hormone triggers ovulation?",
+      "options": {
+        "A": "FSH",
+        "B": "Progesterone",
+        "C": "LH",
+        "D": "Estrogen"
+      },
+      "correct_option": "C",
+      "explanation": "Luteinizing hormone (LH) causes the release of the mature egg.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0019",
+      "subject": "Biology",
+      "topic": "Cytology",
+      "question": "Who discovered the cell?",
+      "options": {
+        "A": "Robert Hooke",
+        "B": "Charles Darwin",
+        "C": "Schwann",
+        "D": "Pasteur"
+      },
+      "correct_option": "A",
+      "explanation": "Robert Hooke observed cork cells under a microscope in 1665.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0020",
+      "subject": "Biology",
+      "topic": "Ecology",
+      "question": "Which of the following is a biotic factor?",
+      "options": {
+        "A": "Temperature",
+        "B": "pH",
+        "C": "Soil type",
+        "D": "Predators"
+      },
+      "correct_option": "D",
+      "explanation": "Biotic factors are living components of an ecosystem.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0021",
+      "subject": "Biology",
+      "topic": "Respiration",
+      "question": "Which gas is essential for aerobic respiration?",
+      "options": {
+        "A": "Nitrogen",
+        "B": "Oxygen",
+        "C": "Carbon dioxide",
+        "D": "Hydrogen"
+      },
+      "correct_option": "B",
+      "explanation": "Oxygen is required to fully break down glucose to release energy.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0022",
+      "subject": "Biology",
+      "topic": "Sense Organs",
+      "question": "Which part of the eye controls the amount of light entering it?",
+      "options": {
+        "A": "Retina",
+        "B": "Iris",
+        "C": "Lens",
+        "D": "Cornea"
+      },
+      "correct_option": "B",
+      "explanation": "The iris adjusts the pupil size to regulate light entry.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0023",
+      "subject": "Biology",
+      "topic": "Population Studies",
+      "question": "The number of organisms of the same species living in an area is called:",
+      "options": {
+        "A": "Community",
+        "B": "Biosphere",
+        "C": "Population",
+        "D": "Ecosystem"
+      },
+      "correct_option": "C",
+      "explanation": "A population refers to members of one species in a given area.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0024",
+      "subject": "Biology",
+      "topic": "Plant Nutrition",
+      "question": "Which pigment is essential for photosynthesis?",
+      "options": {
+        "A": "Melanin",
+        "B": "Haemoglobin",
+        "C": "Chlorophyll",
+        "D": "Carotene"
+      },
+      "correct_option": "C",
+      "explanation": "Chlorophyll absorbs light energy for photosynthesis.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0025",
+      "subject": "Biology",
+      "topic": "Excretion",
+      "question": "Which organ removes urea from the blood?",
+      "options": {
+        "A": "Heart",
+        "B": "Kidney",
+        "C": "Liver",
+        "D": "Skin"
+      },
+      "correct_option": "B",
+      "explanation": "The kidney filters urea and other waste products from the blood.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0026",
+      "subject": "Biology",
+      "topic": "Reproduction in Plants",
+      "question": "Which part of the flower develops into a fruit?",
+      "options": {
+        "A": "Anther",
+        "B": "Ovary",
+        "C": "Style",
+        "D": "Stigma"
+      },
+      "correct_option": "B",
+      "explanation": "After fertilization, the ovary develops into a fruit.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0027",
+      "subject": "Biology",
+      "topic": "Human Skeleton",
+      "question": "Which type of joint is found at the shoulder?",
+      "options": {
+        "A": "Hinge joint",
+        "B": "Ball and socket joint",
+        "C": "Pivot joint",
+        "D": "Gliding joint"
+      },
+      "correct_option": "B",
+      "explanation": "Ball-and-socket joints allow movement in many directions.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0028",
+      "subject": "Biology",
+      "topic": "Food Tests",
+      "question": "Benedict\u2019s solution is used to test for:",
+      "options": {
+        "A": "Starch",
+        "B": "Protein",
+        "C": "Reducing sugar",
+        "D": "Fats"
+      },
+      "correct_option": "C",
+      "explanation": "Benedict\u2019s test gives a brick-red colour for reducing sugars.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0029",
+      "subject": "Biology",
+      "topic": "Enzymes",
+      "question": "Enzymes work best within a certain temperature range. Beyond this range they:",
+      "options": {
+        "A": "Multiply",
+        "B": "Denature",
+        "C": "Transform",
+        "D": "Freeze"
+      },
+      "correct_option": "B",
+      "explanation": "High temperatures denature enzymes, destroying their active sites.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0030",
+      "subject": "Biology",
+      "topic": "Hormones",
+      "question": "Which hormone regulates the level of calcium in the blood?",
+      "options": {
+        "A": "Insulin",
+        "B": "Thyroxine",
+        "C": "Parathormone",
+        "D": "Adrenaline"
+      },
+      "correct_option": "C",
+      "explanation": "Parathormone from the parathyroid gland controls blood calcium level.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0031",
+      "subject": "Biology",
+      "topic": "Disease Vectors",
+      "question": "Which organism transmits malaria?",
+      "options": {
+        "A": "Housefly",
+        "B": "Aedes mosquito",
+        "C": "Anopheles mosquito",
+        "D": "Tsetse fly"
+      },
+      "correct_option": "C",
+      "explanation": "Female Anopheles mosquitoes transmit Plasmodium species.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0032",
+      "subject": "Biology",
+      "topic": "Transport in Animals",
+      "question": "Which component of blood is responsible for clotting?",
+      "options": {
+        "A": "Plasma",
+        "B": "Platelets",
+        "C": "Red blood cells",
+        "D": "White blood cells"
+      },
+      "correct_option": "B",
+      "explanation": "Platelets release clotting factors that help stop bleeding.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0033",
+      "subject": "Biology",
+      "topic": "Classification",
+      "question": "Which kingdom contains organisms that make their own food?",
+      "options": {
+        "A": "Animalia",
+        "B": "Monera",
+        "C": "Fungi",
+        "D": "Plantae"
+      },
+      "correct_option": "D",
+      "explanation": "Plants are autotrophs and manufacture their food by photosynthesis.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0034",
+      "subject": "Biology",
+      "topic": "Microbiology",
+      "question": "Which instrument is used to sterilize laboratory equipment?",
+      "options": {
+        "A": "Centrifuge",
+        "B": "Autoclave",
+        "C": "Incubator",
+        "D": "Thermometer"
+      },
+      "correct_option": "B",
+      "explanation": "An autoclave uses steam under pressure to sterilize materials.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0035",
+      "subject": "Biology",
+      "topic": "Genetics",
+      "question": "The physical appearance of an organism is its:",
+      "options": {
+        "A": "Genotype",
+        "B": "Phenotype",
+        "C": "Karyotype",
+        "D": "Allele"
+      },
+      "correct_option": "B",
+      "explanation": "Phenotype refers to the observable characteristics.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0036",
+      "subject": "Biology",
+      "topic": "Plant Hormones",
+      "question": "Which plant hormone is responsible for elongation of cells?",
+      "options": {
+        "A": "Auxin",
+        "B": "Ethylene",
+        "C": "Cytokinin",
+        "D": "Gibberellin"
+      },
+      "correct_option": "A",
+      "explanation": "Auxins promote elongation of cells in shoots.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0037",
+      "subject": "Biology",
+      "topic": "Excretion",
+      "question": "The major nitrogenous waste excreted by mammals is:",
+      "options": {
+        "A": "Ammonia",
+        "B": "Urea",
+        "C": "Uric acid",
+        "D": "Creatinine"
+      },
+      "correct_option": "B",
+      "explanation": "Mammals convert toxic ammonia to urea in the liver.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0038",
+      "subject": "Biology",
+      "topic": "Reproduction in Animals",
+      "question": "Which structure nourishes the fetus in humans?",
+      "options": {
+        "A": "Amnion",
+        "B": "Placenta",
+        "C": "Umbilical cord",
+        "D": "Ovary"
+      },
+      "correct_option": "B",
+      "explanation": "The placenta allows exchange of nutrients and wastes between mother and fetus.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0039",
+      "subject": "Biology",
+      "topic": "Plant Reproduction",
+      "question": "Which part of the seed develops into the root?",
+      "options": {
+        "A": "Plumule",
+        "B": "Radicle",
+        "C": "Cotyledon",
+        "D": "Testa"
+      },
+      "correct_option": "B",
+      "explanation": "The radicle is the embryonic root.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0040",
+      "subject": "Biology",
+      "topic": "Ecology",
+      "question": "A group of different populations living together is called a:",
+      "options": {
+        "A": "Community",
+        "B": "Ecosystem",
+        "C": "Habitat",
+        "D": "Niche"
+      },
+      "correct_option": "A",
+      "explanation": "A community includes all populations in an area.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0041",
+      "subject": "Biology",
+      "topic": "Food Chain",
+      "question": "In a food chain, the role of plants is to act as:",
+      "options": {
+        "A": "Primary consumers",
+        "B": "Producers",
+        "C": "Secondary consumers",
+        "D": "Decomposers"
+      },
+      "correct_option": "B",
+      "explanation": "Plants produce food through photosynthesis and support all other trophic levels.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0042",
+      "subject": "Biology",
+      "topic": "Cell Division",
+      "question": "Which process results in the formation of gametes?",
+      "options": {
+        "A": "Mitosis",
+        "B": "Binary fission",
+        "C": "Meiosis",
+        "D": "Spore formation"
+      },
+      "correct_option": "C",
+      "explanation": "Meiosis halves the chromosome number to form gametes.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0043",
+      "subject": "Biology",
+      "topic": "Homeostasis",
+      "question": "Which organ helps regulate body temperature through sweating?",
+      "options": {
+        "A": "Liver",
+        "B": "Skin",
+        "C": "Kidney",
+        "D": "Pancreas"
+      },
+      "correct_option": "B",
+      "explanation": "Sweat glands in the skin cool the body during high temperatures.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0044",
+      "subject": "Biology",
+      "topic": "Nervous System",
+      "question": "The functional unit of the nervous system is the:",
+      "options": {
+        "A": "Neuron",
+        "B": "Dendrite",
+        "C": "Axon",
+        "D": "Myelin sheath"
+      },
+      "correct_option": "A",
+      "explanation": "Neurons transmit electrical impulses.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0045",
+      "subject": "Biology",
+      "topic": "Plant Transport",
+      "question": "Which of the following is conducted through the xylem?",
+      "options": {
+        "A": "Amino acids",
+        "B": "Sugars",
+        "C": "Water and minerals",
+        "D": "Hormones"
+      },
+      "correct_option": "C",
+      "explanation": "Xylem vessels conduct water and mineral salts upward.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0046",
+      "subject": "Biology",
+      "topic": "Reproduction",
+      "question": "Which organ stores sperm before ejaculation?",
+      "options": {
+        "A": "Prostate gland",
+        "B": "Epididymis",
+        "C": "Seminal vesicle",
+        "D": "Vas deferens"
+      },
+      "correct_option": "B",
+      "explanation": "The epididymis stores and matures sperm cells.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0047",
+      "subject": "Biology",
+      "topic": "Microorganisms",
+      "question": "Which of the following is a viral disease?",
+      "options": {
+        "A": "Cholera",
+        "B": "Tetanus",
+        "C": "Measles",
+        "D": "Tuberculosis"
+      },
+      "correct_option": "C",
+      "explanation": "Measles is caused by a virus.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0048",
+      "subject": "Biology",
+      "topic": "Nutrition",
+      "question": "Which of the following is a polysaccharide?",
+      "options": {
+        "A": "Glucose",
+        "B": "Fructose",
+        "C": "Sucrose",
+        "D": "Starch"
+      },
+      "correct_option": "D",
+      "explanation": "Starch is a complex carbohydrate composed of many glucose units.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0049",
+      "subject": "Biology",
+      "topic": "Ecology",
+      "question": "Which organism breaks down dead organic matter?",
+      "options": {
+        "A": "Producer",
+        "B": "Primary consumer",
+        "C": "Decomposer",
+        "D": "Carnivore"
+      },
+      "correct_option": "C",
+      "explanation": "Decomposers such as fungi and bacteria break down organic waste.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0050",
+      "subject": "Biology",
+      "topic": "Transport in Animals",
+      "question": "Which chamber of the heart pumps blood to the body?",
+      "options": {
+        "A": "Right atrium",
+        "B": "Right ventricle",
+        "C": "Left atrium",
+        "D": "Left ventricle"
+      },
+      "correct_option": "D",
+      "explanation": "The left ventricle pumps oxygenated blood to the entire body.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0051",
+      "subject": "Biology",
+      "topic": "Cytology",
+      "question": "Which structure regulates the movement of substances in and out of the cell?",
+      "options": {
+        "A": "Nucleus",
+        "B": "Cell membrane",
+        "C": "Mitochondrion",
+        "D": "Golgi apparatus"
+      },
+      "correct_option": "B",
+      "explanation": "The cell membrane is selectively permeable and controls material movement.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0052",
+      "subject": "Biology",
+      "topic": "Plant Physiology",
+      "question": "Which mineral deficiency causes chlorosis in plants?",
+      "options": {
+        "A": "Iron",
+        "B": "Calcium",
+        "C": "Potassium",
+        "D": "Sulphur"
+      },
+      "correct_option": "A",
+      "explanation": "Iron deficiency prevents chlorophyll formation, leading to yellowing of leaves.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0053",
+      "subject": "Biology",
+      "topic": "Digestive System",
+      "question": "Which organ produces bile?",
+      "options": {
+        "A": "Stomach",
+        "B": "Liver",
+        "C": "Pancreas",
+        "D": "Gall bladder"
+      },
+      "correct_option": "B",
+      "explanation": "The liver produces bile which is stored in the gall bladder.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0054",
+      "subject": "Biology",
+      "topic": "Pollution",
+      "question": "Which gas is primarily responsible for acid rain?",
+      "options": {
+        "A": "Carbon monoxide",
+        "B": "Nitrogen gas",
+        "C": "Sulphur dioxide",
+        "D": "Methane"
+      },
+      "correct_option": "C",
+      "explanation": "Sulphur dioxide dissolves in water vapour to form sulphuric acid.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0055",
+      "subject": "Biology",
+      "topic": "Reproductive System",
+      "question": "The fusion of male and female gametes is called:",
+      "options": {
+        "A": "Mitosis",
+        "B": "Fertilization",
+        "C": "Segregation",
+        "D": "Ovulation"
+      },
+      "correct_option": "B",
+      "explanation": "Fertilization forms a zygote by combining the gametes.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0056",
+      "subject": "Biology",
+      "topic": "Plant Transport",
+      "question": "Translocation of food primarily occurs in the:",
+      "options": {
+        "A": "Xylem vessels",
+        "B": "Phloem tissues",
+        "C": "Cambium layer",
+        "D": "Root hairs"
+      },
+      "correct_option": "B",
+      "explanation": "The phloem transports sugars from leaves to other parts.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0057",
+      "subject": "Biology",
+      "topic": "Genetics",
+      "question": "A unit of inheritance passed from parents to offspring is called:",
+      "options": {
+        "A": "Allele",
+        "B": "Gene",
+        "C": "Chromatid",
+        "D": "Locus"
+      },
+      "correct_option": "B",
+      "explanation": "Genes carry hereditary information.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0058",
+      "subject": "Biology",
+      "topic": "Excretion",
+      "question": "The functional unit of the kidney is the:",
+      "options": {
+        "A": "Neuron",
+        "B": "Nephron",
+        "C": "Alveolus",
+        "D": "Islet cell"
+      },
+      "correct_option": "B",
+      "explanation": "Nephrons filter blood and form urine.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0059",
+      "subject": "Biology",
+      "topic": "Nervous System",
+      "question": "The junction between two neurons is called a:",
+      "options": {
+        "A": "Node",
+        "B": "Synapse",
+        "C": "Gap junction",
+        "D": "Axon terminal"
+      },
+      "correct_option": "B",
+      "explanation": "A synapse allows transmission of nerve impulses between neurons.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0060",
+      "subject": "Biology",
+      "topic": "Reproduction in Plants",
+      "question": "Pollination by insects is known as:",
+      "options": {
+        "A": "Hydrophily",
+        "B": "Zoophily",
+        "C": "Entomophily",
+        "D": "Anemophily"
+      },
+      "correct_option": "C",
+      "explanation": "Entomophily refers to pollination by insects.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0061",
+      "subject": "Biology",
+      "topic": "Cell Division",
+      "question": "Which phase of mitosis involves separation of sister chromatids?",
+      "options": {
+        "A": "Prophase",
+        "B": "Metaphase",
+        "C": "Anaphase",
+        "D": "Telophase"
+      },
+      "correct_option": "C",
+      "explanation": "In anaphase, chromatids are pulled to opposite poles.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0062",
+      "subject": "Biology",
+      "topic": "Receptors",
+      "question": "Which receptor detects changes in light intensity?",
+      "options": {
+        "A": "Olfactory cells",
+        "B": "Rods",
+        "C": "Cones",
+        "D": "Hair cells"
+      },
+      "correct_option": "B",
+      "explanation": "Rods are sensitive to dim light, unlike cones.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0063",
+      "subject": "Biology",
+      "topic": "Classification",
+      "question": "Which group of organisms possesses chitin in their cell walls?",
+      "options": {
+        "A": "Plants",
+        "B": "Animals",
+        "C": "Fungi",
+        "D": "Protists"
+      },
+      "correct_option": "C",
+      "explanation": "Fungal cell walls contain chitin.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0064",
+      "subject": "Biology",
+      "topic": "Photosynthesis",
+      "question": "Which gas is released during photosynthesis?",
+      "options": {
+        "A": "Nitrogen",
+        "B": "Carbon dioxide",
+        "C": "Oxygen",
+        "D": "Hydrogen"
+      },
+      "correct_option": "C",
+      "explanation": "Oxygen is produced from photolysis of water.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0065",
+      "subject": "Biology",
+      "topic": "Reproduction",
+      "question": "Which structure protects the developing embryo in mammals?",
+      "options": {
+        "A": "Amniotic sac",
+        "B": "Fallopian tube",
+        "C": "Cervix",
+        "D": "Prostate"
+      },
+      "correct_option": "A",
+      "explanation": "The amniotic sac cushions and protects the embryo.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0066",
+      "subject": "Biology",
+      "topic": "Cell Organelles",
+      "question": "Which organelle packages and modifies proteins?",
+      "options": {
+        "A": "Lysosome",
+        "B": "Golgi body",
+        "C": "Ribosome",
+        "D": "Centriole"
+      },
+      "correct_option": "B",
+      "explanation": "The Golgi apparatus modifies, packages, and transports proteins.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0067",
+      "subject": "Biology",
+      "topic": "Hormones",
+      "question": "Which hormone increases the heart rate during emergencies?",
+      "options": {
+        "A": "Insulin",
+        "B": "Adrenaline",
+        "C": "Thyroxine",
+        "D": "Cortisol"
+      },
+      "correct_option": "B",
+      "explanation": "Adrenaline prepares the body for 'fight or flight'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0068",
+      "subject": "Biology",
+      "topic": "Plant Anatomy",
+      "question": "Which tissue provides mechanical support in plants?",
+      "options": {
+        "A": "Phloem",
+        "B": "Parenchyma",
+        "C": "Collenchyma",
+        "D": "Meristem"
+      },
+      "correct_option": "C",
+      "explanation": "Collenchyma cells have thickened walls for support.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0069",
+      "subject": "Biology",
+      "topic": "Respiration",
+      "question": "The end products of anaerobic respiration in muscles include:",
+      "options": {
+        "A": "Lactic acid and energy",
+        "B": "Carbon dioxide and energy",
+        "C": "Alcohol and energy",
+        "D": "Water and energy"
+      },
+      "correct_option": "A",
+      "explanation": "Oxygen debt leads to lactic acid accumulation.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0070",
+      "subject": "Biology",
+      "topic": "Circulation",
+      "question": "The largest artery in the human body is the:",
+      "options": {
+        "A": "Pulmonary artery",
+        "B": "Aorta",
+        "C": "Carotid artery",
+        "D": "Femoral artery"
+      },
+      "correct_option": "B",
+      "explanation": "The aorta carries blood from the heart to the body.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0071",
+      "subject": "Biology",
+      "topic": "Ecology",
+      "question": "The ultimate source of energy in an ecosystem is:",
+      "options": {
+        "A": "Plants",
+        "B": "Sun",
+        "C": "Water",
+        "D": "Soil"
+      },
+      "correct_option": "B",
+      "explanation": "Solar energy drives photosynthesis.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0072",
+      "subject": "Biology",
+      "topic": "Human Skeleton",
+      "question": "The bone that protects the brain is the:",
+      "options": {
+        "A": "Rib cage",
+        "B": "Skull",
+        "C": "Pelvis",
+        "D": "Sternum"
+      },
+      "correct_option": "B",
+      "explanation": "The skull encases the brain.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0073",
+      "subject": "Biology",
+      "topic": "Microbiology",
+      "question": "Which microorganism causes cholera?",
+      "options": {
+        "A": "Virus",
+        "B": "Protozoan",
+        "C": "Bacterium",
+        "D": "Fungus"
+      },
+      "correct_option": "C",
+      "explanation": "Vibrio cholerae is a bacterium.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0074",
+      "subject": "Biology",
+      "topic": "Digestive System",
+      "question": "Which structure prevents food from entering the trachea?",
+      "options": {
+        "A": "Uvula",
+        "B": "Epiglottis",
+        "C": "Larynx",
+        "D": "Pharynx"
+      },
+      "correct_option": "B",
+      "explanation": "The epiglottis covers the trachea during swallowing.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0075",
+      "subject": "Biology",
+      "topic": "Reproductive System",
+      "question": "Where does fertilization normally occur in humans?",
+      "options": {
+        "A": "Uterus",
+        "B": "Cervix",
+        "C": "Fallopian tube",
+        "D": "Ovary"
+      },
+      "correct_option": "C",
+      "explanation": "The fallopian tube is the typical site of fertilization.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0076",
+      "subject": "Biology",
+      "topic": "Disease Prevention",
+      "question": "Which method best prevents the spread of malaria?",
+      "options": {
+        "A": "Boiling drinking water",
+        "B": "Sleeping under insecticide-treated nets",
+        "C": "Hand washing",
+        "D": "Vaccination"
+      },
+      "correct_option": "B",
+      "explanation": "Treated nets reduce mosquito bites that transmit malaria.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0077",
+      "subject": "Biology",
+      "topic": "Enzymes",
+      "question": "Enzymes are denatured when exposed to:",
+      "options": {
+        "A": "Cold",
+        "B": "Extreme heat",
+        "C": "Sunlight",
+        "D": "Water"
+      },
+      "correct_option": "B",
+      "explanation": "High temperature destroys enzyme structure.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0078",
+      "subject": "Biology",
+      "topic": "Respiration",
+      "question": "Which organelle is the site of aerobic respiration?",
+      "options": {
+        "A": "Nucleus",
+        "B": "Mitochondrion",
+        "C": "Ribosome",
+        "D": "Vacuole"
+      },
+      "correct_option": "B",
+      "explanation": "Mitochondria generate ATP in aerobic respiration.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0079",
+      "subject": "Biology",
+      "topic": "Homeostasis",
+      "question": "Which organ helps maintain water balance?",
+      "options": {
+        "A": "Heart",
+        "B": "Kidney",
+        "C": "Liver",
+        "D": "Spleen"
+      },
+      "correct_option": "B",
+      "explanation": "The kidney regulates water and ion balance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0080",
+      "subject": "Biology",
+      "topic": "Plant Nutrition",
+      "question": "Which structure absorbs water and minerals from the soil?",
+      "options": {
+        "A": "Stem",
+        "B": "Root hairs",
+        "C": "Leaves",
+        "D": "Flowers"
+      },
+      "correct_option": "B",
+      "explanation": "Root hairs provide a large surface area for water absorption.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0081",
+      "subject": "Biology",
+      "topic": "Digestive System",
+      "question": "Which enzyme converts proteins into peptides?",
+      "options": {
+        "A": "Amylase",
+        "B": "Pepsin",
+        "C": "Lipase",
+        "D": "Maltase"
+      },
+      "correct_option": "B",
+      "explanation": "Pepsin acts on proteins in the stomach.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0082",
+      "subject": "Biology",
+      "topic": "Plant Hormones",
+      "question": "Which hormone promotes fruit ripening?",
+      "options": {
+        "A": "Auxin",
+        "B": "Ethylene",
+        "C": "Gibberellin",
+        "D": "Cytokinin"
+      },
+      "correct_option": "B",
+      "explanation": "Ethylene accelerates fruit ripening.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0083",
+      "subject": "Biology",
+      "topic": "Cell Structure",
+      "question": "Which of the following is found only in plant cells?",
+      "options": {
+        "A": "Mitochondria",
+        "B": "Nucleus",
+        "C": "Cellulose cell wall",
+        "D": "Ribosome"
+      },
+      "correct_option": "C",
+      "explanation": "Plant cells have cellulose walls.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0084",
+      "subject": "Biology",
+      "topic": "Reproduction",
+      "question": "Which process restores the diploid number after gamete fusion?",
+      "options": {
+        "A": "Meiosis",
+        "B": "Fertilization",
+        "C": "Mitosis",
+        "D": "Segregation"
+      },
+      "correct_option": "B",
+      "explanation": "Fertilization combines two haploid cells to form a diploid zygote.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0085",
+      "subject": "Biology",
+      "topic": "Food Chain",
+      "question": "What are animals that feed only on plants called?",
+      "options": {
+        "A": "Omnivores",
+        "B": "Carnivores",
+        "C": "Herbivores",
+        "D": "Scavengers"
+      },
+      "correct_option": "C",
+      "explanation": "Herbivores eat only plant material.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0086",
+      "subject": "Biology",
+      "topic": "Tissues",
+      "question": "Which type of tissue is responsible for movement in animals?",
+      "options": {
+        "A": "Nervous tissue",
+        "B": "Muscle tissue",
+        "C": "Connective tissue",
+        "D": "Epithelial tissue"
+      },
+      "correct_option": "B",
+      "explanation": "Muscle tissue contracts to cause movement.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0087",
+      "subject": "Biology",
+      "topic": "Microorganisms",
+      "question": "Which disease is caused by a protozoan?",
+      "options": {
+        "A": "Typhoid",
+        "B": "Measles",
+        "C": "Malaria",
+        "D": "Influenza"
+      },
+      "correct_option": "C",
+      "explanation": "Malaria is caused by Plasmodium species.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0088",
+      "subject": "Biology",
+      "topic": "Transport in Plants",
+      "question": "The upward movement of water in plants is mainly due to:",
+      "options": {
+        "A": "Root pressure",
+        "B": "Transpiration pull",
+        "C": "Capillarity",
+        "D": "Diffusion"
+      },
+      "correct_option": "B",
+      "explanation": "Transpiration creates negative pressure pulling water upward.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0089",
+      "subject": "Biology",
+      "topic": "Excretion",
+      "question": "Which waste product is removed through the skin?",
+      "options": {
+        "A": "Urea",
+        "B": "Carbon dioxide",
+        "C": "Water and salts",
+        "D": "Bile pigments"
+      },
+      "correct_option": "C",
+      "explanation": "Sweat glands excrete water and dissolved salts.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0090",
+      "subject": "Biology",
+      "topic": "Evolution",
+      "question": "The remains of ancient organisms preserved in rocks are called:",
+      "options": {
+        "A": "Artifacts",
+        "B": "Fossils",
+        "C": "Imprints",
+        "D": "Relics"
+      },
+      "correct_option": "B",
+      "explanation": "Fossils provide evidence for evolution.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0091",
+      "subject": "Biology",
+      "topic": "Plant Physiology",
+      "question": "Which factor does not affect photosynthesis?",
+      "options": {
+        "A": "Light intensity",
+        "B": "Chlorophyll content",
+        "C": "Wind speed",
+        "D": "Carbon dioxide concentration"
+      },
+      "correct_option": "C",
+      "explanation": "Wind speed does not directly influence photosynthesis.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0092",
+      "subject": "Biology",
+      "topic": "Reproduction",
+      "question": "In flowering plants, double fertilization produces the embryo and:",
+      "options": {
+        "A": "Pollen",
+        "B": "Endosperm",
+        "C": "Seed coat",
+        "D": "Ovary"
+      },
+      "correct_option": "B",
+      "explanation": "One sperm fertilizes the egg; the other forms the endosperm.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0093",
+      "subject": "Biology",
+      "topic": "Genetics",
+      "question": "The genetic makeup of an organism refers to its:",
+      "options": {
+        "A": "Phenotype",
+        "B": "Genotype",
+        "C": "Hybrid",
+        "D": "Allele"
+      },
+      "correct_option": "B",
+      "explanation": "Genotype represents inherited genes.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0094",
+      "subject": "Biology",
+      "topic": "Cell Biology",
+      "question": "Which structure is responsible for protein synthesis?",
+      "options": {
+        "A": "Ribosome",
+        "B": "Centriole",
+        "C": "Lysosome",
+        "D": "Vacuole"
+      },
+      "correct_option": "A",
+      "explanation": "Ribosomes assemble amino acids into proteins.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0095",
+      "subject": "Biology",
+      "topic": "Nutrition",
+      "question": "Which class of food is the main source of energy?",
+      "options": {
+        "A": "Proteins",
+        "B": "Carbohydrates",
+        "C": "Vitamins",
+        "D": "Minerals"
+      },
+      "correct_option": "B",
+      "explanation": "Carbohydrates are broken down to release energy.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0096",
+      "subject": "Biology",
+      "topic": "Circulatory System",
+      "question": "The liquid portion of blood is called:",
+      "options": {
+        "A": "Serum",
+        "B": "Plasma",
+        "C": "Lymph",
+        "D": "Platelet fluid"
+      },
+      "correct_option": "B",
+      "explanation": "Plasma carries cells and dissolved substances.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0097",
+      "subject": "Biology",
+      "topic": "Nervous System",
+      "question": "Which part of the brain controls balance and posture?",
+      "options": {
+        "A": "Medulla",
+        "B": "Cerebellum",
+        "C": "Cerebrum",
+        "D": "Thalamus"
+      },
+      "correct_option": "B",
+      "explanation": "The cerebellum coordinates muscular activities.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0098",
+      "subject": "Biology",
+      "topic": "Human Skeleton",
+      "question": "The vertebral column protects the:",
+      "options": {
+        "A": "Heart",
+        "B": "Spinal cord",
+        "C": "Kidneys",
+        "D": "Lungs"
+      },
+      "correct_option": "B",
+      "explanation": "The spinal cord runs through the vertebral column.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0099",
+      "subject": "Biology",
+      "topic": "Plant Reproduction",
+      "question": "The male gamete in flowering plants is contained in the:",
+      "options": {
+        "A": "Ovule",
+        "B": "Anther",
+        "C": "Pollen grain",
+        "D": "Embryo sac"
+      },
+      "correct_option": "C",
+      "explanation": "Pollen grains carry the male gametes.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0100",
+      "subject": "Biology",
+      "topic": "Ecology",
+      "question": "The gradual change in species composition of a community over time is called:",
+      "options": {
+        "A": "Adaptation",
+        "B": "Succession",
+        "C": "Migration",
+        "D": "Competition"
+      },
+      "correct_option": "B",
+      "explanation": "Succession involves the orderly replacement of species.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0101",
+      "subject": "Biology",
+      "topic": "Osmoregulation",
+      "question": "Which structure in amoeba helps in osmoregulation?",
+      "options": {
+        "A": "Pseudopodium",
+        "B": "Contractile vacuole",
+        "C": "Nucleus",
+        "D": "Food vacuole"
+      },
+      "correct_option": "B",
+      "explanation": "The contractile vacuole expels excess water from the cell.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0102",
+      "subject": "Biology",
+      "topic": "Skeleton",
+      "question": "Which part of the skeleton protects the heart and lungs?",
+      "options": {
+        "A": "Vertebrae",
+        "B": "Ribs",
+        "C": "Pelvis",
+        "D": "Skull"
+      },
+      "correct_option": "B",
+      "explanation": "The rib cage protects thoracic organs.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0103",
+      "subject": "Biology",
+      "topic": "Plant Transport",
+      "question": "The upward movement of water in tall trees is aided mainly by:",
+      "options": {
+        "A": "Root hairs",
+        "B": "Capillary action",
+        "C": "Transpiration pull",
+        "D": "Osmosis"
+      },
+      "correct_option": "C",
+      "explanation": "Transpiration pull creates negative pressure drawing water upward.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0104",
+      "subject": "Biology",
+      "topic": "Nutrition",
+      "question": "Which vitamin is essential for blood clotting?",
+      "options": {
+        "A": "Vitamin A",
+        "B": "Vitamin C",
+        "C": "Vitamin K",
+        "D": "Vitamin D"
+      },
+      "correct_option": "C",
+      "explanation": "Vitamin K is required for synthesis of clotting factors.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0105",
+      "subject": "Biology",
+      "topic": "Respiration",
+      "question": "In humans, gaseous exchange occurs in the:",
+      "options": {
+        "A": "Bronchi",
+        "B": "Trachea",
+        "C": "Alveoli",
+        "D": "Larynx"
+      },
+      "correct_option": "C",
+      "explanation": "The alveoli provide a moist surface for gas exchange.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0106",
+      "subject": "Biology",
+      "topic": "Microbiology",
+      "question": "The microorganism responsible for measles is a:",
+      "options": {
+        "A": "Bacterium",
+        "B": "Virus",
+        "C": "Protozoan",
+        "D": "Fungus"
+      },
+      "correct_option": "B",
+      "explanation": "Measles is caused by the measles virus.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0107",
+      "subject": "Biology",
+      "topic": "Genetics",
+      "question": "What term describes different forms of a gene?",
+      "options": {
+        "A": "Chromosomes",
+        "B": "Alleles",
+        "C": "Gametes",
+        "D": "Loci"
+      },
+      "correct_option": "B",
+      "explanation": "Alleles are alternative forms of a gene located on homologous chromosomes.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0108",
+      "subject": "Biology",
+      "topic": "Cell Biology",
+      "question": "Cells that lack a true nucleus are called:",
+      "options": {
+        "A": "Eukaryotic",
+        "B": "Prokaryotic",
+        "C": "Somatic",
+        "D": "Gametic"
+      },
+      "correct_option": "B",
+      "explanation": "Prokaryotic cells such as bacteria lack a membrane-bound nucleus.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0109",
+      "subject": "Biology",
+      "topic": "Excretion",
+      "question": "Which nitrogenous waste is excreted by birds?",
+      "options": {
+        "A": "Ammonia",
+        "B": "Urea",
+        "C": "Uric acid",
+        "D": "Creatinine"
+      },
+      "correct_option": "C",
+      "explanation": "Uric acid conserves water and is excreted as a paste by birds.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0110",
+      "subject": "Biology",
+      "topic": "Plant Reproduction",
+      "question": "The transfer of pollen from the anther to the stigma is called:",
+      "options": {
+        "A": "Fertilization",
+        "B": "Pollination",
+        "C": "Germination",
+        "D": "Meiosis"
+      },
+      "correct_option": "B",
+      "explanation": "Pollination precedes fertilization in flowering plants.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0111",
+      "subject": "Biology",
+      "topic": "Nutrition",
+      "question": "Which enzyme breaks down starch into maltose?",
+      "options": {
+        "A": "Lipase",
+        "B": "Lactase",
+        "C": "Amylase",
+        "D": "Pepsin"
+      },
+      "correct_option": "C",
+      "explanation": "Amylase acts on starch to produce maltose.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0112",
+      "subject": "Biology",
+      "topic": "Reproductive System",
+      "question": "Which hormone triggers ovulation in females?",
+      "options": {
+        "A": "FSH",
+        "B": "LH",
+        "C": "Progesterone",
+        "D": "Estrogen"
+      },
+      "correct_option": "B",
+      "explanation": "LH surge causes the release of the mature egg.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0113",
+      "subject": "Biology",
+      "topic": "Ecology",
+      "question": "Organisms that feed on dead organic matter are called:",
+      "options": {
+        "A": "Producers",
+        "B": "Consumers",
+        "C": "Decomposers",
+        "D": "Herbivores"
+      },
+      "correct_option": "C",
+      "explanation": "Decomposers break down dead organic matter, releasing nutrients.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0114",
+      "subject": "Biology",
+      "topic": "Circulation",
+      "question": "Which component of blood is responsible for forming clots?",
+      "options": {
+        "A": "Red blood cells",
+        "B": "White blood cells",
+        "C": "Plasma",
+        "D": "Platelets"
+      },
+      "correct_option": "D",
+      "explanation": "Platelets help in blood clotting.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0115",
+      "subject": "Biology",
+      "topic": "Nervous System",
+      "question": "Which part of the neuron receives impulses?",
+      "options": {
+        "A": "Axon",
+        "B": "Dendrites",
+        "C": "Myelin sheath",
+        "D": "Node of Ranvier"
+      },
+      "correct_option": "B",
+      "explanation": "Dendrites receive impulses and transmit them to the cell body.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0116",
+      "subject": "Biology",
+      "topic": "Environment",
+      "question": "The major cause of ozone layer depletion is:",
+      "options": {
+        "A": "Carbon dioxide",
+        "B": "CFCs",
+        "C": "Nitrogen gas",
+        "D": "Methane"
+      },
+      "correct_option": "B",
+      "explanation": "Chlorofluorocarbons break down ozone molecules.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0117",
+      "subject": "Biology",
+      "topic": "Plant Anatomy",
+      "question": "Which tissue is responsible for secondary growth in plants?",
+      "options": {
+        "A": "Xylem",
+        "B": "Cork cambium",
+        "C": "Phloem",
+        "D": "Parenchyma"
+      },
+      "correct_option": "B",
+      "explanation": "The cork cambium produces secondary tissues that increase thickness.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0118",
+      "subject": "Biology",
+      "topic": "Respiration",
+      "question": "The process of breaking down glucose in the absence of oxygen is called:",
+      "options": {
+        "A": "Glycolysis",
+        "B": "Anaerobic respiration",
+        "C": "Aerobic respiration",
+        "D": "Photosynthesis"
+      },
+      "correct_option": "B",
+      "explanation": "Anaerobic respiration occurs without oxygen.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0119",
+      "subject": "Biology",
+      "topic": "Reproduction",
+      "question": "Which of these is a sexually transmitted infection?",
+      "options": {
+        "A": "Chickenpox",
+        "B": "HIV/AIDS",
+        "C": "Malaria",
+        "D": "Measles"
+      },
+      "correct_option": "B",
+      "explanation": "HIV is transmitted through sexual contact and blood exposure.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0120",
+      "subject": "Biology",
+      "topic": "Homeostasis",
+      "question": "Which organ regulates blood glucose level?",
+      "options": {
+        "A": "Kidney",
+        "B": "Liver",
+        "C": "Stomach",
+        "D": "Spleen"
+      },
+      "correct_option": "B",
+      "explanation": "The liver converts excess glucose to glycogen.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0121",
+      "subject": "Biology",
+      "topic": "Plant Nutrition",
+      "question": "Which pigment absorbs light energy for photosynthesis?",
+      "options": {
+        "A": "Carotene",
+        "B": "Xanthophyll",
+        "C": "Chlorophyll",
+        "D": "Melanin"
+      },
+      "correct_option": "C",
+      "explanation": "Chlorophyll absorbs light necessary for photosynthesis.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0122",
+      "subject": "Biology",
+      "topic": "Microorganisms",
+      "question": "Which disease is transmitted through contaminated water?",
+      "options": {
+        "A": "Tetanus",
+        "B": "Cholera",
+        "C": "Tuberculosis",
+        "D": "Rabies"
+      },
+      "correct_option": "B",
+      "explanation": "Cholera spreads via water contaminated with Vibrio cholerae.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0123",
+      "subject": "Biology",
+      "topic": "Nervous System",
+      "question": "The part of the brain responsible for breathing is the:",
+      "options": {
+        "A": "Cerebrum",
+        "B": "Cerebellum",
+        "C": "Medulla oblongata",
+        "D": "Pons"
+      },
+      "correct_option": "C",
+      "explanation": "The medulla controls involuntary actions such as breathing.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0124",
+      "subject": "Biology",
+      "topic": "Cell Biology",
+      "question": "Which structure is the site of photosynthesis?",
+      "options": {
+        "A": "Mitochondrion",
+        "B": "Chloroplast",
+        "C": "Ribosome",
+        "D": "Nucleus"
+      },
+      "correct_option": "B",
+      "explanation": "Chloroplasts contain chlorophyll for photosynthesis.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0125",
+      "subject": "Biology",
+      "topic": "Genetics",
+      "question": "The physical expression of a gene is known as:",
+      "options": {
+        "A": "Genotype",
+        "B": "Hybrid",
+        "C": "Phenotype",
+        "D": "Allele"
+      },
+      "correct_option": "C",
+      "explanation": "Phenotype refers to observable characteristics.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0126",
+      "subject": "Biology",
+      "topic": "Plant Reproduction",
+      "question": "Seeds dispersed by wind usually possess:",
+      "options": {
+        "A": "Hooks",
+        "B": "Wings or hairs",
+        "C": "Hard shells",
+        "D": "Juicy flesh"
+      },
+      "correct_option": "B",
+      "explanation": "Wing-like structures aid wind dispersal.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0127",
+      "subject": "Biology",
+      "topic": "Blood",
+      "question": "Red blood cells are formed in the:",
+      "options": {
+        "A": "Liver",
+        "B": "Bone marrow",
+        "C": "Heart",
+        "D": "Spleen"
+      },
+      "correct_option": "B",
+      "explanation": "Bone marrow is the main site of erythropoiesis.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0128",
+      "subject": "Biology",
+      "topic": "Respiration",
+      "question": "What is the main product of anaerobic respiration in yeast?",
+      "options": {
+        "A": "Lactic acid",
+        "B": "Alcohol",
+        "C": "Water",
+        "D": "Carbon monoxide"
+      },
+      "correct_option": "B",
+      "explanation": "Yeast produce ethanol during anaerobic respiration.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0129",
+      "subject": "Biology",
+      "topic": "Reproduction",
+      "question": "Which structure protects the developing embryo in birds?",
+      "options": {
+        "A": "Placenta",
+        "B": "Amnion",
+        "C": "Egg shell",
+        "D": "Yolk sac"
+      },
+      "correct_option": "C",
+      "explanation": "The hard calcified shell protects the embryo.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0130",
+      "subject": "Biology",
+      "topic": "Ecology",
+      "question": "A group of organisms of the same species living in an area is called a:",
+      "options": {
+        "A": "Community",
+        "B": "Population",
+        "C": "Ecosystem",
+        "D": "Habitat"
+      },
+      "correct_option": "B",
+      "explanation": "A population consists of individuals of the same species.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0131",
+      "subject": "Biology",
+      "topic": "Cell Division",
+      "question": "Which process produces gametes?",
+      "options": {
+        "A": "Mitosis",
+        "B": "Binary fission",
+        "C": "Meiosis",
+        "D": "Budding"
+      },
+      "correct_option": "C",
+      "explanation": "Meiosis reduces chromosome number by half to form gametes.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0132",
+      "subject": "Biology",
+      "topic": "Plant Anatomy",
+      "question": "Which of the following conducts water in plants?",
+      "options": {
+        "A": "Companion cells",
+        "B": "Phloem",
+        "C": "Xylem",
+        "D": "Cambium"
+      },
+      "correct_option": "C",
+      "explanation": "Xylem vessels conduct water and minerals.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0133",
+      "subject": "Biology",
+      "topic": "Homeostasis",
+      "question": "Which hormone regulates water reabsorption in the kidney?",
+      "options": {
+        "A": "Insulin",
+        "B": "ADH",
+        "C": "Glucagon",
+        "D": "Progesterone"
+      },
+      "correct_option": "B",
+      "explanation": "ADH increases water reabsorption in kidney tubules.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0134",
+      "subject": "Biology",
+      "topic": "Plant Physiology",
+      "question": "Phototropism in plants is a response to:",
+      "options": {
+        "A": "Water",
+        "B": "Touch",
+        "C": "Light",
+        "D": "Gravity"
+      },
+      "correct_option": "C",
+      "explanation": "Phototropism is growth toward or away from light.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0135",
+      "subject": "Biology",
+      "topic": "Human Physiology",
+      "question": "Which structure stores urine temporarily?",
+      "options": {
+        "A": "Ureter",
+        "B": "Kidney",
+        "C": "Bladder",
+        "D": "Urethra"
+      },
+      "correct_option": "C",
+      "explanation": "The bladder stores urine until excretion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0136",
+      "subject": "Biology",
+      "topic": "Microorganisms",
+      "question": "Which organism causes tetanus?",
+      "options": {
+        "A": "Clostridium tetani",
+        "B": "Vibrio cholerae",
+        "C": "Plasmodium falciparum",
+        "D": "Treponema pallidum"
+      },
+      "correct_option": "A",
+      "explanation": "Tetanus is caused by the bacterium Clostridium tetani.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0137",
+      "subject": "Biology",
+      "topic": "Nutrition",
+      "question": "Which process involves the movement of digested food from the intestine into the bloodstream?",
+      "options": {
+        "A": "Assimilation",
+        "B": "Absorption",
+        "C": "Ingestion",
+        "D": "Egestion"
+      },
+      "correct_option": "B",
+      "explanation": "Absorption occurs mainly in the small intestine.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0138",
+      "subject": "Biology",
+      "topic": "Plant Transport",
+      "question": "Which pressure helps in the upward movement of water from roots?",
+      "options": {
+        "A": "Turgor pressure",
+        "B": "Root pressure",
+        "C": "Plasmolysis",
+        "D": "Guttation"
+      },
+      "correct_option": "B",
+      "explanation": "Root pressure pushes water into the xylem.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0139",
+      "subject": "Biology",
+      "topic": "Nervous System",
+      "question": "Which neuron carries impulses from sense organs to the CNS?",
+      "options": {
+        "A": "Motor neuron",
+        "B": "Interneuron",
+        "C": "Sensory neuron",
+        "D": "Relay neuron"
+      },
+      "correct_option": "C",
+      "explanation": "Sensory neurons transmit impulses to the CNS.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0140",
+      "subject": "Biology",
+      "topic": "Human Health",
+      "question": "Which of the following is NOT a waterborne disease?",
+      "options": {
+        "A": "Cholera",
+        "B": "Dysentery",
+        "C": "Typhoid",
+        "D": "Tuberculosis"
+      },
+      "correct_option": "D",
+      "explanation": "Tuberculosis spreads through air, not water.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0141",
+      "subject": "Biology",
+      "topic": "Genetics",
+      "question": "A cross between two individuals with identical alleles is called:",
+      "options": {
+        "A": "Monohybrid cross",
+        "B": "Homozygous cross",
+        "C": "Dihybrid cross",
+        "D": "Test cross"
+      },
+      "correct_option": "B",
+      "explanation": "Homozygous organisms have identical alleles.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0142",
+      "subject": "Biology",
+      "topic": "Plant Physiology",
+      "question": "Which structure controls the opening and closing of stomata?",
+      "options": {
+        "A": "Guard cells",
+        "B": "Palisade cells",
+        "C": "Epidermal cells",
+        "D": "Vascular bundles"
+      },
+      "correct_option": "A",
+      "explanation": "Guard cells control stomatal aperture.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0143",
+      "subject": "Biology",
+      "topic": "Circulation",
+      "question": "Which blood vessels carry blood toward the heart?",
+      "options": {
+        "A": "Arteries",
+        "B": "Veins",
+        "C": "Capillaries",
+        "D": "Lymphatics"
+      },
+      "correct_option": "B",
+      "explanation": "Veins return blood to the heart.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0144",
+      "subject": "Biology",
+      "topic": "Classification",
+      "question": "Which kingdom contains organisms that are multicellular and photosynthetic?",
+      "options": {
+        "A": "Animalia",
+        "B": "Plantae",
+        "C": "Fungi",
+        "D": "Protista"
+      },
+      "correct_option": "B",
+      "explanation": "Plants are multicellular autotrophs.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0145",
+      "subject": "Biology",
+      "topic": "Reproduction",
+      "question": "Which of these is an asexual method of reproduction?",
+      "options": {
+        "A": "Fertilization",
+        "B": "Binary fission",
+        "C": "Conjugation",
+        "D": "Copulation"
+      },
+      "correct_option": "B",
+      "explanation": "Binary fission produces identical offspring without gametes.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0146",
+      "subject": "Biology",
+      "topic": "Homeostasis",
+      "question": "Which organ helps regulate body temperature through sweating?",
+      "options": {
+        "A": "Kidney",
+        "B": "Skin",
+        "C": "Liver",
+        "D": "Pancreas"
+      },
+      "correct_option": "B",
+      "explanation": "Sweat glands help cool the body.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0147",
+      "subject": "Biology",
+      "topic": "Human Skeleton",
+      "question": "The longest bone in the human body is the:",
+      "options": {
+        "A": "Humerus",
+        "B": "Tibia",
+        "C": "Femur",
+        "D": "Fibula"
+      },
+      "correct_option": "C",
+      "explanation": "The femur is the longest and strongest bone.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0148",
+      "subject": "Biology",
+      "topic": "Plant Anatomy",
+      "question": "Which part of the leaf contains the highest number of chloroplasts?",
+      "options": {
+        "A": "Epidermis",
+        "B": "Palisade mesophyll",
+        "C": "Spongy mesophyll",
+        "D": "Guard cells"
+      },
+      "correct_option": "B",
+      "explanation": "The palisade layer is specialized for photosynthesis.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0149",
+      "subject": "Biology",
+      "topic": "Disease",
+      "question": "Which disease is transmitted by tsetse flies?",
+      "options": {
+        "A": "Yellow fever",
+        "B": "Sleeping sickness",
+        "C": "River blindness",
+        "D": "Elephantiasis"
+      },
+      "correct_option": "B",
+      "explanation": "Sleeping sickness is caused by Trypanosoma and transmitted by tsetse flies.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0150",
+      "subject": "Biology",
+      "topic": "Enzymes",
+      "question": "Enzymes work best at a specific temperature known as the:",
+      "options": {
+        "A": "Activation point",
+        "B": "Reaction energy",
+        "C": "Optimum temperature",
+        "D": "Thermal limit"
+      },
+      "correct_option": "C",
+      "explanation": "Enzymes function fastest at their optimum temperature.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "BIO0151",
+      "subject": "Biology",
+      "topic": "Plant Anatomy",
+      "question": "Study the diagram provided (a transverse section of a dicot stem) and choose the correct answer. The labelled part is responsible for conducting water and dissolved mineral salts upward in the plant. What is the name of the labelled tissue?",
+      "options": {
+        "A": "Epidermis",
+        "B": "Xylem",
+        "C": "Phloem",
+        "D": "Cortex"
+      },
+      "correct_option": "B",
+      "explanation": "The xylem conducts water and mineral salts from the roots to other parts of the plant. In a dicot stem, it is located toward the inner side of the vascular bundle.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_151.png",
+      "diagram_id": "BIO_DIAG_151",
+      "diagram_theme": "Transverse section of a dicot stem"
+    },
+    {
+      "id": "BIO0152",
+      "subject": "Biology",
+      "topic": "Cell Biology",
+      "question": "Study the diagram provided (a labeled animal cell) and choose the correct answer. The labelled organelle controls all cellular activities and contains genetic material. What is the name of this organelle?",
+      "options": {
+        "A": "Mitochondrion",
+        "B": "Chloroplast",
+        "C": "Nucleus",
+        "D": "Golgi apparatus"
+      },
+      "correct_option": "C",
+      "explanation": "The nucleus contains the cell's genetic material and controls its activities, making it the regulatory center of the cell.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_152.png",
+      "diagram_id": "BIO_DIAG_152",
+      "diagram_theme": "Labeled animal cell"
+    },
+    {
+      "id": "BIO0153",
+      "subject": "Biology",
+      "topic": "Reproduction",
+      "question": "Study the diagram provided (a longitudinal section of a flower) and choose the correct answer. The labelled structure is responsible for producing female gametes in flowering plants. What is the name of this structure?",
+      "options": {
+        "A": "Ovary",
+        "B": "Testis",
+        "C": "Uterus",
+        "D": "Fallopian tube"
+      },
+      "correct_option": "A",
+      "explanation": "The ovary is the part of the flower that contains ovules, which develop into seeds after fertilization.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_153.png",
+      "diagram_id": "BIO_DIAG_153",
+      "diagram_theme": "Longitudinal section of a flower"
+    },
+    {
+      "id": "BIO0154",
+      "subject": "Biology",
+      "topic": "Respiration",
+      "question": "Study the diagram provided (the structure of a human alveolus) and choose the correct answer. The labelled structure is the site of gaseous exchange in the lungs. What is the name of this structure?",
+      "options": {
+        "A": "Bronchus",
+        "B": "Trachea",
+        "C": "Alveolus",
+        "D": "Larynx"
+      },
+      "correct_option": "C",
+      "explanation": "The alveolus is the tiny air sac in the lungs where oxygen diffuses into the blood and carbon dioxide diffuses out.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_154.png",
+      "diagram_id": "BIO_DIAG_154",
+      "diagram_theme": "Human alveolus structure"
+    },
+    {
+      "id": "BIO0155",
+      "subject": "Biology",
+      "topic": "Human Anatomy",
+      "question": "Study the diagram provided (a cross-section of an artery) and choose the correct answer. The labelled structure is a thick-walled blood vessel that carries blood away from the heart. What is this vessel?",
+      "options": {
+        "A": "Artery",
+        "B": "Vein",
+        "C": "Capillary",
+        "D": "Lymph vessel"
+      },
+      "correct_option": "A",
+      "explanation": "Arteries have thick muscular and elastic walls that enable them to withstand high pressure as they carry blood away from the heart.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_155.png",
+      "diagram_id": "BIO_DIAG_155",
+      "diagram_theme": "Cross-section of an artery"
+    },
+    {
+      "id": "BIO0156_M1",
+      "subject": "Biology",
+      "topic": "Blood Circulation",
+      "question": "Study the diagram provided and choose the correct answer. The chamber labelled in the diagram is responsible for pumping oxygenated blood to the rest of the body. Which chamber is it?",
+      "options": {
+        "A": "Right atrium",
+        "B": "Left ventricle",
+        "C": "Right ventricle",
+        "D": "Left atrium"
+      },
+      "correct_option": "B",
+      "explanation": "The left ventricle has the thickest muscular walls, enabling it to pump oxygenated blood at high pressure into the aorta and throughout the body.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_156.png",
+      "diagram_id": "BIO_DIAG_156",
+      "diagram_theme": "Human heart labeled diagram"
+    },
+    {
+      "id": "BIO0157",
+      "subject": "Biology",
+      "topic": "Transport in Plants",
+      "question": "Study the diagram provided and choose the correct answer. The labelled structure is responsible for absorbing water and mineral salts from the soil. What is this structure?",
+      "options": {
+        "A": "Root hair",
+        "B": "Xylem vessel",
+        "C": "Phloem sieve tube",
+        "D": "Cortex"
+      },
+      "correct_option": "A",
+      "explanation": "Root hairs increase the surface area of the root, enabling efficient absorption of water and mineral salts from the soil.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_157.png",
+      "diagram_id": "BIO_DIAG_157",
+      "diagram_theme": "Root hair cell absorbing water"
+    },
+    {
+      "id": "BIO0158",
+      "subject": "Biology",
+      "topic": "Reproduction",
+      "question": "Study the diagram provided and choose the correct answer. The stages shown in the diagram involve the reduction division that produces gametes in sexually reproducing organisms. What process is represented?",
+      "options": {
+        "A": "Spermatogenesis",
+        "B": "Fertilization",
+        "C": "Mitosis",
+        "D": "Meiosis"
+      },
+      "correct_option": "D",
+      "explanation": "Meiosis is the type of cell division that reduces the chromosome number by half, producing gametes. The stages shown in the diagram reflect events such as crossing over and separation of homologous chromosomes.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_158.png",
+      "diagram_id": "BIO_DIAG_158",
+      "diagram_theme": "Stages of meiosis"
+    },
+    {
+      "id": "BIO0159",
+      "subject": "Biology",
+      "topic": "Ecology",
+      "question": "Study the diagram provided and choose the correct answer. The illustration shows multiple feeding relationships among different organisms in an ecosystem. What does the diagram represent?",
+      "options": {
+        "A": "Food chain",
+        "B": "Food web",
+        "C": "Carbon cycle",
+        "D": "Energy pyramid"
+      },
+      "correct_option": "B",
+      "explanation": "A food web consists of interconnected food chains showing multiple feeding relationships within an ecosystem.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_159.png",
+      "diagram_id": "BIO_DIAG_159",
+      "diagram_theme": "Food web showing interactions"
+    },
+    {
+      "id": "BIO0161",
+      "subject": "Biology",
+      "topic": "Cell Biology",
+      "question": "Study the diagram provided and follow the instructions: Identify the structure that is unique to a plant cell.",
+      "options": {
+        "A": "Centrioles",
+        "B": "Cell wall",
+        "C": "Lysosomes",
+        "D": "Cilia"
+      },
+      "correct_option": "B",
+      "explanation": "Plant cells have a rigid cell wall made of cellulose, which provides structural support. This structure is not found in animal cells.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_161.png",
+      "diagram_id": "BIO_DIAG_161",
+      "diagram_theme": "Plant cell diagram highlighting the cell wall"
+    },
+    {
+      "id": "BIO0162",
+      "subject": "Biology",
+      "topic": "Cell Biology",
+      "question": "Study the diagram provided and follow the instructions: Determine which type of cell is shown based on the labeled structures.",
+      "options": {
+        "A": "Animal cell",
+        "B": "Plant cell",
+        "C": "Bacterial cell",
+        "D": "Fungal cell"
+      },
+      "correct_option": "B",
+      "explanation": "The diagram shows key plant cell structures such as a large central vacuole, chloroplasts, and a rigid cell wall, which are not present in animal cells.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_162.png",
+      "diagram_id": "BIO_DIAG_162",
+      "diagram_theme": "Labeled plant cell with key structures highlighted"
+    },
+    {
+      "id": "BIO0163",
+      "subject": "Biology",
+      "topic": "Nervous System",
+      "question": "Study the diagram provided and follow the instructions: Identify the long, slender projection responsible for transmitting nerve impulses away from the cell body.",
+      "options": {
+        "A": "Axon",
+        "B": "Dendrite",
+        "C": "Node of Ranvier",
+        "D": "Cell body"
+      },
+      "correct_option": "A",
+      "explanation": "The axon is the elongated fiber of a neuron that carries electrical impulses away from the cell body toward other neurons or effectors.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_163.png",
+      "diagram_id": "BIO_DIAG_163",
+      "diagram_theme": "Labeled motor neuron highlighting axon"
+    },
+    {
+      "id": "BIO0164",
+      "subject": "Biology",
+      "topic": "Excretion",
+      "question": "Study the diagram provided and follow the instructions: Identify the structure where ultrafiltration first occurs in the nephron.",
+      "options": {
+        "A": "Bowman's capsule",
+        "B": "Loop of Henle",
+        "C": "Collecting duct",
+        "D": "Renal artery"
+      },
+      "correct_option": "A",
+      "explanation": "Ultrafiltration takes place inside Bowman's capsule, where blood is filtered under high pressure from the glomerulus.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_164.png",
+      "diagram_id": "BIO_DIAG_164",
+      "diagram_theme": "Labeled nephron structure highlighting Bowman's capsule"
+    },
+    {
+      "id": "BIO0165",
+      "subject": "Biology",
+      "topic": "Genetics",
+      "question": "Study the diagram provided and follow the instructions: Identify the chromosome pair that consists of two chromosomes carrying the same genes at the same loci.",
+      "options": {
+        "A": "Homologous chromosomes",
+        "B": "Chromatids",
+        "C": "Alleles",
+        "D": "Genes"
+      },
+      "correct_option": "A",
+      "explanation": "Homologous chromosomes are pairs of chromosomes that carry the same genes at the same loci, one inherited from each parent.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_165.png",
+      "diagram_id": "BIO_DIAG_165",
+      "diagram_theme": "Pair of homologous chromosomes"
+    },
+    {
+      "id": "BIO0166",
+      "subject": "Biology",
+      "topic": "Respiration",
+      "question": "Study the diagram provided and follow the instructions: Identify the structure responsible for contracting and relaxing to change thoracic cavity volume during breathing.",
+      "options": {
+        "A": "Diaphragm",
+        "B": "Intercostal muscles",
+        "C": "Bronchiole",
+        "D": "Rib cage"
+      },
+      "correct_option": "A",
+      "explanation": "The diaphragm is a dome-shaped muscle that contracts to increase thoracic cavity volume during inhalation and relaxes during exhalation, making it the primary muscle of breathing.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_166.png",
+      "diagram_id": "BIO_DIAG_166",
+      "diagram_theme": "Mechanism of breathing \u2014 diaphragm movement"
+    },
+    {
+      "id": "BIO0167",
+      "subject": "Biology",
+      "topic": "Evolution",
+      "question": "Study the diagram provided and follow the instructions: Identify the evolutionary process demonstrated by differences in beak shapes among Darwin\u2019s finches.",
+      "options": {
+        "A": "Natural selection",
+        "B": "Mutation",
+        "C": "Speciation",
+        "D": "Adaptation"
+      },
+      "correct_option": "A",
+      "explanation": "Darwin\u2019s finches developed different beak shapes due to natural selection, where environmental pressures favored individuals with beak shapes best suited for available food sources.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_167.png",
+      "diagram_id": "BIO_DIAG_167",
+      "diagram_theme": "Darwin\u2019s finches beak variation"
+    },
+    {
+      "id": "BIO0168",
+      "subject": "Biology",
+      "topic": "Reproductive System",
+      "question": "Study the diagram provided and follow the instructions: Identify the organ responsible for producing female gametes.",
+      "options": {
+        "A": "Uterus",
+        "B": "Ovary",
+        "C": "Fallopian tube",
+        "D": "Cervix"
+      },
+      "correct_option": "B",
+      "explanation": "The ovaries are responsible for producing female gametes (ova) and secreting hormones such as estrogen and progesterone.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_168.png",
+      "diagram_id": "BIO_DIAG_168",
+      "diagram_theme": "Female reproductive system labeled"
+    },
+    {
+      "id": "BIO0169",
+      "subject": "Biology",
+      "topic": "Genetics",
+      "question": "Study the diagram provided and follow the instructions: Identify the type of diagram used to track inheritance of traits across generations.",
+      "options": {
+        "A": "Punnett square",
+        "B": "Pedigree chart",
+        "C": "Karyotype",
+        "D": "Genetic cross"
+      },
+      "correct_option": "B",
+      "explanation": "A pedigree chart is used to show how traits are inherited through multiple generations, using standardized symbols to represent individuals and relationships.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_169.png",
+      "diagram_id": "BIO_DIAG_169",
+      "diagram_theme": "Pedigree chart showing inheritance pattern"
+    },
+    {
+      "id": "BIO0170",
+      "subject": "Biology",
+      "topic": "Digestive System",
+      "question": "Study the diagram provided carefully and identify the organ labeled X in the digestive system. Choose the correct answer from the options below.",
+      "options": {
+        "A": "Pancreas",
+        "B": "Liver",
+        "C": "Stomach",
+        "D": "Small intestine"
+      },
+      "correct_option": "C",
+      "explanation": "The stomach is located between the esophagus and the small intestine. It is shown as a muscular sac-like structure in the diagram and is responsible for churning food and beginning protein digestion.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_170.png",
+      "diagram_id": "BIO_DIAG_170",
+      "diagram_theme": "Human digestive system labeling stomach"
+    },
+    {
+      "id": "BIO0171",
+      "subject": "Biology",
+      "topic": "Plant Nutrition",
+      "question": "Study the diagram provided and identify the organelle shown.",
+      "options": {
+        "A": "Chloroplast",
+        "B": "Nucleus",
+        "C": "Mitochondrion",
+        "D": "Vacuole"
+      },
+      "correct_option": "A",
+      "explanation": "The diagram shows grana and stroma, which are internal structures found only in chloroplasts. Grana are stacks of thylakoids where light-dependent reactions occur, and the stroma is the fluid-filled space where the Calvin cycle takes place.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_171.png",
+      "diagram_id": "BIO_DIAG_171",
+      "diagram_theme": "Structure of a chloroplast (grana, stroma)"
+    },
+    {
+      "id": "BIO0172",
+      "subject": "Biology",
+      "topic": "Skeleton and Movement",
+      "question": "Study the diagram provided and identify the type of joint shown.",
+      "options": {
+        "A": "Ball-and-socket joint",
+        "B": "Hinge joint",
+        "C": "Pivot joint",
+        "D": "Gliding joint"
+      },
+      "correct_option": "A",
+      "explanation": "The diagram represents the human shoulder joint, which is a ball-and-socket joint. This type of joint allows movement in multiple directions, including rotation, making it one of the most flexible joints in the body.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_172.png",
+      "diagram_id": "BIO_DIAG_172",
+      "diagram_theme": "Human shoulder joint diagram"
+    },
+    {
+      "id": "BIO0173",
+      "subject": "Biology",
+      "topic": "Circulatory System",
+      "question": "Study the diagram provided and identify the type of blood vessel shown.",
+      "options": {
+        "A": "Artery",
+        "B": "Vein",
+        "C": "Capillary",
+        "D": "Lymph vessel"
+      },
+      "correct_option": "A",
+      "explanation": "The diagram represents a transverse section of an artery, which has a thick muscular wall and a narrow lumen. Arteries possess thick elastic layers to withstand high pressure from blood pumped directly by the heart.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_173.png",
+      "diagram_id": "BIO_DIAG_173",
+      "diagram_theme": "Transverse section of an artery"
+    },
+    {
+      "id": "BIO0174",
+      "subject": "Biology",
+      "topic": "Ear and Hearing",
+      "question": "Study the diagram provided and identify the part of the ear labelled I.",
+      "options": {
+        "A": "Cochlea",
+        "B": "Eardrum",
+        "C": "Auditory canal",
+        "D": "Ossicles"
+      },
+      "correct_option": "A",
+      "explanation": "The cochlea is the spiral-shaped structure in the inner ear responsible for converting sound vibrations into electrical impulses that are sent to the brain. Its distinctive coiled shape makes it easily recognizable in diagrams of the ear.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_174.png",
+      "diagram_id": "BIO_DIAG_174",
+      "diagram_theme": "Structure of the human ear"
+    },
+    {
+      "id": "BIO0175",
+      "subject": "Biology",
+      "topic": "Ear and Hearing",
+      "question": "Study the diagram provided and choose the correct answer. Carefully observe and identify the part labelled IV from the options provided.",
+      "options": {
+        "A": "Cochlea",
+        "B": "Eardrum",
+        "C": "Auditory canal",
+        "D": "Ossicles"
+      },
+      "correct_option": "C",
+      "explanation": "The diagram highlights the outer opening of the ear leading inward, which is the auditory canal. It functions as a passage through which sound waves travel toward the eardrum.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_175.png",
+      "diagram_id": "BIO_DIAG_175",
+      "diagram_theme": "Labeled outer ear showing the auditory canal"
+    },
+    {
+      "id": "BIO0176",
+      "subject": "Biology",
+      "topic": "Transport in Plants",
+      "question": "Study the diagram provided and choose the correct answer. Carefully observe the labeled structure 'X' in the diagram and select the option that correctly identifies the plant part involved in water absorption.",
+      "options": {
+        "A": "Xylem vessel",
+        "B": "Phloem sieve tube",
+        "C": "Root hair",
+        "D": "Companion cell"
+      },
+      "correct_option": "C",
+      "explanation": "The diagram shows an elongated epidermal outgrowth responsible for absorbing water and mineral salts from the soil. This structure is known as a root hair.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_176.png",
+      "diagram_id": "BIO_DIAG_176",
+      "diagram_theme": "Root hair cell absorbing water"
+    },
+    {
+      "id": "BIO0177",
+      "subject": "Biology",
+      "topic": "Transport in Plants",
+      "question": "Study the diagram provided and choose the correct answer. The structure labeled 'X' is found inside the root hair cell. What does it represent?",
+      "options": {
+        "A": "Nucleus",
+        "B": "Vacuole",
+        "C": "Cell wall",
+        "D": "Chloroplast"
+      },
+      "correct_option": "A",
+      "explanation": "The labeled structure 'X' is the nucleus, which controls the activities of the root hair cell. Root hair cells do not contain chloroplasts because they are located underground and do not carry out photosynthesis.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_177.png",
+      "diagram_id": "BIO_DIAG_177",
+      "diagram_theme": "Root hair cell absorbing water"
+    },
+    {
+      "id": "BIO0178",
+      "subject": "Biology",
+      "topic": "Circulatory System",
+      "question": "Study the diagram provided and choose the correct answer. The diagram shows different components of blood. Which of the following correctly identifies the primary function of the structures labeled 'Platelets' in the diagram?",
+      "options": {
+        "A": "Transport of oxygen",
+        "B": "Blood clotting",
+        "C": "Defense against diseases",
+        "D": "Regulation of body temperature"
+      },
+      "correct_option": "B",
+      "explanation": "Platelets are small cell fragments responsible for initiating blood clotting, which helps prevent excessive bleeding when injuries occur.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_178.png",
+      "diagram_id": "BIO_DIAG_178",
+      "diagram_theme": "Blood cell components showing erythrocytes, leukocytes, and platelets"
+    },
+    {
+      "id": "BIO0179",
+      "subject": "Biology",
+      "topic": "Biology Laboratory Equipment",
+      "question": "Study the diagram provided and choose the correct answer. The instrument shown is commonly used in the biology laboratory. What is its primary function?",
+      "options": {
+        "A": "To measure the temperature of liquids",
+        "B": "To magnify small objects for detailed observation",
+        "C": "To separate mixtures into their components",
+        "D": "To sterilize laboratory apparatus"
+      },
+      "correct_option": "B",
+      "explanation": "The microscope is an optical instrument used to magnify very small objects, such as cells and microorganisms, making them visible for study.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_179.png",
+      "diagram_id": "BIO_DIAG_179",
+      "diagram_theme": "Light microscope structure"
+    },
+    {
+      "id": "BIO0180",
+      "subject": "Biology",
+      "topic": "Cell Structure",
+      "question": "Study the diagram provided and choose the correct answer. The part labeled 'V' is a large structure found in plant cells. What is its main function?",
+      "options": {
+        "A": "Protein synthesis",
+        "B": "Storage of cell sap",
+        "C": "Control of cell activities",
+        "D": "Energy production"
+      },
+      "correct_option": "B",
+      "explanation": "Label 'V' represents the large central vacuole. In plant cells, the vacuole stores cell sap, maintains turgor pressure, and helps keep the cell rigid.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_180.png",
+      "diagram_id": "BIO_DIAG_180",
+      "diagram_theme": "Plant cell with labeled organelles"
+    },
+    {
+      "id": "BIO0181",
+      "subject": "Biology",
+      "topic": "Plant Nutrition and Gas Exchange",
+      "question": "Study the diagram provided and choose the correct answer. The structure indicated by the question mark is part of a pair of specialized cells in plant leaves. What is the name of this structure?",
+      "options": {
+        "A": "Root hair",
+        "B": "Guard cell",
+        "C": "Palisade cell",
+        "D": "Companion cell"
+      },
+      "correct_option": "B",
+      "explanation": "The diagram shows two curved cells surrounding an opening. These are guard cells, which regulate the opening and closing of the stomatal pore for gas exchange and transpiration.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_181.png",
+      "diagram_id": "BIO_DIAG_181",
+      "diagram_theme": "Stomatal apparatus showing guard cells"
+    },
+    {
+      "id": "BIO0182",
+      "subject": "Biology",
+      "topic": "Cell Structure",
+      "question": "Study the diagram provided and choose the correct answer. Which of the labeled structures is responsible for carrying out photosynthesis in the plant cell?",
+      "options": {
+        "A": "Mitochondrion",
+        "B": "Chloroplast",
+        "C": "Nucleus",
+        "D": "Vacuole"
+      },
+      "correct_option": "B",
+      "explanation": "The chloroplast contains chlorophyll, the pigment responsible for trapping light energy during photosynthesis. It is the organelle that enables plants to manufacture their own food.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_182.png",
+      "diagram_id": "BIO_DIAG_182",
+      "diagram_theme": "Labeled plant cell structure"
+    },
+    {
+      "id": "BIO0183",
+      "subject": "Biology",
+      "topic": "Osmosis in Plant Cells",
+      "question": "Study the diagram provided and choose the correct answer. The diagram shows water entering a plant cell. By which process does water move into the cell?",
+      "options": {
+        "A": "Diffusion",
+        "B": "Osmosis",
+        "C": "Active transport",
+        "D": "Translocation"
+      },
+      "correct_option": "B",
+      "explanation": "Water moves into the plant cell by osmosis, which is the movement of water molecules from a region of higher water concentration to a region of lower water concentration through a selectively permeable membrane.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_183.png",
+      "diagram_id": "BIO_DIAG_183",
+      "diagram_theme": "Water entering a plant cell"
+    },
+    {
+      "id": "BIO0184",
+      "subject": "Biology",
+      "topic": "Plant Cell Structure",
+      "question": "Study the diagram provided and choose the correct answer. The structure labeled II is responsible for which of the following functions?",
+      "options": {
+        "A": "Storage of cell sap",
+        "B": "Control of cellular activities",
+        "C": "Photosynthesis",
+        "D": "Protein synthesis"
+      },
+      "correct_option": "A",
+      "explanation": "Structure II is the vacuole, which stores cell sap and helps maintain turgor pressure in plant cells.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/biology/BIO_DIAG_184.png",
+      "diagram_id": "BIO_DIAG_184",
+      "diagram_theme": "Plant cell with labeled structures I–IV"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "./static/css/main.8188e2a9.css",
+    "main.js": "./static/js/main.a707f954.js",
+    "static/media/neco.png": "./static/media/neco.b5ed9947e28c0b27b6fd.png",
+    "static/media/vault.png": "./static/media/vault.2c03878fca72c56f2ac6.png",
+    "index.html": "./index.html",
+    "main.8188e2a9.css.map": "./static/css/main.8188e2a9.css.map",
+    "main.a707f954.js.map": "./static/js/main.a707f954.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8188e2a9.css",
+    "static/js/main.a707f954.js"
+  ]
+}

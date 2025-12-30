@@ -1,0 +1,3006 @@
+{
+  "subject": "Arabic",
+  "total_questions": 350,
+  "questions": [
+    {
+      "id": "AR001",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The Arabic word “كِتاب” means:",
+      "options": {
+        "A": "Book",
+        "B": "Table",
+        "C": "Teacher",
+        "D": "House"
+      },
+      "correct_option": "A",
+      "explanation": "“كِتاب” directly translates to 'book' in English.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR002",
+      "subject": "Arabic",
+      "topic": "Grammar",
+      "question": "The plural form of “قَلَم” is:",
+      "options": {
+        "A": "أقلام",
+        "B": "قلمين",
+        "C": "قلام",
+        "D": "قلمون"
+      },
+      "correct_option": "A",
+      "explanation": "The correct plural of 'قلم' (pen) is 'أقلام'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR003",
+      "subject": "Arabic",
+      "topic": "Translation",
+      "question": "Translate: “السَّماء صافية”.",
+      "options": {
+        "A": "The sky is clear",
+        "B": "The weather is hot",
+        "C": "The rain is heavy",
+        "D": "The night is dark"
+      },
+      "correct_option": "A",
+      "explanation": "“السَّماء صافية” means the sky is clear.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR004",
+      "subject": "Arabic",
+      "topic": "Grammar – Verbs",
+      "question": "“يقرأُ” is a verb in the:",
+      "options": {
+        "A": "Present tense",
+        "B": "Past tense",
+        "C": "Future tense",
+        "D": "Imperative form"
+      },
+      "correct_option": "A",
+      "explanation": "“يقرأُ” means 'he reads' and is in the present tense.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR005",
+      "subject": "Arabic",
+      "topic": "Comprehension",
+      "question": "In Arabic texts, the main idea of a paragraph is usually found in the:",
+      "options": {
+        "A": "First or last sentence",
+        "B": "Middle only",
+        "C": "Footnotes",
+        "D": "Title alone"
+      },
+      "correct_option": "A",
+      "explanation": "Arabic comprehension passages often place the key idea at the beginning or ending of a paragraph.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR006",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The word “مَدرسة” means:",
+      "options": {
+        "A": "School",
+        "B": "Market",
+        "C": "Garden",
+        "D": "Room"
+      },
+      "correct_option": "A",
+      "explanation": "“مَدرسة” translates to 'school'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR007",
+      "subject": "Arabic",
+      "topic": "Grammar",
+      "question": "The feminine form of “مُعَلِّم” is:",
+      "options": {
+        "A": "مُعَلِّمة",
+        "B": "مُعَلَّم",
+        "C": "مُعَلِّمون",
+        "D": "عِلْم"
+      },
+      "correct_option": "A",
+      "explanation": "Adding 'ة' forms the feminine noun: مُعَلِّم → مُعَلِّمة.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR008",
+      "subject": "Arabic",
+      "topic": "Translation",
+      "question": "Translate: “أنا أدرس العربية”.",
+      "options": {
+        "A": "I study Arabic",
+        "B": "I teach Arabic",
+        "C": "I write Arabic",
+        "D": "I speak Arabic"
+      },
+      "correct_option": "A",
+      "explanation": "“أدرس” means 'I study'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR009",
+      "subject": "Arabic",
+      "topic": "Literature",
+      "question": "The Qur’an was revealed in which language?",
+      "options": {
+        "A": "Arabic",
+        "B": "Persian",
+        "C": "Hebrew",
+        "D": "Greek"
+      },
+      "correct_option": "A",
+      "explanation": "The Qur’an was revealed in classical Arabic.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR010",
+      "subject": "Arabic",
+      "topic": "Grammar – Nouns",
+      "question": "The dual form of “طالب” is:",
+      "options": {
+        "A": "طالبان",
+        "B": "طلاب",
+        "C": "طالبتان",
+        "D": "طُلابٌ"
+      },
+      "correct_option": "A",
+      "explanation": "Dual masculine nouns end with 'ان': طالب → طالبان.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR011",
+      "subject": "Arabic",
+      "topic": "Comprehension",
+      "question": "In Arabic comprehension, context clues help to:",
+      "options": {
+        "A": "Understand unfamiliar words",
+        "B": "Identify handwriting",
+        "C": "Improve drawing accuracy",
+        "D": "Translate dictionaries"
+      },
+      "correct_option": "A",
+      "explanation": "Contextual understanding is essential in Arabic reading comprehension.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR012",
+      "subject": "Arabic",
+      "topic": "Grammar – Pronouns",
+      "question": "The pronoun “هم” refers to:",
+      "options": {
+        "A": "They (masculine)",
+        "B": "They (feminine)",
+        "C": "You (plural)",
+        "D": "You (feminine)"
+      },
+      "correct_option": "A",
+      "explanation": "“هم” is used for a group of males or mixed gender.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR013",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The Arabic word for “city” is:",
+      "options": {
+        "A": "مدينة",
+        "B": "قرية",
+        "C": "بيت",
+        "D": "سوق"
+      },
+      "correct_option": "A",
+      "explanation": "“مدينة” means city.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR014",
+      "subject": "Arabic",
+      "topic": "Grammar – Verbs",
+      "question": "The past tense of “يذهبُ” is:",
+      "options": {
+        "A": "ذهبَ",
+        "B": "يذهبون",
+        "C": "اذهب",
+        "D": "ذاهب"
+      },
+      "correct_option": "A",
+      "explanation": "The correct past tense is ‘ذهبَ’ meaning 'he went'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR015",
+      "subject": "Arabic",
+      "topic": "Translation",
+      "question": "Translate: “هو في البيت”.",
+      "options": {
+        "A": "He is at home",
+        "B": "She is outside",
+        "C": "They are coming",
+        "D": "You are late"
+      },
+      "correct_option": "A",
+      "explanation": "“في البيت” means 'in the house'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR016",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The Arabic word “سَرير” means:",
+      "options": {
+        "A": "Bed",
+        "B": "Door",
+        "C": "Window",
+        "D": "Road"
+      },
+      "correct_option": "A",
+      "explanation": "“سَرير” translates to bed.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR017",
+      "subject": "Arabic",
+      "topic": "Grammar",
+      "question": "Which is a broken plural (جمع تكسير)?",
+      "options": {
+        "A": "رجال",
+        "B": "طالبان",
+        "C": "طالبون",
+        "D": "كتابات"
+      },
+      "correct_option": "A",
+      "explanation": "‘رجال’ is an irregular plural form.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR018",
+      "subject": "Arabic",
+      "topic": "Translation",
+      "question": "Translate: “الولدُ يكتبُ الدرسَ”.",
+      "options": {
+        "A": "The boy writes the lesson",
+        "B": "The boy reads the book",
+        "C": "The girl writes the letter",
+        "D": "The lesson is difficult"
+      },
+      "correct_option": "A",
+      "explanation": "A direct translation of the sentence.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR019",
+      "subject": "Arabic",
+      "topic": "Literature",
+      "question": "Imam Busiri is famous for writing:",
+      "options": {
+        "A": "قصيدة البردة",
+        "B": "ألف ليلة وليلة",
+        "C": "المعلقات",
+        "D": "ديوان المتنبي"
+      },
+      "correct_option": "A",
+      "explanation": "Imam Busiri authored the celebrated poem 'Al-Burda'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR020",
+      "subject": "Arabic",
+      "topic": "Grammar",
+      "question": "The definite article in Arabic is:",
+      "options": {
+        "A": "ال",
+        "B": "من",
+        "C": "في",
+        "D": "على"
+      },
+      "correct_option": "A",
+      "explanation": "‘ال’ is used to make nouns definite.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR021",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The word “مستشفى” means:",
+      "options": {
+        "A": "Hospital",
+        "B": "Kitchen",
+        "C": "School",
+        "D": "Mosque"
+      },
+      "correct_option": "A",
+      "explanation": "“مستشفى” is the Arabic term for hospital.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR022",
+      "subject": "Arabic",
+      "topic": "Grammar – Pronouns",
+      "question": "The pronoun “أنا” refers to:",
+      "options": {
+        "A": "I",
+        "B": "You (male)",
+        "C": "He",
+        "D": "They"
+      },
+      "correct_option": "A",
+      "explanation": "“أنا” means 'I', the first person singular pronoun.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR023",
+      "subject": "Arabic",
+      "topic": "Translation",
+      "question": "Translate: “أينَ الكتاب؟”.",
+      "options": {
+        "A": "Where is the book?",
+        "B": "Who wrote the book?",
+        "C": "Is this your book?",
+        "D": "Bring the book"
+      },
+      "correct_option": "A",
+      "explanation": "“أينَ” means 'where', and “الكتاب” means 'the book'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR024",
+      "subject": "Arabic",
+      "topic": "Grammar – Gender",
+      "question": "The feminine form of 'طالب' is:",
+      "options": {
+        "A": "طالبة",
+        "B": "طالبات",
+        "C": "طالبون",
+        "D": "طالبين"
+      },
+      "correct_option": "A",
+      "explanation": "Adding 'ة' makes the noun feminine: طالب → طالبة.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR025",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The Arabic word “سوق” means:",
+      "options": {
+        "A": "Market",
+        "B": "Room",
+        "C": "Home",
+        "D": "Bed"
+      },
+      "correct_option": "A",
+      "explanation": "“سوق” translates to market.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR026",
+      "subject": "Arabic",
+      "topic": "Grammar – Tenses",
+      "question": "The verb “درسَ” is in the:",
+      "options": {
+        "A": "Past tense",
+        "B": "Present tense",
+        "C": "Future tense",
+        "D": "Imperative mode"
+      },
+      "correct_option": "A",
+      "explanation": "“درسَ” means 'he studied', which is past tense.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR027",
+      "subject": "Arabic",
+      "topic": "Translation",
+      "question": "Translate: “الطالبة ذكية”.",
+      "options": {
+        "A": "The female student is intelligent",
+        "B": "The teacher is strict",
+        "C": "The book is new",
+        "D": "The school is big"
+      },
+      "correct_option": "A",
+      "explanation": "“ذكية” means intelligent, referring to a female student.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR028",
+      "subject": "Arabic",
+      "topic": "Literature",
+      "question": "Al-Mutanabbi is known as:",
+      "options": {
+        "A": "One of the greatest Arab poets",
+        "B": "A famous historian",
+        "C": "A Qur’an reciter",
+        "D": "A physician"
+      },
+      "correct_option": "A",
+      "explanation": "Al-Mutanabbi is renowned for his classical Arabic poetry.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR029",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The word “طعام” means:",
+      "options": {
+        "A": "Food",
+        "B": "Clothes",
+        "C": "Road",
+        "D": "Friend"
+      },
+      "correct_option": "A",
+      "explanation": "“طعام” translates to food.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR030",
+      "subject": "Arabic",
+      "topic": "Grammar – Adjectives",
+      "question": "The opposite of “كبير” is:",
+      "options": {
+        "A": "صغير",
+        "B": "طويل",
+        "C": "جديد",
+        "D": "قديم"
+      },
+      "correct_option": "A",
+      "explanation": "“صغير” means small; it is the antonym of “كبير” meaning big.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR031",
+      "subject": "Arabic",
+      "topic": "Translation",
+      "question": "Translate: “هو يذهب إلى المسجد”.",
+      "options": {
+        "A": "He goes to the mosque",
+        "B": "He sits in the market",
+        "C": "He writes in the book",
+        "D": "He travels to the city"
+      },
+      "correct_option": "A",
+      "explanation": "“يذهب” means 'goes' and “المسجد” means mosque.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR032",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The Arabic word for 'morning' is:",
+      "options": {
+        "A": "صباح",
+        "B": "ليل",
+        "C": "نهار",
+        "D": "وقت"
+      },
+      "correct_option": "A",
+      "explanation": "“صباح” means morning.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR033",
+      "subject": "Arabic",
+      "topic": "Grammar – Plurals",
+      "question": "The plural of “بيت” is:",
+      "options": {
+        "A": "بيوت",
+        "B": "بيتات",
+        "C": "بيتين",
+        "D": "أبيات"
+      },
+      "correct_option": "A",
+      "explanation": "“بيوت” is the correct broken plural of ‘house’.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR034",
+      "subject": "Arabic",
+      "topic": "Comprehension",
+      "question": "In Arabic comprehension, a synonym (مرادف) of a word means:",
+      "options": {
+        "A": "A word with similar meaning",
+        "B": "A word with opposite meaning",
+        "C": "A word in past tense",
+        "D": "A name of a place"
+      },
+      "correct_option": "A",
+      "explanation": "مرادف refers to synonyms.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR035",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The word “جامعة” means:",
+      "options": {
+        "A": "University",
+        "B": "Library",
+        "C": "Shop",
+        "D": "Temple"
+      },
+      "correct_option": "A",
+      "explanation": "“جامعة” is Arabic for university.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR036",
+      "subject": "Arabic",
+      "topic": "Grammar – Verbs",
+      "question": "The imperative form of “اكتب” means:",
+      "options": {
+        "A": "Write!",
+        "B": "Wrote",
+        "C": "He writes",
+        "D": "To write"
+      },
+      "correct_option": "A",
+      "explanation": "“اكتب” is the command form of writing.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR037",
+      "subject": "Arabic",
+      "topic": "Literature",
+      "question": "The pre-Islamic poems hung in the Kaaba were called:",
+      "options": {
+        "A": "المعلقات",
+        "B": "القصائد",
+        "C": "الحكايات",
+        "D": "الأخبار"
+      },
+      "correct_option": "A",
+      "explanation": "The Mu’allaqat were seven renowned pre-Islamic poems.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR038",
+      "subject": "Arabic",
+      "topic": "Translation",
+      "question": "Translate: “هذا كتاب جديد”.",
+      "options": {
+        "A": "This is a new book",
+        "B": "This is an old house",
+        "C": "This book is lost",
+        "D": "This is the teacher"
+      },
+      "correct_option": "A",
+      "explanation": "“جديد” means new.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR039",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The meaning of “مطر” is:",
+      "options": {
+        "A": "Rain",
+        "B": "Heat",
+        "C": "Wind",
+        "D": "Storm"
+      },
+      "correct_option": "A",
+      "explanation": "“مطر” means rain.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR040",
+      "subject": "Arabic",
+      "topic": "Grammar – Sentence Structure",
+      "question": "A nominal sentence in Arabic begins with:",
+      "options": {
+        "A": "A noun",
+        "B": "A verb",
+        "C": "A preposition",
+        "D": "A pronoun only"
+      },
+      "correct_option": "A",
+      "explanation": "جملة اسمية must start with a noun.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR041",
+      "subject": "Arabic",
+      "topic": "Translation",
+      "question": "Translate: “الحديقة جميلة”.",
+      "options": {
+        "A": "The garden is beautiful",
+        "B": "The girl is tired",
+        "C": "The road is long",
+        "D": "The night is calm"
+      },
+      "correct_option": "A",
+      "explanation": "“حديقة” means garden; “جميلة” means beautiful.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR042",
+      "subject": "Arabic",
+      "topic": "Grammar – Pronouns",
+      "question": "“أنتِ” is used to address:",
+      "options": {
+        "A": "You (female)",
+        "B": "You (male)",
+        "C": "They",
+        "D": "We"
+      },
+      "correct_option": "A",
+      "explanation": "أنتِ is the feminine second-person singular pronoun.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR043",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The Arabic word “بحر” means:",
+      "options": {
+        "A": "Sea",
+        "B": "Mountain",
+        "C": "Tree",
+        "D": "Sun"
+      },
+      "correct_option": "A",
+      "explanation": "“بحر” translates to sea.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR044",
+      "subject": "Arabic",
+      "topic": "Grammar – Verbs",
+      "question": "The present tense of “أكلَ” is:",
+      "options": {
+        "A": "يأكلُ",
+        "B": "يكتبُ",
+        "C": "يذهبُ",
+        "D": "يقولُ"
+      },
+      "correct_option": "A",
+      "explanation": "أكلَ (he ate) → يأكلُ (he eats).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR045",
+      "subject": "Arabic",
+      "topic": "Translation",
+      "question": "Translate: “البنت تقرأ القصة”.",
+      "options": {
+        "A": "The girl reads the story",
+        "B": "The boy reads the book",
+        "C": "The woman writes a letter",
+        "D": "The student buys a book"
+      },
+      "correct_option": "A",
+      "explanation": "“تقرأ” means she reads, and “القصة” means the story.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR046",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The word “قلب” means:",
+      "options": {
+        "A": "Heart",
+        "B": "Head",
+        "C": "Leg",
+        "D": "Hand"
+      },
+      "correct_option": "A",
+      "explanation": "“قلب” is Arabic for heart.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR047",
+      "subject": "Arabic",
+      "topic": "Literature",
+      "question": "Who is called the 'Prince of Poets' (أمير الشعراء)?",
+      "options": {
+        "A": "أحمد شوقي",
+        "B": "امرؤ القيس",
+        "C": "المتنبي",
+        "D": "عنترة"
+      },
+      "correct_option": "A",
+      "explanation": "Ahmed Shawqi is widely known as أمير الشعراء.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR048",
+      "subject": "Arabic",
+      "topic": "Translation",
+      "question": "Translate: “هو سريعٌ في الجري”.",
+      "options": {
+        "A": "He is fast in running",
+        "B": "He is tired from running",
+        "C": "He is slow in walking",
+        "D": "He is learning to run"
+      },
+      "correct_option": "A",
+      "explanation": "“سريع” means fast, “الجري” means running.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR049",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The meaning of “سماء” is:",
+      "options": {
+        "A": "Sky",
+        "B": "Earth",
+        "C": "Rain",
+        "D": "Light"
+      },
+      "correct_option": "A",
+      "explanation": "“سماء” translates to sky.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR050",
+      "subject": "Arabic",
+      "topic": "Translation",
+      "question": "Translate: “الطاولة كبيرة”.",
+      "options": {
+        "A": "The table is big",
+        "B": "The room is small",
+        "C": "The house is old",
+        "D": "The bag is heavy"
+      },
+      "correct_option": "A",
+      "explanation": "“كبيرة” means ‘big’, describing the table.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR051",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "Ma’na kalimati 'bayt' shi ne:",
+      "options": {
+        "A": "Gida",
+        "B": "Kasuwa",
+        "C": "Kofi",
+        "D": "Makaranta"
+      },
+      "correct_option": "A",
+      "explanation": "'Bayt' na nufin gida a Larabci.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR052",
+      "subject": "Arabic",
+      "topic": "Grammar",
+      "question": "Wane ne damir ɗin 'nahnu'?",
+      "options": {
+        "A": "Su",
+        "B": "Shi",
+        "C": "Mu",
+        "D": "Kai"
+      },
+      "correct_option": "C",
+      "explanation": "'Nahnu' damir ne na jam'i, ma'ana 'mu'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR053",
+      "subject": "Arabic",
+      "topic": "Verb Forms",
+      "question": "Ma’anar fi’ilin 'kataba' ita ce:",
+      "options": {
+        "A": "Ya tafi",
+        "B": "Ya ci",
+        "C": "Ya rubuta",
+        "D": "Ya sha"
+      },
+      "correct_option": "C",
+      "explanation": "'Kataba' yana nufin 'ya rubuta'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR054",
+      "subject": "Arabic",
+      "topic": "Sentence Structure",
+      "question": "Kalmar da take fara jumla nominaliyya ita ce:",
+      "options": {
+        "A": "Fi’ili",
+        "B": "Mubtada",
+        "C": "Khabar",
+        "D": "Harf"
+      },
+      "correct_option": "B",
+      "explanation": "Jumla nominaliyya tana farawa da mubtada.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR055",
+      "subject": "Arabic",
+      "topic": "Alphabet",
+      "question": "Wace harfi ke zuwa bayan 'tha'?",
+      "options": {
+        "A": "Jeem",
+        "B": "Khaa'",
+        "C": "Haa'",
+        "D": "Dal"
+      },
+      "correct_option": "A",
+      "explanation": "A jerin haruffa, bayan 'tha' akwai 'jeem'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR056",
+      "subject": "Arabic",
+      "topic": "Pronouns",
+      "question": "'Huwa' yana nufin:",
+      "options": {
+        "A": "Kai",
+        "B": "Ni",
+        "C": "Shi",
+        "D": "Su"
+      },
+      "correct_option": "C",
+      "explanation": "'Huwa' damir ne na mutum na uku—'shi'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR057",
+      "subject": "Arabic",
+      "topic": "Nouns",
+      "question": "Ma’anar kalmar 'ustadh' ita ce:",
+      "options": {
+        "A": "Lafiya",
+        "B": "Likita",
+        "C": "Malam",
+        "D": "Dalibi"
+      },
+      "correct_option": "C",
+      "explanation": "'Ustadh' na nufin malami a Larabci.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR058",
+      "subject": "Arabic",
+      "topic": "Tenses",
+      "question": "Fi’ilin da ke nuni da nan gaba shi ne:",
+      "options": {
+        "A": "Madhi",
+        "B": "Mudari'",
+        "C": "Amr",
+        "D": "Nahyi"
+      },
+      "correct_option": "B",
+      "explanation": "Mudari' na iya nuni da halin yanzu ko nan gaba.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR059",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "Ma’anar 'qalam' ita ce:",
+      "options": {
+        "A": "Mota",
+        "B": "Alkali",
+        "C": "Pen",
+        "D": "Kayan ci"
+      },
+      "correct_option": "C",
+      "explanation": "'Qalam' yana nufin alkalami.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR060",
+      "subject": "Arabic",
+      "topic": "Prepositions",
+      "question": "'Fi' a Larabci na nufin:",
+      "options": {
+        "A": "A ciki",
+        "B": "A waje",
+        "C": "A sama",
+        "D": "A kasa"
+      },
+      "correct_option": "A",
+      "explanation": "'Fi' harfi ne na 'a ciki'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR061",
+      "subject": "Arabic",
+      "topic": "Grammar",
+      "question": "Wace kalma ce khabar ke bayyana?",
+      "options": {
+        "A": "Fi’ili",
+        "B": "Harafi",
+        "C": "Mubtada",
+        "D": "Sifa"
+      },
+      "correct_option": "C",
+      "explanation": "Khabar yana bayanin mubtada ne.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR062",
+      "subject": "Arabic",
+      "topic": "Verb Conjugation",
+      "question": "'Katabnaa' yana nufin:",
+      "options": {
+        "A": "Mun rubuta",
+        "B": "Sun rubuta",
+        "C": "Ka rubuta",
+        "D": "Na rubuta"
+      },
+      "correct_option": "A",
+      "explanation": "'Katabnaa' sigar jam'i ce ta mutum na farko.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR063",
+      "subject": "Arabic",
+      "topic": "Tenses",
+      "question": "'Sa-yaktubu' yana nuni da:",
+      "options": {
+        "A": "An riga an rubuta",
+        "B": "Ana rubutawa",
+        "C": "Zai rubuta",
+        "D": "A rubuta"
+      },
+      "correct_option": "C",
+      "explanation": "Harafin 'sa-' yana nuni da nan gaba.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR064",
+      "subject": "Arabic",
+      "topic": "Sentences",
+      "question": "Jumla fi’iliyya tana farawa da:",
+      "options": {
+        "A": "Ism",
+        "B": "Harf",
+        "C": "Fi’ili",
+        "D": "Damir"
+      },
+      "correct_option": "C",
+      "explanation": "Doka ce cewa jumla fi’iliyya tana farawa da fi’ili.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR065",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "‘Madrasah’ na nufin:",
+      "options": {
+        "A": "Asibiti",
+        "B": "Makaranta",
+        "C": "Shago",
+        "D": "Gida"
+      },
+      "correct_option": "B",
+      "explanation": "'Madrasah' na nufin makaranta.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR066",
+      "subject": "Arabic",
+      "topic": "Pronouns",
+      "question": "'Antum' yana nufin:",
+      "options": {
+        "A": "Kai",
+        "B": "Ku (jam’i)",
+        "C": "Ni",
+        "D": "Shi"
+      },
+      "correct_option": "B",
+      "explanation": "'Antum' damir ne na jam'i—'ku'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR067",
+      "subject": "Arabic",
+      "topic": "Verb Forms",
+      "question": "'Yadkhulu' yana nufin:",
+      "options": {
+        "A": "Ya fita",
+        "B": "Ya shiga",
+        "C": "Ya gudu",
+        "D": "Ya tsaya"
+      },
+      "correct_option": "B",
+      "explanation": "'Yadkhulu' na nufin 'ya shiga'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR068",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "Ma'anar 'najm' ita ce:",
+      "options": {
+        "A": "Wata",
+        "B": "Tauraro",
+        "C": "Rana",
+        "D": "Duhu"
+      },
+      "correct_option": "B",
+      "explanation": "'Najm' na nufin tauraro.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR069",
+      "subject": "Arabic",
+      "topic": "Alphabet",
+      "question": "Wace harfi ce ke kafin 'qaaf'?",
+      "options": {
+        "A": "Fa'",
+        "B": "Kaaf",
+        "C": "Ba'",
+        "D": "Dal"
+      },
+      "correct_option": "A",
+      "explanation": "A jerin haruffa, fa' na zo kafin qaaf.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR070",
+      "subject": "Arabic",
+      "topic": "Grammar",
+      "question": "Siffa tana bin ism ne ta:",
+      "options": {
+        "A": "Harufa",
+        "B": "Lafazi kawai",
+        "C": "Jinsi, lamba, da halin nahawu",
+        "D": "Sautin karatu"
+      },
+      "correct_option": "C",
+      "explanation": "Sifa da ism suna daidaituwa a jinsi, lamba, da nakira-ma’rifa.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR071",
+      "subject": "Arabic",
+      "topic": "Short Vowels",
+      "question": "Fatha tana nufin:",
+      "options": {
+        "A": "U",
+        "B": "I",
+        "C": "A",
+        "D": "N"
+      },
+      "correct_option": "C",
+      "explanation": "Fatha tana bada sautin 'A'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR072",
+      "subject": "Arabic",
+      "topic": "Prepositions",
+      "question": "'Alaa' na nufin:",
+      "options": {
+        "A": "A kasa",
+        "B": "A sama",
+        "C": "A kan",
+        "D": "A ciki"
+      },
+      "correct_option": "C",
+      "explanation": "'Alaa' harafi ne na 'a kan'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR073",
+      "subject": "Arabic",
+      "topic": "Verb Conjugation",
+      "question": "'Taktubu' yana nufin:",
+      "options": {
+        "A": "Ya rubuta",
+        "B": "Ku rubuta",
+        "C": "Za ka rubuta",
+        "D": "Kana rubuta (mace)"
+      },
+      "correct_option": "D",
+      "explanation": "'Taktubu' sigar mace ce a mudari'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR074",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "'Shams' na nufin:",
+      "options": {
+        "A": "Wata",
+        "B": "Rana",
+        "C": "Duhu",
+        "D": "Gini"
+      },
+      "correct_option": "B",
+      "explanation": "'Shams' na nufin rana.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR075",
+      "subject": "Arabic",
+      "topic": "Pronouns",
+      "question": "Damir ‘hiya’ yana nufin:",
+      "options": {
+        "A": "Mu",
+        "B": "Ka",
+        "C": "Su",
+        "D": "Ita"
+      },
+      "correct_option": "D",
+      "explanation": "'Hiya' damir ne na mace—'ita'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR076",
+      "subject": "Arabic",
+      "topic": "Verb Forms",
+      "question": "'Akala' yana nufin:",
+      "options": {
+        "A": "Ya shanye",
+        "B": "Ya sha",
+        "C": "Ya ci",
+        "D": "Ya kama"
+      },
+      "correct_option": "C",
+      "explanation": "'Akala' yana nufin 'ya ci'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR077",
+      "subject": "Arabic",
+      "topic": "Reading",
+      "question": "Kalmar 'al-walad' tana nufin:",
+      "options": {
+        "A": "Yaro",
+        "B": "Gida",
+        "C": "Baba",
+        "D": "Madara"
+      },
+      "correct_option": "A",
+      "explanation": "'Al-walad' na nufin yaro.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR078",
+      "subject": "Arabic",
+      "topic": "Nouns",
+      "question": "'Bint' na nufin:",
+      "options": {
+        "A": "Saurayi",
+        "B": "Yarinya",
+        "C": "Mace mai tsufa",
+        "D": "Malam"
+      },
+      "correct_option": "B",
+      "explanation": "'Bint' na nufin yarinya.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR079",
+      "subject": "Arabic",
+      "topic": "Grammar",
+      "question": "Ism ɗin da ba a san ko waye ba shi ake kira:",
+      "options": {
+        "A": "Ma’rifa",
+        "B": "Nakra",
+        "C": "Fi’ili",
+        "D": "Harf"
+      },
+      "correct_option": "B",
+      "explanation": "Nakra na nufin suna marar musamman.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR080",
+      "subject": "Arabic",
+      "topic": "Tenses",
+      "question": "'Dhahaba' yana nufin:",
+      "options": {
+        "A": "Ya tafi",
+        "B": "Ya dawo",
+        "C": "Ya tsaya",
+        "D": "Ya yi kuka"
+      },
+      "correct_option": "A",
+      "explanation": "'Dhahaba' fi'il ne na madhi—'ya tafi'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR081",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "‘Kitab’ a Larabci yana nufin:",
+      "options": {
+        "A": "Keken dinki",
+        "B": "Littafi",
+        "C": "Guga",
+        "D": "Kayan miya"
+      },
+      "correct_option": "B",
+      "explanation": "Kitab = Littafi.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR082",
+      "subject": "Arabic",
+      "topic": "Verb Conjugation",
+      "question": "'Taf’alu' yana nufin:",
+      "options": {
+        "A": "Sun yi",
+        "B": "Ka yi",
+        "C": "Kana yi (mace)",
+        "D": "Ni ina yi"
+      },
+      "correct_option": "C",
+      "explanation": "'Taf’alu' sigar mace ce ta mutum na biyu.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR083",
+      "subject": "Arabic",
+      "topic": "Sentences",
+      "question": "Jumlar 'al-ustadh fil fasl' tana nufin:",
+      "options": {
+        "A": "Malam yana aji",
+        "B": "Dalibi ya tafi gida",
+        "C": "Ina cikin makaranta",
+        "D": "Gida ya yi duhu"
+      },
+      "correct_option": "A",
+      "explanation": "Kalmar 'fasl' na nufin 'aji'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR084",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "'Zahr' yana nufin:",
+      "options": {
+        "A": "Baki",
+        "B": "Waya",
+        "C": "Fure",
+        "D": "Jaki"
+      },
+      "correct_option": "C",
+      "explanation": "'Zahr' na nufin furanni.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR085",
+      "subject": "Arabic",
+      "topic": "Prepositions",
+      "question": "'Min' na nufin:",
+      "options": {
+        "A": "Daga",
+        "B": "A waje",
+        "C": "A baya",
+        "D": "A gaban"
+      },
+      "correct_option": "A",
+      "explanation": "'Min' preposition ne na 'daga'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR086",
+      "subject": "Arabic",
+      "topic": "Verb Forms",
+      "question": "'Shariba' yana nufin:",
+      "options": {
+        "A": "Ya sha",
+        "B": "Ya yi bacci",
+        "C": "Ya yi gudu",
+        "D": "Ya yi dariya"
+      },
+      "correct_option": "A",
+      "explanation": "'Shariba' na nufin 'ya sha'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR087",
+      "subject": "Arabic",
+      "topic": "Pronouns",
+      "question": "'Hum' yana nufin:",
+      "options": {
+        "A": "Ni",
+        "B": "Ku",
+        "C": "Su (mazaje)",
+        "D": "Ita"
+      },
+      "correct_option": "C",
+      "explanation": "'Hum' damir ne na jam'i—'su'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR088",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "'Bahr' na nufin:",
+      "options": {
+        "A": "Kogi",
+        "B": "Daki",
+        "C": "Leda",
+        "D": "Tsauni"
+      },
+      "correct_option": "A",
+      "explanation": "'Bahr' na nufin teku ko kogi.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR089",
+      "subject": "Arabic",
+      "topic": "Grammar",
+      "question": "Ism ma’rifa yana nufin:",
+      "options": {
+        "A": "Ba a san shi ba",
+        "B": "An san shi da keɓantacciyar ma’ana",
+        "C": "Fi’ili ne",
+        "D": "Harf ne"
+      },
+      "correct_option": "B",
+      "explanation": "Ma’rifa suna ne da aka tantance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR090",
+      "subject": "Arabic",
+      "topic": "Verb Conjugation",
+      "question": "'Nashrabu' yana nufin:",
+      "options": {
+        "A": "Su suna sha",
+        "B": "Muna sha",
+        "C": "Ka sha",
+        "D": "Ku sha"
+      },
+      "correct_option": "B",
+      "explanation": "'Nashrabu' sigar jam'i ce ta mutum na farko—muna sha.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR091",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "'Jabal' yana nufin:",
+      "options": {
+        "A": "Tsauni",
+        "B": "Sirdi",
+        "C": "Makaranta",
+        "D": "Ruwan zafi"
+      },
+      "correct_option": "A",
+      "explanation": "'Jabal' na nufin tsauni.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR092",
+      "subject": "Arabic",
+      "topic": "Tenses",
+      "question": "'Lan yaf’ala' yana nuni da:",
+      "options": {
+        "A": "An riga an yi",
+        "B": "Ba za a yi ba",
+        "C": "Ana yi yanzu",
+        "D": "A yi nan da nan"
+      },
+      "correct_option": "B",
+      "explanation": "'Lan' yana hana fi’ili nan gaba.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR093",
+      "subject": "Arabic",
+      "topic": "Reading",
+      "question": "'Al-bintu fil hadiqah' yana nufin:",
+      "options": {
+        "A": "Yaro yana gonaki",
+        "B": "Malam yana aji",
+        "C": "Yarinya tana lambu",
+        "D": "Iyaye sun tafi kasuwa"
+      },
+      "correct_option": "C",
+      "explanation": "'Hadiqah' na nufin lambu.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR094",
+      "subject": "Arabic",
+      "topic": "Grammar",
+      "question": "Harfun nasb yana canza mudari’ zuwa:",
+      "options": {
+        "A": "Majzum",
+        "B": "Marfu'",
+        "C": "Mansub",
+        "D": "Madhi"
+      },
+      "correct_option": "C",
+      "explanation": "Harufan nasb na sa mudari’ ya koma mansub.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR095",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "'Qalb' yana nufin:",
+      "options": {
+        "A": "Hannu",
+        "B": "Zuciya",
+        "C": "Hanci",
+        "D": "Gashi"
+      },
+      "correct_option": "B",
+      "explanation": "'Qalb' na nufin zuciya.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR096",
+      "subject": "Arabic",
+      "topic": "Pronouns",
+      "question": "'Anaa' yana nufin:",
+      "options": {
+        "A": "Ni",
+        "B": "Kai",
+        "C": "Shi",
+        "D": "Ku"
+      },
+      "correct_option": "A",
+      "explanation": "'Anaa' damir ne na mutum na farko—ni.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR097",
+      "subject": "Arabic",
+      "topic": "Verb Conjugation",
+      "question": "'Tadkhuluna' yana nufin:",
+      "options": {
+        "A": "Su suna shiga",
+        "B": "Kai kana shiga",
+        "C": "Ku kuna shiga",
+        "D": "Ni ina shiga"
+      },
+      "correct_option": "C",
+      "explanation": "'Tadkhuluna' sigar jam'i ce ta mutum na biyu—ku kuna shiga.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR098",
+      "subject": "Arabic",
+      "topic": "Tenses",
+      "question": "Fi'ili a sigar madhi yana nuni da:",
+      "options": {
+        "A": "Nan gaba",
+        "B": "Yanzu-yanzu",
+        "C": "Da ya wuce",
+        "D": "Umurni"
+      },
+      "correct_option": "C",
+      "explanation": "Madhi fi’ili ne na lokaci da ya wuce.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR099",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "'Hadiyah' tana nufin:",
+      "options": {
+        "A": "Kyauta",
+        "B": "Hanya",
+        "C": "Dabba",
+        "D": "Hanya"
+      },
+      "correct_option": "A",
+      "explanation": "'Hadiyah' na nufin kyauta.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR100",
+      "subject": "Arabic",
+      "topic": "Reading",
+      "question": "'Fi-l-masjid' yana nufin:",
+      "options": {
+        "A": "A kasuwa",
+        "B": "A masallaci",
+        "C": "A gida",
+        "D": "A hanya"
+      },
+      "correct_option": "B",
+      "explanation": "'Masjid' na nufin masallaci.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR101",
+      "subject": "Arabic",
+      "topic": "Grammar – Verbs",
+      "question": "What is the meaning of the Arabic verb 'كَتَبَ'?",
+      "options": {
+        "A": "To write",
+        "B": "To read",
+        "C": "To speak",
+        "D": "To listen"
+      },
+      "correct_option": "A",
+      "explanation": "'كَتَبَ' is a past tense verb meaning 'he wrote'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR102",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The Arabic word 'قَلَم' means:",
+      "options": {
+        "A": "Book",
+        "B": "Pen",
+        "C": "School",
+        "D": "Student"
+      },
+      "correct_option": "B",
+      "explanation": "'قَلَم' is the Arabic word for 'pen'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR103",
+      "subject": "Arabic",
+      "topic": "Nouns",
+      "question": "What is the plural of 'كِتَاب'?",
+      "options": {
+        "A": "كُتُب",
+        "B": "كِتَابَات",
+        "C": "كَوَاتِب",
+        "D": "كُتَّاب"
+      },
+      "correct_option": "A",
+      "explanation": "The irregular plural of 'كِتَاب' (book) is 'كُتُب'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR104",
+      "subject": "Arabic",
+      "topic": "Pronouns",
+      "question": "Which pronoun means 'they' (masculine)?",
+      "options": {
+        "A": "أنتنَّ",
+        "B": "أنتُم",
+        "C": "هُم",
+        "D": "هُنَّ"
+      },
+      "correct_option": "C",
+      "explanation": "'هُم' refers to a group of males or a mixed group.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR105",
+      "subject": "Arabic",
+      "topic": "Reading Comprehension",
+      "question": "The word 'مَكْتَب' in a passage most likely refers to:",
+      "options": {
+        "A": "A house",
+        "B": "An office",
+        "C": "A teacher",
+        "D": "A market"
+      },
+      "correct_option": "B",
+      "explanation": "'مكتب' means 'office' or 'desk'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR106",
+      "subject": "Arabic",
+      "topic": "Verbs",
+      "question": "Which is the past tense form of 'يَأْكُل' (he eats)?",
+      "options": {
+        "A": "أَكَلَ",
+        "B": "مَأْكُول",
+        "C": "يَأْكُلُون",
+        "D": "أُكِلَ"
+      },
+      "correct_option": "A",
+      "explanation": "'أَكَلَ' means 'he ate'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR107",
+      "subject": "Arabic",
+      "topic": "Grammar – Feminine Forms",
+      "question": "Which of the following is feminine?",
+      "options": {
+        "A": "مُدَرِّس",
+        "B": "مُهَنْدِس",
+        "C": "مُدَرِّسَة",
+        "D": "طالِب"
+      },
+      "correct_option": "C",
+      "explanation": "The feminine form usually ends with 'ـة'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR108",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The word 'مَاء' means:",
+      "options": {
+        "A": "Milk",
+        "B": "Water",
+        "C": "Juice",
+        "D": "Food"
+      },
+      "correct_option": "B",
+      "explanation": "'ماء' is the Arabic word for water.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR109",
+      "subject": "Arabic",
+      "topic": "Grammar – Adjectives",
+      "question": "What is the meaning of 'كَبِير'?",
+      "options": {
+        "A": "Small",
+        "B": "Black",
+        "C": "Tall",
+        "D": "Big"
+      },
+      "correct_option": "D",
+      "explanation": "'كبير' translates to 'big' or 'great'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR110",
+      "subject": "Arabic",
+      "topic": "Verbs",
+      "question": "'ذَهَبَ' means:",
+      "options": {
+        "A": "To come",
+        "B": "To eat",
+        "C": "To go",
+        "D": "To sleep"
+      },
+      "correct_option": "C",
+      "explanation": "'ذهب' means 'he went'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR111",
+      "subject": "Arabic",
+      "topic": "Reading Comprehension",
+      "question": "In Arabic text, 'مَدرَسَة' refers to:",
+      "options": {
+        "A": "Hospital",
+        "B": "School",
+        "C": "Mosque",
+        "D": "Market"
+      },
+      "correct_option": "B",
+      "explanation": "The word 'مدرسة' means school.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR112",
+      "subject": "Arabic",
+      "topic": "Grammar – Particles",
+      "question": "Which particle means 'from'?",
+      "options": {
+        "A": "في",
+        "B": "مِن",
+        "C": "إلى",
+        "D": "على"
+      },
+      "correct_option": "B",
+      "explanation": "'من' means 'from'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR113",
+      "subject": "Arabic",
+      "topic": "Plural Forms",
+      "question": "The plural of 'طالِب' is:",
+      "options": {
+        "A": "طَالِبُون",
+        "B": "طُلَّاب",
+        "C": "طَالِبَات",
+        "D": "طِلَاب"
+      },
+      "correct_option": "B",
+      "explanation": "'طُلَّاب' is the broken plural of 'student'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR114",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "'مُعَلِّم' means:",
+      "options": {
+        "A": "Doctor",
+        "B": "Teacher",
+        "C": "Farmer",
+        "D": "Driver"
+      },
+      "correct_option": "B",
+      "explanation": "'معلم' refers to a male teacher.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR115",
+      "subject": "Arabic",
+      "topic": "Grammar – Pronouns",
+      "question": "Which pronoun means 'we'?",
+      "options": {
+        "A": "أنا",
+        "B": "أنت",
+        "C": "هو",
+        "D": "نحن"
+      },
+      "correct_option": "D",
+      "explanation": "'نحن' means 'we'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR116",
+      "subject": "Arabic",
+      "topic": "Adjectives",
+      "question": "The word 'جَمِيل' means:",
+      "options": {
+        "A": "Ugly",
+        "B": "Beautiful",
+        "C": "Strong",
+        "D": "Weak"
+      },
+      "correct_option": "B",
+      "explanation": "'جميل' translates as 'beautiful'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR117",
+      "subject": "Arabic",
+      "topic": "Grammar – Definite Article",
+      "question": "Which of the following contains the definite article 'ال'?",
+      "options": {
+        "A": "بيت",
+        "B": "مدرسة",
+        "C": "القلم",
+        "D": "طالب"
+      },
+      "correct_option": "C",
+      "explanation": "'ال' means 'the', so 'القلم' means 'the pen'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR118",
+      "subject": "Arabic",
+      "topic": "Verbs",
+      "question": "What is the meaning of 'شَرِبَ'?",
+      "options": {
+        "A": "He drank",
+        "B": "He ate",
+        "C": "He slept",
+        "D": "He read"
+      },
+      "correct_option": "A",
+      "explanation": "'شرب' is the past tense verb for 'drank'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR119",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Places",
+      "question": "The word 'مَسْجِد' means:",
+      "options": {
+        "A": "Church",
+        "B": "School",
+        "C": "Mosque",
+        "D": "Market"
+      },
+      "correct_option": "C",
+      "explanation": "'مسجد' means mosque.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR120",
+      "subject": "Arabic",
+      "topic": "Grammar – Gender",
+      "question": "Which option is masculine?",
+      "options": {
+        "A": "طالبة",
+        "B": "معلمة",
+        "C": "ممرضات",
+        "D": "طالب"
+      },
+      "correct_option": "D",
+      "explanation": "'طالب' is masculine meaning 'male student'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR121",
+      "subject": "Arabic",
+      "topic": "Grammar – Verb Forms",
+      "question": "Which is the present tense of 'كتب'?",
+      "options": {
+        "A": "يَكتُب",
+        "B": "اُكتُب",
+        "C": "كَتَبَ",
+        "D": "مَكتُوب"
+      },
+      "correct_option": "A",
+      "explanation": "'يكتب' means 'he writes'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR122",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The Arabic word 'طَعَام' means:",
+      "options": {
+        "A": "Food",
+        "B": "Cloth",
+        "C": "Money",
+        "D": "Air"
+      },
+      "correct_option": "A",
+      "explanation": "'طعام' means food.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR123",
+      "subject": "Arabic",
+      "topic": "Pronouns",
+      "question": "Which pronoun means 'you' (feminine singular)?",
+      "options": {
+        "A": "أنتِ",
+        "B": "أنتَ",
+        "C": "أنتما",
+        "D": "أنتنَّ"
+      },
+      "correct_option": "A",
+      "explanation": "'أنتِ' is feminine singular.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR124",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "'سَيَّارَة' refers to:",
+      "options": {
+        "A": "A bicycle",
+        "B": "A car",
+        "C": "A bus",
+        "D": "A train"
+      },
+      "correct_option": "B",
+      "explanation": "'سيارة' means 'car'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR125",
+      "subject": "Arabic",
+      "topic": "Grammar – Negation",
+      "question": "Which word is used for negation in present tense?",
+      "options": {
+        "A": "ما",
+        "B": "لن",
+        "C": "لَم",
+        "D": "لا"
+      },
+      "correct_option": "D",
+      "explanation": "'لا' negates present tense verbs.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR126",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "What is the meaning of 'قَلْب'?",
+      "options": {
+        "A": "Heart",
+        "B": "Brain",
+        "C": "Liver",
+        "D": "Stomach"
+      },
+      "correct_option": "A",
+      "explanation": "'قلب' means heart.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR127",
+      "subject": "Arabic",
+      "topic": "Arabic Literature",
+      "question": "Who is a famous pre-Islamic Arab poet?",
+      "options": {
+        "A": "المتنبي",
+        "B": "عنترة بن شداد",
+        "C": "ابن خلدون",
+        "D": "سيبويه"
+      },
+      "correct_option": "B",
+      "explanation": "Antarah ibn Shaddad is a well-known Jahiliyyah poet.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR128",
+      "subject": "Arabic",
+      "topic": "Reading Comprehension",
+      "question": "The word 'طَبِيب' in a passage means:",
+      "options": {
+        "A": "Teacher",
+        "B": "Doctor",
+        "C": "Merchant",
+        "D": "Farmer"
+      },
+      "correct_option": "B",
+      "explanation": "'طبيب' means doctor.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR129",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "The Arabic word 'سُوق' refers to:",
+      "options": {
+        "A": "A school",
+        "B": "A market",
+        "C": "A road",
+        "D": "A mosque"
+      },
+      "correct_option": "B",
+      "explanation": "'سوق' means market.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR130",
+      "subject": "Arabic",
+      "topic": "Grammar – Masculine/Feminine",
+      "question": "Which noun is feminine?",
+      "options": {
+        "A": "ولد",
+        "B": "كتاب",
+        "C": "مدرسة",
+        "D": "قلم"
+      },
+      "correct_option": "C",
+      "explanation": "'مدرسة' is a feminine noun.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR131",
+      "subject": "Arabic",
+      "topic": "Verbs",
+      "question": "Which verb means 'he understood'?",
+      "options": {
+        "A": "فَهِمَ",
+        "B": "سَمِعَ",
+        "C": "جَلَسَ",
+        "D": "نَزَلَ"
+      },
+      "correct_option": "A",
+      "explanation": "'فهم' means he understood.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR132",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "'حَدِيقَة' means:",
+      "options": {
+        "A": "Garden",
+        "B": "Window",
+        "C": "Chair",
+        "D": "Mountain"
+      },
+      "correct_option": "A",
+      "explanation": "'حديقة' means garden.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR133",
+      "subject": "Arabic",
+      "topic": "Pronouns",
+      "question": "Which pronoun means 'she'?",
+      "options": {
+        "A": "هو",
+        "B": "هي",
+        "C": "أنا",
+        "D": "نحن"
+      },
+      "correct_option": "B",
+      "explanation": "'هي' is the pronoun for 'she'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR134",
+      "subject": "Arabic",
+      "topic": "Grammar – Prepositions",
+      "question": "Which preposition means 'on'?",
+      "options": {
+        "A": "تَحت",
+        "B": "أمام",
+        "C": "على",
+        "D": "عند"
+      },
+      "correct_option": "C",
+      "explanation": "'على' means 'on'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR135",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "Meaning of 'الليل' is:",
+      "options": {
+        "A": "Morning",
+        "B": "Night",
+        "C": "Afternoon",
+        "D": "Evening"
+      },
+      "correct_option": "B",
+      "explanation": "'الليل' means night.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR136",
+      "subject": "Arabic",
+      "topic": "Grammar – Dual Form",
+      "question": "The dual of 'كتاب' is:",
+      "options": {
+        "A": "كتابان",
+        "B": "كُتُب",
+        "C": "كتابة",
+        "D": "كاتب"
+      },
+      "correct_option": "A",
+      "explanation": "Dual masculine ends with 'ان'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR137",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "'بَيْت' means:",
+      "options": {
+        "A": "House",
+        "B": "Street",
+        "C": "Farm",
+        "D": "Room"
+      },
+      "correct_option": "A",
+      "explanation": "'بيت' means house.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR138",
+      "subject": "Arabic",
+      "topic": "Verb Forms",
+      "question": "The imperative form of 'اكتب' means:",
+      "options": {
+        "A": "Write!",
+        "B": "Writing",
+        "C": "He writes",
+        "D": "He wrote"
+      },
+      "correct_option": "A",
+      "explanation": "Imperative commands: 'اكتب' = Write!",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR139",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Family",
+      "question": "'أُمّ' means:",
+      "options": {
+        "A": "Father",
+        "B": "Mother",
+        "C": "Brother",
+        "D": "Sister"
+      },
+      "correct_option": "B",
+      "explanation": "'أم' means mother.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR140",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Animals",
+      "question": "'حِصَان' means:",
+      "options": {
+        "A": "Goat",
+        "B": "Horse",
+        "C": "Cow",
+        "D": "Sheep"
+      },
+      "correct_option": "B",
+      "explanation": "'حصان' means horse.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR141",
+      "subject": "Arabic",
+      "topic": "Grammar – Past Tense",
+      "question": "Meaning of 'درستُ' is:",
+      "options": {
+        "A": "You studied",
+        "B": "They studied",
+        "C": "I studied",
+        "D": "We studied"
+      },
+      "correct_option": "C",
+      "explanation": "The 'تُ' ending indicates first-person singular past.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR142",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "'وقت' means:",
+      "options": {
+        "A": "Time",
+        "B": "Year",
+        "C": "Hour",
+        "D": "Day"
+      },
+      "correct_option": "A",
+      "explanation": "'وقت' means time.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR143",
+      "subject": "Arabic",
+      "topic": "Pronouns",
+      "question": "'أنتم' refers to:",
+      "options": {
+        "A": "You (masculine plural)",
+        "B": "You (feminine plural)",
+        "C": "They (masc.)",
+        "D": "They (fem.)"
+      },
+      "correct_option": "A",
+      "explanation": "'أنتم' is for a group of males or mixed group.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR144",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Colours",
+      "question": "'أبيض' means:",
+      "options": {
+        "A": "Black",
+        "B": "White",
+        "C": "Green",
+        "D": "Blue"
+      },
+      "correct_option": "B",
+      "explanation": "'أبيض' means white.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR145",
+      "subject": "Arabic",
+      "topic": "Grammar – Plurals",
+      "question": "The plural of 'رجل' is:",
+      "options": {
+        "A": "رجال",
+        "B": "رجلون",
+        "C": "أرجل",
+        "D": "راجِل"
+      },
+      "correct_option": "A",
+      "explanation": "'رجال' is the broken plural of 'man'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR146",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Nature",
+      "question": "'شمس' means:",
+      "options": {
+        "A": "Moon",
+        "B": "Sun",
+        "C": "Star",
+        "D": "Cloud"
+      },
+      "correct_option": "B",
+      "explanation": "'شمس' means sun.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR147",
+      "subject": "Arabic",
+      "topic": "Verb Tenses",
+      "question": "The present tense of 'قرأ' is:",
+      "options": {
+        "A": "يقرأ",
+        "B": "قرأ",
+        "C": "اقرأ",
+        "D": "قاريء"
+      },
+      "correct_option": "A",
+      "explanation": "'يقرأ' means 'he reads'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR148",
+      "subject": "Arabic",
+      "topic": "Vocabulary",
+      "question": "'جبل' means:",
+      "options": {
+        "A": "River",
+        "B": "Mountain",
+        "C": "Desert",
+        "D": "Valley"
+      },
+      "correct_option": "B",
+      "explanation": "'جبل' means mountain.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR149",
+      "subject": "Arabic",
+      "topic": "Grammar – Prepositions",
+      "question": "Which preposition means 'under'?",
+      "options": {
+        "A": "تحت",
+        "B": "فوق",
+        "C": "أمام",
+        "D": "بين"
+      },
+      "correct_option": "A",
+      "explanation": "'تحت' means under.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR150",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Professions",
+      "question": "'مُهَنْدِس' means:",
+      "options": {
+        "A": "Engineer",
+        "B": "Nurse",
+        "C": "Driver",
+        "D": "Farmer"
+      },
+      "correct_option": "A",
+      "explanation": "'مهندس' means engineer.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR151",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Body Parts",
+      "question": "The Arabic word 'رأس' means:",
+      "options": {
+        "A": "Hand",
+        "B": "Head",
+        "C": "Leg",
+        "D": "Eye"
+      },
+      "correct_option": "B",
+      "explanation": "'رأس' refers to the head.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR152",
+      "subject": "Arabic",
+      "topic": "Grammar – Verb Conjugation",
+      "question": "The first person plural of 'كتب' is:",
+      "options": {
+        "A": "كتبت",
+        "B": "كتبنا",
+        "C": "يكتب",
+        "D": "كتبتُم"
+      },
+      "correct_option": "B",
+      "explanation": "'كتبنا' means 'we wrote'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR153",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Food",
+      "question": "'خُبْز' refers to:",
+      "options": {
+        "A": "Bread",
+        "B": "Rice",
+        "C": "Meat",
+        "D": "Fruit"
+      },
+      "correct_option": "A",
+      "explanation": "'خبز' means bread.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR154",
+      "subject": "Arabic",
+      "topic": "Pronouns",
+      "question": "'هم' refers to:",
+      "options": {
+        "A": "We",
+        "B": "They (masculine)",
+        "C": "You (plural)",
+        "D": "She"
+      },
+      "correct_option": "B",
+      "explanation": "'هم' is used for masculine plural or mixed group 'they'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR155",
+      "subject": "Arabic",
+      "topic": "Grammar – Present Tense",
+      "question": "The present tense of 'شرب' is:",
+      "options": {
+        "A": "يشرب",
+        "B": "شرب",
+        "C": "شربوا",
+        "D": "اشرب"
+      },
+      "correct_option": "A",
+      "explanation": "'يشرب' means 'he drinks'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR156",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Nature",
+      "question": "'نهر' means:",
+      "options": {
+        "A": "Lake",
+        "B": "River",
+        "C": "Mountain",
+        "D": "Sea"
+      },
+      "correct_option": "B",
+      "explanation": "'نهر' translates as river.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR157",
+      "subject": "Arabic",
+      "topic": "Grammar – Particles",
+      "question": "Which particle is used for future tense?",
+      "options": {
+        "A": "سَ",
+        "B": "ما",
+        "C": "لَم",
+        "D": "لا"
+      },
+      "correct_option": "A",
+      "explanation": "'سَ' prefixed to a verb indicates future tense.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR158",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Professions",
+      "question": "'ممرضة' refers to:",
+      "options": {
+        "A": "Doctor",
+        "B": "Nurse (female)",
+        "C": "Teacher",
+        "D": "Engineer"
+      },
+      "correct_option": "B",
+      "explanation": "'ممرضة' is the feminine form of nurse.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR159",
+      "subject": "Arabic",
+      "topic": "Grammar – Negation",
+      "question": "Which word is used to negate past tense verbs?",
+      "options": {
+        "A": "لا",
+        "B": "لن",
+        "C": "ما",
+        "D": "هل"
+      },
+      "correct_option": "C",
+      "explanation": "'ما' negates past tense verbs.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR160",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Household",
+      "question": "'كرسي' refers to:",
+      "options": {
+        "A": "Table",
+        "B": "Chair",
+        "C": "Bed",
+        "D": "Window"
+      },
+      "correct_option": "B",
+      "explanation": "'كرسي' means chair.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR161",
+      "subject": "Arabic",
+      "topic": "Grammar – Dual Form",
+      "question": "The dual of 'معلم' is:",
+      "options": {
+        "A": "معلمان",
+        "B": "معلمون",
+        "C": "معلمات",
+        "D": "معلمونَ"
+      },
+      "correct_option": "A",
+      "explanation": "Dual masculine nouns end with 'ان'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR162",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Animals",
+      "question": "'قطة' refers to:",
+      "options": {
+        "A": "Cat",
+        "B": "Dog",
+        "C": "Horse",
+        "D": "Goat"
+      },
+      "correct_option": "A",
+      "explanation": "'قطة' is a female cat.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR163",
+      "subject": "Arabic",
+      "topic": "Reading Comprehension",
+      "question": "The word 'سوق' in a passage refers to:",
+      "options": {
+        "A": "School",
+        "B": "Market",
+        "C": "Mosque",
+        "D": "Hospital"
+      },
+      "correct_option": "B",
+      "explanation": "'سوق' means market.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR164",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Colours",
+      "question": "'أحمر' refers to which color?",
+      "options": {
+        "A": "Green",
+        "B": "Red",
+        "C": "Blue",
+        "D": "Black"
+      },
+      "correct_option": "B",
+      "explanation": "'أحمر' means red.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR165",
+      "subject": "Arabic",
+      "topic": "Grammar – Present Tense",
+      "question": "The present tense of 'أكل' is:",
+      "options": {
+        "A": "يأكل",
+        "B": "أكل",
+        "C": "أكَلَت",
+        "D": "كل"
+      },
+      "correct_option": "A",
+      "explanation": "'يأكل' means 'he eats'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR166",
+      "subject": "Arabic",
+      "topic": "Vocabulary – School Items",
+      "question": "'دفتر' means:",
+      "options": {
+        "A": "Book",
+        "B": "Notebook",
+        "C": "Pen",
+        "D": "Desk"
+      },
+      "correct_option": "B",
+      "explanation": "'دفتر' refers to a notebook.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR167",
+      "subject": "Arabic",
+      "topic": "Pronouns",
+      "question": "'أنتَ' refers to:",
+      "options": {
+        "A": "You (masc. singular)",
+        "B": "You (fem. singular)",
+        "C": "We",
+        "D": "He"
+      },
+      "correct_option": "A",
+      "explanation": "'أنتَ' is the masculine singular 'you'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR168",
+      "subject": "Arabic",
+      "topic": "Grammar – Feminine Forms",
+      "question": "Which is feminine?",
+      "options": {
+        "A": "معلم",
+        "B": "معلمة",
+        "C": "طالب",
+        "D": "مهندس"
+      },
+      "correct_option": "B",
+      "explanation": "'معلمة' is the feminine form of teacher.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR169",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Nature",
+      "question": "'سماء' means:",
+      "options": {
+        "A": "Sea",
+        "B": "Sky",
+        "C": "Mountain",
+        "D": "River"
+      },
+      "correct_option": "B",
+      "explanation": "'سماء' means sky.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR170",
+      "subject": "Arabic",
+      "topic": "Grammar – Imperative",
+      "question": "The imperative of 'اكتب' means:",
+      "options": {
+        "A": "He writes",
+        "B": "Write!",
+        "C": "He wrote",
+        "D": "Writing"
+      },
+      "correct_option": "B",
+      "explanation": "Imperative verb form commands 'Write!'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR171",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Household",
+      "question": "'باب' refers to:",
+      "options": {
+        "A": "Window",
+        "B": "Door",
+        "C": "Chair",
+        "D": "Table"
+      },
+      "correct_option": "B",
+      "explanation": "'باب' means door.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR172",
+      "subject": "Arabic",
+      "topic": "Grammar – Past Tense",
+      "question": "'سافرتُ' means:",
+      "options": {
+        "A": "I travel",
+        "B": "I traveled",
+        "C": "They traveled",
+        "D": "We traveled"
+      },
+      "correct_option": "B",
+      "explanation": "'سافرتُ' indicates first-person singular past tense.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR173",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Time",
+      "question": "'سَاعة' refers to:",
+      "options": {
+        "A": "Day",
+        "B": "Hour/Clock",
+        "C": "Month",
+        "D": "Year"
+      },
+      "correct_option": "B",
+      "explanation": "'ساعة' means hour or clock.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR174",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Food",
+      "question": "'حليب' means:",
+      "options": {
+        "A": "Milk",
+        "B": "Water",
+        "C": "Rice",
+        "D": "Bread"
+      },
+      "correct_option": "A",
+      "explanation": "'حليب' is milk.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR175",
+      "subject": "Arabic",
+      "topic": "Pronouns",
+      "question": "'أنا' refers to:",
+      "options": {
+        "A": "You",
+        "B": "We",
+        "C": "I",
+        "D": "They"
+      },
+      "correct_option": "C",
+      "explanation": "'أنا' is first person singular, 'I'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR176",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Places",
+      "question": "'مستشفى' refers to:",
+      "options": {
+        "A": "School",
+        "B": "Hospital",
+        "C": "Mosque",
+        "D": "Market"
+      },
+      "correct_option": "B",
+      "explanation": "'مستشفى' means hospital.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR177",
+      "subject": "Arabic",
+      "topic": "Grammar – Prepositions",
+      "question": "Which preposition means 'in'?",
+      "options": {
+        "A": "في",
+        "B": "على",
+        "C": "تحت",
+        "D": "من"
+      },
+      "correct_option": "A",
+      "explanation": "'في' means in.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR178",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Body Parts",
+      "question": "'يد' refers to:",
+      "options": {
+        "A": "Foot",
+        "B": "Hand",
+        "C": "Head",
+        "D": "Leg"
+      },
+      "correct_option": "B",
+      "explanation": "'يد' means hand.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR179",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Animals",
+      "question": "'كلب' means:",
+      "options": {
+        "A": "Cat",
+        "B": "Dog",
+        "C": "Horse",
+        "D": "Goat"
+      },
+      "correct_option": "B",
+      "explanation": "'كلب' refers to a dog.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR180",
+      "subject": "Arabic",
+      "topic": "Grammar – Plural",
+      "question": "The plural of 'مدينة' is:",
+      "options": {
+        "A": "مدن",
+        "B": "مدنات",
+        "C": "مدنون",
+        "D": "مدينة"
+      },
+      "correct_option": "A",
+      "explanation": "'مدن' is the broken plural of 'مدينة' (city).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR181",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Household",
+      "question": "'سرير' refers to:",
+      "options": {
+        "A": "Chair",
+        "B": "Bed",
+        "C": "Door",
+        "D": "Table"
+      },
+      "correct_option": "B",
+      "explanation": "'سرير' means bed.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR182",
+      "subject": "Arabic",
+      "topic": "Grammar – Present Tense",
+      "question": "The present tense of 'جلس' is:",
+      "options": {
+        "A": "يجلس",
+        "B": "جلس",
+        "C": "جلسوا",
+        "D": "اجلس"
+      },
+      "correct_option": "A",
+      "explanation": "'يجلس' means 'he sits'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR183",
+      "subject": "Arabic",
+      "topic": "Vocabulary – School Items",
+      "question": "'ممحاة' means:",
+      "options": {
+        "A": "Pen",
+        "B": "Eraser",
+        "C": "Notebook",
+        "D": "Desk"
+      },
+      "correct_option": "B",
+      "explanation": "'ممحاة' refers to an eraser.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR184",
+      "subject": "Arabic",
+      "topic": "Pronouns",
+      "question": "'هي' refers to:",
+      "options": {
+        "A": "He",
+        "B": "She",
+        "C": "They",
+        "D": "You"
+      },
+      "correct_option": "B",
+      "explanation": "'هي' is feminine singular 'she'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR185",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Nature",
+      "question": "'نجم' means:",
+      "options": {
+        "A": "Star",
+        "B": "Sun",
+        "C": "Moon",
+        "D": "Cloud"
+      },
+      "correct_option": "A",
+      "explanation": "'نجم' is star.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR186",
+      "subject": "Arabic",
+      "topic": "Grammar – Negation",
+      "question": "The word 'لن' is used to negate which tense?",
+      "options": {
+        "A": "Past",
+        "B": "Present",
+        "C": "Future",
+        "D": "Imperative"
+      },
+      "correct_option": "C",
+      "explanation": "'لن' negates future tense verbs.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR187",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Professions",
+      "question": "'طبيب' means:",
+      "options": {
+        "A": "Engineer",
+        "B": "Doctor",
+        "C": "Teacher",
+        "D": "Farmer"
+      },
+      "correct_option": "B",
+      "explanation": "'طبيب' is doctor.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR188",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Food",
+      "question": "'لحم' refers to:",
+      "options": {
+        "A": "Rice",
+        "B": "Meat",
+        "C": "Fish",
+        "D": "Bread"
+      },
+      "correct_option": "B",
+      "explanation": "'لحم' means meat.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR189",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Colours",
+      "question": "'أخضر' means:",
+      "options": {
+        "A": "Red",
+        "B": "Green",
+        "C": "Blue",
+        "D": "White"
+      },
+      "correct_option": "B",
+      "explanation": "'أخضر' means green.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR190",
+      "subject": "Arabic",
+      "topic": "Grammar – Definite Article",
+      "question": "'ال' in 'الكتاب' means:",
+      "options": {
+        "A": "A",
+        "B": "The",
+        "C": "Some",
+        "D": "No"
+      },
+      "correct_option": "B",
+      "explanation": "'ال' is the definite article 'the'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR191",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Household",
+      "question": "'نافذة' refers to:",
+      "options": {
+        "A": "Chair",
+        "B": "Table",
+        "C": "Window",
+        "D": "Bed"
+      },
+      "correct_option": "C",
+      "explanation": "'نافذة' means window.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR192",
+      "subject": "Arabic",
+      "topic": "Grammar – Past Tense",
+      "question": "'درسنا' means:",
+      "options": {
+        "A": "We study",
+        "B": "We studied",
+        "C": "They studied",
+        "D": "He studied"
+      },
+      "correct_option": "B",
+      "explanation": "'درسنا' is first-person plural past tense.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR193",
+      "subject": "Arabic",
+      "topic": "Vocabulary – School Items",
+      "question": "'قلم' refers to:",
+      "options": {
+        "A": "Notebook",
+        "B": "Pen",
+        "C": "Desk",
+        "D": "Eraser"
+      },
+      "correct_option": "B",
+      "explanation": "'قلم' means pen.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR194",
+      "subject": "Arabic",
+      "topic": "Pronouns",
+      "question": "'نحن' refers to:",
+      "options": {
+        "A": "You",
+        "B": "They",
+        "C": "We",
+        "D": "I"
+      },
+      "correct_option": "C",
+      "explanation": "'نحن' means 'we'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR195",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Nature",
+      "question": "'غابة' means:",
+      "options": {
+        "A": "Forest",
+        "B": "River",
+        "C": "Mountain",
+        "D": "Lake"
+      },
+      "correct_option": "A",
+      "explanation": "'غابة' means forest.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR196",
+      "subject": "Arabic",
+      "topic": "Grammar – Imperative",
+      "question": "'اقرأ' means:",
+      "options": {
+        "A": "He reads",
+        "B": "Read!",
+        "C": "He wrote",
+        "D": "Writing"
+      },
+      "correct_option": "B",
+      "explanation": "'اقرأ' is the imperative form meaning 'Read!'.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR197",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Animals",
+      "question": "'حمار' means:",
+      "options": {
+        "A": "Cow",
+        "B": "Donkey",
+        "C": "Horse",
+        "D": "Sheep"
+      },
+      "correct_option": "B",
+      "explanation": "'حمار' means donkey.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR198",
+      "subject": "Arabic",
+      "topic": "Grammar – Negation",
+      "question": "'لا' is used to negate which tense?",
+      "options": {
+        "A": "Past",
+        "B": "Present",
+        "C": "Future",
+        "D": "Imperative"
+      },
+      "correct_option": "B",
+      "explanation": "'لا' negates present tense verbs.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR199",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Food",
+      "question": "'تفاح' refers to:",
+      "options": {
+        "A": "Banana",
+        "B": "Apple",
+        "C": "Orange",
+        "D": "Grapes"
+      },
+      "correct_option": "B",
+      "explanation": "'تفاح' means apple.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AR200",
+      "subject": "Arabic",
+      "topic": "Vocabulary – Household",
+      "question": "'سقف' refers to:",
+      "options": {
+        "A": "Floor",
+        "B": "Wall",
+        "C": "Ceiling",
+        "D": "Window"
+      },
+      "correct_option": "C",
+      "explanation": "'سقف' means ceiling.",
+      "reveal_after_session": true
+    }
+  ]
+}

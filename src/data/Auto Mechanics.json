@@ -1,0 +1,3080 @@
+{
+  "subject": "Auto Mechanics",
+  "total_questions": 350,
+  "questions": [
+    {
+      "id": "AM001",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the alternator in an automobile?",
+      "options": {
+        "A": "To start the engine",
+        "B": "To charge the battery",
+        "C": "To cool the engine",
+        "D": "To lubricate the engine"
+      },
+      "correct_option": "B",
+      "explanation": "The alternator is responsible for charging the battery and powering the electrical system while the engine is running.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM002",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is most likely to cause a car to overheat?",
+      "options": {
+        "A": "A clogged radiator",
+        "B": "Low tire pressure",
+        "C": "Broken headlights",
+        "D": "Clean air filter"
+      },
+      "correct_option": "A",
+      "explanation": "A clogged radiator prevents proper coolant circulation, causing the engine to overheat.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM003",
+      "subject": "Auto Mechanics",
+      "question": "Which type of oil is recommended for most modern car engines?",
+      "options": {
+        "A": "Mineral oil",
+        "B": "Synthetic oil",
+        "C": "Castor oil",
+        "D": "Vegetable oil"
+      },
+      "correct_option": "B",
+      "explanation": "Synthetic oil provides better performance and protection for modern engines, especially under high temperatures.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM004",
+      "subject": "Auto Mechanics",
+      "question": "Which part of the engine is responsible for controlling the intake of air and fuel mixture?",
+      "options": {
+        "A": "Fuel pump",
+        "B": "Throttle valve",
+        "C": "Exhaust manifold",
+        "D": "Timing belt"
+      },
+      "correct_option": "B",
+      "explanation": "The throttle valve regulates the amount of air and fuel entering the engine to control engine speed.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM005",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the catalytic converter?",
+      "options": {
+        "A": "To reduce engine noise",
+        "B": "To increase engine power",
+        "C": "To reduce harmful emissions",
+        "D": "To improve fuel efficiency"
+      },
+      "correct_option": "C",
+      "explanation": "The catalytic converter is used to reduce harmful emissions like carbon monoxide, hydrocarbons, and nitrogen oxides.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM006",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following components is responsible for the ignition of the fuel-air mixture in the engine?",
+      "options": {
+        "A": "Fuel injector",
+        "B": "Spark plug",
+        "C": "Piston",
+        "D": "Timing chain"
+      },
+      "correct_option": "B",
+      "explanation": "The spark plug ignites the fuel-air mixture in the engine's combustion chamber.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM007",
+      "subject": "Auto Mechanics",
+      "question": "Which part of the car suspension system helps to absorb shock from bumps on the road?",
+      "options": {
+        "A": "Shock absorber",
+        "B": "Ball joint",
+        "C": "Control arm",
+        "D": "Brake pad"
+      },
+      "correct_option": "A",
+      "explanation": "Shock absorbers help to dampen the impact of road bumps and improve ride comfort.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM008",
+      "subject": "Auto Mechanics",
+      "question": "What is the primary function of the timing belt in an engine?",
+      "options": {
+        "A": "To control the engine's valve timing",
+        "B": "To power the alternator",
+        "C": "To cool the engine",
+        "D": "To lubricate the pistons"
+      },
+      "correct_option": "A",
+      "explanation": "The timing belt synchronizes the rotation of the crankshaft and the camshaft to ensure proper valve timing.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM009",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is an indication of a faulty fuel injector?",
+      "options": {
+        "A": "Poor acceleration",
+        "B": "Engine stalling",
+        "C": "Rough idling",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "A faulty fuel injector can lead to various issues including poor acceleration, stalling, and rough idling.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM010",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the clutch in a manual transmission car?",
+      "options": {
+        "A": "To start the engine",
+        "B": "To change gears smoothly",
+        "C": "To reduce engine noise",
+        "D": "To control the air-fuel mixture"
+      },
+      "correct_option": "B",
+      "explanation": "The clutch disconnects the engine from the transmission to allow smooth gear shifting in a manual transmission car.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM011",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is true about an automatic transmission system?",
+      "options": {
+        "A": "It requires manual shifting of gears",
+        "B": "It changes gears automatically based on vehicle speed",
+        "C": "It only works at low speeds",
+        "D": "It uses a clutch to shift gears"
+      },
+      "correct_option": "B",
+      "explanation": "An automatic transmission system automatically shifts gears based on the vehicle's speed and engine load.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM012",
+      "subject": "Auto Mechanics",
+      "question": "What is the main function of the radiator in a car?",
+      "options": {
+        "A": "To provide cooling for the engine",
+        "B": "To lubricate the engine",
+        "C": "To charge the battery",
+        "D": "To filter exhaust gases"
+      },
+      "correct_option": "A",
+      "explanation": "The radiator helps cool the engine by dissipating heat from the engine coolant.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM013",
+      "subject": "Auto Mechanics",
+      "question": "Which of these is NOT part of the braking system in most vehicles?",
+      "options": {
+        "A": "Brake pads",
+        "B": "Brake discs",
+        "C": "Fuel injectors",
+        "D": "Master cylinder"
+      },
+      "correct_option": "C",
+      "explanation": "Fuel injectors are part of the fuel system, not the braking system.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM014",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is a sign of a failing alternator?",
+      "options": {
+        "A": "Flickering headlights",
+        "B": "Smooth engine idling",
+        "C": "Constant fuel consumption",
+        "D": "Steady tire pressure"
+      },
+      "correct_option": "A",
+      "explanation": "Flickering headlights can be a sign of a failing alternator, as it indicates that the electrical system is not charging properly.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM015",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the power steering system?",
+      "options": {
+        "A": "To power the car's engine",
+        "B": "To assist in turning the wheels with less effort",
+        "C": "To inflate the tires",
+        "D": "To control the brake pressure"
+      },
+      "correct_option": "B",
+      "explanation": "The power steering system helps the driver turn the steering wheel with less effort by using hydraulic or electric assistance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM016",
+      "subject": "Auto Mechanics",
+      "question": "What type of fluid is typically used in a car's braking system?",
+      "options": {
+        "A": "Engine oil",
+        "B": "Brake fluid",
+        "C": "Coolant",
+        "D": "Transmission fluid"
+      },
+      "correct_option": "B",
+      "explanation": "Brake fluid is a hydraulic fluid used to transmit the force applied to the brake pedal to the brake components.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM017",
+      "subject": "Auto Mechanics",
+      "question": "Which part of the car helps to reduce the exhaust noise?",
+      "options": {
+        "A": "Muffler",
+        "B": "Alternator",
+        "C": "Fuel tank",
+        "D": "Differential"
+      },
+      "correct_option": "A",
+      "explanation": "The muffler reduces the noise produced by the engine's exhaust gases.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM018",
+      "subject": "Auto Mechanics",
+      "question": "What is the primary purpose of the camshaft in an engine?",
+      "options": {
+        "A": "To control the exhaust valves",
+        "B": "To control the intake valves",
+        "C": "To pump oil through the engine",
+        "D": "To circulate coolant"
+      },
+      "correct_option": "B",
+      "explanation": "The camshaft controls the timing of the intake and exhaust valves to ensure the engine operates efficiently.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM019",
+      "subject": "Auto Mechanics",
+      "question": "Which of these components is part of the ignition system?",
+      "options": {
+        "A": "Distributor",
+        "B": "Alternator",
+        "C": "Oil filter",
+        "D": "Fuel pump"
+      },
+      "correct_option": "A",
+      "explanation": "The distributor is part of the ignition system and helps direct the electrical current to the spark plugs.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM020",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the exhaust manifold?",
+      "options": {
+        "A": "To collect exhaust gases from multiple cylinders",
+        "B": "To filter exhaust gases",
+        "C": "To regulate air-fuel mixture",
+        "D": "To circulate engine coolant"
+      },
+      "correct_option": "A",
+      "explanation": "The exhaust manifold collects exhaust gases from multiple cylinders and directs them to the exhaust pipe.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM021",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the timing chain?",
+      "options": {
+        "A": "To sync the crankshaft and camshaft",
+        "B": "To filter engine oil",
+        "C": "To charge the battery",
+        "D": "To cool the engine"
+      },
+      "correct_option": "A",
+      "explanation": "The timing chain synchronizes the crankshaft and camshaft to ensure proper engine timing.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM022",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the engine oil in a car?",
+      "options": {
+        "A": "To cool the engine",
+        "B": "To prevent rusting",
+        "C": "To lubricate engine parts",
+        "D": "To clean the exhaust system"
+      },
+      "correct_option": "C",
+      "explanation": "Engine oil lubricates the moving parts of the engine to reduce friction and prevent wear and tear.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM023",
+      "subject": "Auto Mechanics",
+      "question": "What can cause a vehicle's brakes to feel spongy?",
+      "options": {
+        "A": "Low brake fluid",
+        "B": "Overinflated tires",
+        "C": "Worn-out spark plugs",
+        "D": "Dirty air filter"
+      },
+      "correct_option": "A",
+      "explanation": "Low brake fluid can cause air to enter the brake lines, resulting in a spongy feeling when the brake pedal is pressed.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM024",
+      "subject": "Auto Mechanics",
+      "question": "What does the car's exhaust system do?",
+      "options": {
+        "A": "Reduce noise from the engine",
+        "B": "Filter exhaust gases",
+        "C": "Improve fuel efficiency",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "The exhaust system helps reduce engine noise, filter harmful exhaust gases, and may improve fuel efficiency.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM025",
+      "subject": "Auto Mechanics",
+      "question": "Which component of a car is responsible for storing electrical energy?",
+      "options": {
+        "A": "Battery",
+        "B": "Alternator",
+        "C": "Starter motor",
+        "D": "Fuel injector"
+      },
+      "correct_option": "A",
+      "explanation": "The car battery stores electrical energy to power the vehicle's electrical components.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM026",
+      "subject": "Auto Mechanics",
+      "question": "What is the most common cause of a flat tire?",
+      "options": {
+        "A": "Tire puncture",
+        "B": "Broken valve stem",
+        "C": "Improper tire alignment",
+        "D": "Low tire pressure"
+      },
+      "correct_option": "A",
+      "explanation": "A puncture from a sharp object on the road is the most common cause of a flat tire.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM027",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is responsible for regulating the flow of air into the engine?",
+      "options": {
+        "A": "Air filter",
+        "B": "Fuel pump",
+        "C": "Throttle body",
+        "D": "Alternator"
+      },
+      "correct_option": "C",
+      "explanation": "The throttle body regulates the amount of air that enters the engine for combustion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM028",
+      "subject": "Auto Mechanics",
+      "question": "What should be done before changing a car tire?",
+      "options": {
+        "A": "Lift the car with the jack",
+        "B": "Loosen the lug nuts",
+        "C": "Turn off the engine",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Before changing a tire, ensure the car is safely turned off, the lug nuts are loosened, and the car is raised with a jack.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM029",
+      "subject": "Auto Mechanics",
+      "question": "What is the primary function of the fuel filter?",
+      "options": {
+        "A": "To remove impurities from the fuel",
+        "B": "To mix air and fuel",
+        "C": "To pressurize the fuel system",
+        "D": "To inject fuel into the engine"
+      },
+      "correct_option": "A",
+      "explanation": "The fuel filter removes impurities from the fuel before it reaches the engine.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM030",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is used to prevent the car from skidding on icy roads?",
+      "options": {
+        "A": "Traction control system",
+        "B": "Brake fluid",
+        "C": "Spark plugs",
+        "D": "Fuel injectors"
+      },
+      "correct_option": "A",
+      "explanation": "The traction control system helps prevent wheel spin and skidding, especially on slippery surfaces.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM031",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following components helps to keep the engine running smoothly by preventing metal-to-metal contact?",
+      "options": {
+        "A": "Piston rings",
+        "B": "Engine oil",
+        "C": "Timing chain",
+        "D": "Cylinder head"
+      },
+      "correct_option": "B",
+      "explanation": "Engine oil lubricates the moving parts of the engine to prevent metal-to-metal contact and reduce wear and tear.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM032",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the air conditioning compressor in a car?",
+      "options": {
+        "A": "To circulate refrigerant throughout the system",
+        "B": "To cool the engine",
+        "C": "To filter the air",
+        "D": "To control engine temperature"
+      },
+      "correct_option": "A",
+      "explanation": "The air conditioning compressor pressurizes and circulates refrigerant throughout the system to cool the air in the cabin.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM033",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following can cause engine knocking?",
+      "options": {
+        "A": "Low-quality fuel",
+        "B": "High engine temperature",
+        "C": "Incorrect ignition timing",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Engine knocking can be caused by low-quality fuel, high engine temperature, or incorrect ignition timing, leading to improper combustion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM034",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the oil filter in a car's engine?",
+      "options": {
+        "A": "To cool the engine oil",
+        "B": "To remove impurities from the oil",
+        "C": "To increase oil pressure",
+        "D": "To lubricate engine parts"
+      },
+      "correct_option": "B",
+      "explanation": "The oil filter removes impurities, dirt, and debris from the engine oil to ensure proper engine function and longevity.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM035",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following parts is responsible for turning the crankshaft in a car engine?",
+      "options": {
+        "A": "Timing belt",
+        "B": "Alternator",
+        "C": "Starter motor",
+        "D": "Pistons"
+      },
+      "correct_option": "C",
+      "explanation": "The starter motor turns the crankshaft when the engine is starting, allowing the engine to begin its operation.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM036",
+      "subject": "Auto Mechanics",
+      "question": "What is the main function of the carburetor in a traditional gasoline engine?",
+      "options": {
+        "A": "To distribute fuel evenly to the cylinders",
+        "B": "To mix air and fuel in the correct ratio",
+        "C": "To ignite the air-fuel mixture",
+        "D": "To circulate coolant through the engine"
+      },
+      "correct_option": "B",
+      "explanation": "The carburetor mixes air and fuel in the correct ratio for combustion in a traditional gasoline engine.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM037",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the fuel pump in a vehicle?",
+      "options": {
+        "A": "To regulate fuel pressure",
+        "B": "To pump fuel from the tank to the engine",
+        "C": "To mix air and fuel",
+        "D": "To burn excess fuel"
+      },
+      "correct_option": "B",
+      "explanation": "The fuel pump is responsible for pumping fuel from the gas tank to the engine, where it is mixed with air for combustion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM038",
+      "subject": "Auto Mechanics",
+      "question": "What does the car's electronic control unit (ECU) primarily control?",
+      "options": {
+        "A": "Fuel efficiency",
+        "B": "Ignition timing and fuel injection",
+        "C": "Air conditioning",
+        "D": "Vehicle speed"
+      },
+      "correct_option": "B",
+      "explanation": "The ECU controls critical engine functions such as ignition timing and fuel injection to ensure optimal engine performance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM039",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following can cause excessive tire wear?",
+      "options": {
+        "A": "Under-inflated tires",
+        "B": "Incorrect alignment",
+        "C": "Overloaded vehicle",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Excessive tire wear can result from under-inflated tires, poor alignment, or an overloaded vehicle, all of which put extra strain on the tires.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM040",
+      "subject": "Auto Mechanics",
+      "question": "What is the main purpose of the camshaft in an engine?",
+      "options": {
+        "A": "To circulate oil",
+        "B": "To open and close the engine valves",
+        "C": "To compress the air-fuel mixture",
+        "D": "To cool the engine"
+      },
+      "correct_option": "B",
+      "explanation": "The camshaft is responsible for opening and closing the engine's intake and exhaust valves in time with the engine's cycle.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM041",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the timing belt in an engine?",
+      "options": {
+        "A": "To regulate exhaust flow",
+        "B": "To synchronize the camshaft and crankshaft",
+        "C": "To lubricate the pistons",
+        "D": "To increase engine speed"
+      },
+      "correct_option": "B",
+      "explanation": "The timing belt ensures that the camshaft and crankshaft are synchronized, allowing the engine's valves and pistons to work properly.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM042",
+      "subject": "Auto Mechanics",
+      "question": "What can cause an engine to misfire?",
+      "options": {
+        "A": "Faulty spark plugs",
+        "B": "Insufficient fuel pressure",
+        "C": "Clogged fuel injectors",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Engine misfires can be caused by faulty spark plugs, low fuel pressure, or clogged fuel injectors, all of which disrupt the combustion process.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM043",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is a common symptom of a worn-out timing belt?",
+      "options": {
+        "A": "Engine stalling",
+        "B": "Loss of power",
+        "C": "Odd noises from the engine",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "A worn-out timing belt can lead to engine stalling, loss of power, and strange engine noises due to improper valve timing.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM044",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the air filter in a car?",
+      "options": {
+        "A": "To filter air entering the engine",
+        "B": "To cool the engine",
+        "C": "To increase fuel efficiency",
+        "D": "To filter exhaust gases"
+      },
+      "correct_option": "A",
+      "explanation": "The air filter prevents dirt and debris from entering the engine, ensuring that clean air is supplied for combustion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM045",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the car's differential?",
+      "options": {
+        "A": "To transfer power from the engine to the wheels",
+        "B": "To regulate the engine's exhaust system",
+        "C": "To distribute electrical power to the vehicle's lights",
+        "D": "To cool the engine"
+      },
+      "correct_option": "A",
+      "explanation": "The differential transfers power from the engine to the wheels while allowing them to rotate at different speeds, especially when turning.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM046",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is a common reason for an engine to overheat?",
+      "options": {
+        "A": "Low coolant levels",
+        "B": "Faulty radiator",
+        "C": "Broken thermostat",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Low coolant levels, a faulty radiator, or a broken thermostat can all prevent the engine from staying properly cooled, leading to overheating.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM047",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the spark plug in an engine?",
+      "options": {
+        "A": "To ignite the air-fuel mixture",
+        "B": "To cool the engine",
+        "C": "To filter exhaust gases",
+        "D": "To circulate coolant"
+      },
+      "correct_option": "A",
+      "explanation": "The spark plug creates a spark that ignites the air-fuel mixture in the engine's combustion chamber, starting the combustion process.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM048",
+      "subject": "Auto Mechanics",
+      "question": "What is the most common cause of a car's engine overheating?",
+      "options": {
+        "A": "Low oil level",
+        "B": "Low coolant level",
+        "C": "Faulty spark plugs",
+        "D": "Clogged air filter"
+      },
+      "correct_option": "B",
+      "explanation": "Low coolant levels can prevent the engine from being properly cooled, leading to overheating.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM049",
+      "subject": "Auto Mechanics",
+      "question": "What should be checked regularly to ensure safe operation of the vehicle?",
+      "options": {
+        "A": "Tire pressure",
+        "B": "Oil level",
+        "C": "Brakes",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Regular checks of tire pressure, oil level, and brakes are essential for the safe operation of the vehicle.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM050",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the brake fluid in the brake system?",
+      "options": {
+        "A": "To lubricate brake pads",
+        "B": "To create hydraulic pressure for braking action",
+        "C": "To cool the brake components",
+        "D": "To clean the brake system"
+      },
+      "correct_option": "B",
+      "explanation": "Brake fluid creates hydraulic pressure in the brake system, allowing the vehicle to stop when the brake pedal is pressed.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM051",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the thermostat in a car's cooling system?",
+      "options": {
+        "A": "To control the flow of coolant",
+        "B": "To circulate oil in the engine",
+        "C": "To cool the exhaust gases",
+        "D": "To measure the engine temperature"
+      },
+      "correct_option": "A",
+      "explanation": "The thermostat regulates the flow of coolant to the engine to maintain the optimal operating temperature.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM052",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is an indicator of worn brake pads?",
+      "options": {
+        "A": "Squealing noise when braking",
+        "B": "Reduced brake response",
+        "C": "Vibration when braking",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Worn brake pads can cause a squealing noise, reduced brake response, and vibration during braking.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM053",
+      "subject": "Auto Mechanics",
+      "question": "What is the primary function of the engine's piston?",
+      "options": {
+        "A": "To create power by compressing the air-fuel mixture",
+        "B": "To open and close the valves",
+        "C": "To circulate coolant through the engine",
+        "D": "To ignite the air-fuel mixture"
+      },
+      "correct_option": "A",
+      "explanation": "The piston moves up and down within the cylinder to compress the air-fuel mixture, which is ignited to create power.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM054",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following parts helps to reduce engine vibration?",
+      "options": {
+        "A": "Engine mounts",
+        "B": "Timing chain",
+        "C": "Fuel injectors",
+        "D": "Alternator"
+      },
+      "correct_option": "A",
+      "explanation": "Engine mounts are designed to reduce vibration and prevent the engine from shifting within the vehicle.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM055",
+      "subject": "Auto Mechanics",
+      "question": "What does a clogged air filter typically cause in a car's engine?",
+      "options": {
+        "A": "Increased fuel efficiency",
+        "B": "Reduced engine performance",
+        "C": "Lower exhaust emissions",
+        "D": "Faster acceleration"
+      },
+      "correct_option": "B",
+      "explanation": "A clogged air filter restricts airflow to the engine, causing a reduction in engine performance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM056",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the ignition coil in a vehicle?",
+      "options": {
+        "A": "To supply power to the fuel injectors",
+        "B": "To create a spark for the spark plugs",
+        "C": "To control engine timing",
+        "D": "To regulate exhaust gases"
+      },
+      "correct_option": "B",
+      "explanation": "The ignition coil generates a high-voltage spark that is sent to the spark plugs to ignite the fuel-air mixture in the engine.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM057",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the vehicle's battery?",
+      "options": {
+        "A": "To power the vehicle's electrical systems and start the engine",
+        "B": "To filter exhaust gases",
+        "C": "To circulate coolant",
+        "D": "To provide power to the brakes"
+      },
+      "correct_option": "A",
+      "explanation": "The battery provides electrical power to the vehicle's systems and supplies the energy required to start the engine.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM058",
+      "subject": "Auto Mechanics",
+      "question": "What is the primary function of the car's alternator?",
+      "options": {
+        "A": "To charge the battery",
+        "B": "To regulate fuel pressure",
+        "C": "To circulate air through the cabin",
+        "D": "To control the exhaust system"
+      },
+      "correct_option": "A",
+      "explanation": "The alternator generates electricity to charge the battery and power the vehicle's electrical systems while the engine is running.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM059",
+      "subject": "Auto Mechanics",
+      "question": "Which part of the car's braking system converts hydraulic pressure into braking force?",
+      "options": {
+        "A": "Brake pads",
+        "B": "Brake calipers",
+        "C": "Brake master cylinder",
+        "D": "Brake lines"
+      },
+      "correct_option": "B",
+      "explanation": "Brake calipers apply pressure to the brake pads, which then clamp onto the brake discs to create braking force.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM060",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the car's timing belt?",
+      "options": {
+        "A": "To maintain synchronization between the crankshaft and camshaft",
+        "B": "To lubricate the engine parts",
+        "C": "To reduce engine vibrations",
+        "D": "To filter the fuel"
+      },
+      "correct_option": "A",
+      "explanation": "The timing belt ensures that the crankshaft and camshaft rotate in sync, allowing the engine's valves and pistons to function properly.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM061",
+      "subject": "Auto Mechanics",
+      "question": "What can cause excessive engine oil consumption?",
+      "options": {
+        "A": "Worn piston rings",
+        "B": "Clogged air filter",
+        "C": "Low coolant levels",
+        "D": "All of the above"
+      },
+      "correct_option": "A",
+      "explanation": "Worn piston rings can allow oil to leak into the combustion chamber, causing excessive oil consumption.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM062",
+      "subject": "Auto Mechanics",
+      "question": "What should be checked regularly to maintain proper tire health?",
+      "options": {
+        "A": "Tire pressure",
+        "B": "Tire tread depth",
+        "C": "Signs of wear or damage",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "To maintain tire health, regularly check tire pressure, tread depth, and look for any signs of wear or damage.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM063",
+      "subject": "Auto Mechanics",
+      "question": "What is the most likely cause of a car pulling to one side while driving?",
+      "options": {
+        "A": "Low tire pressure",
+        "B": "Worn-out brake pads",
+        "C": "Improper wheel alignment",
+        "D": "Faulty spark plugs"
+      },
+      "correct_option": "C",
+      "explanation": "Improper wheel alignment can cause the car to pull to one side as the tires are not aligned correctly.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM064",
+      "subject": "Auto Mechanics",
+      "question": "What is the most common reason for a car's engine to stall?",
+      "options": {
+        "A": "Low fuel levels",
+        "B": "Faulty fuel pump",
+        "C": "Clogged fuel filter",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Low fuel, a faulty fuel pump, or a clogged fuel filter can all prevent the engine from receiving the necessary fuel, causing it to stall.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM065",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is an essential part of the vehicle's suspension system?",
+      "options": {
+        "A": "Shock absorbers",
+        "B": "Fuel injectors",
+        "C": "Alternator",
+        "D": "Starter motor"
+      },
+      "correct_option": "A",
+      "explanation": "Shock absorbers are key components of the suspension system, helping to absorb impacts and improve ride comfort.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM066",
+      "subject": "Auto Mechanics",
+      "question": "What causes the car's steering wheel to vibrate?",
+      "options": {
+        "A": "Out of balance tires",
+        "B": "Worn suspension components",
+        "C": "Worn-out brake pads",
+        "D": "All of the above"
+      },
+      "correct_option": "A",
+      "explanation": "Vibration in the steering wheel is commonly caused by tires that are out of balance, which leads to uneven contact with the road surface.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM067",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the fuel pressure regulator in a vehicle?",
+      "options": {
+        "A": "To regulate the fuel pressure in the fuel injectors",
+        "B": "To maintain the oil pressure",
+        "C": "To control exhaust emissions",
+        "D": "To clean the fuel system"
+      },
+      "correct_option": "A",
+      "explanation": "The fuel pressure regulator ensures that the fuel injectors receive the correct pressure for optimal fuel delivery to the engine.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM068",
+      "subject": "Auto Mechanics",
+      "question": "What is the primary function of the clutch in a manual transmission?",
+      "options": {
+        "A": "To engage and disengage the engine from the transmission",
+        "B": "To increase engine power",
+        "C": "To increase vehicle speed",
+        "D": "To cool the engine"
+      },
+      "correct_option": "A",
+      "explanation": "The clutch is used to disconnect the engine from the transmission, allowing for smooth gear changes in a manual transmission system.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM069",
+      "subject": "Auto Mechanics",
+      "question": "Which component of the braking system is responsible for generating hydraulic pressure?",
+      "options": {
+        "A": "Master cylinder",
+        "B": "Brake pads",
+        "C": "Brake calipers",
+        "D": "Brake fluid"
+      },
+      "correct_option": "A",
+      "explanation": "The master cylinder generates hydraulic pressure, which is transmitted through the brake fluid to activate the brakes.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM070",
+      "subject": "Auto Mechanics",
+      "question": "Which type of tire wear is often caused by improperly balanced tires?",
+      "options": {
+        "A": "Uneven wear across the tread",
+        "B": "Smooth wear in the center",
+        "C": "Cupped or scalloped wear patterns",
+        "D": "No wear at all"
+      },
+      "correct_option": "C",
+      "explanation": "Improperly balanced tires can develop cupped or scalloped wear patterns due to uneven contact with the road.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM071",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the catalytic converter in a car?",
+      "options": {
+        "A": "To filter harmful emissions from the engine exhaust",
+        "B": "To increase the engine's fuel efficiency",
+        "C": "To regulate the car's speed",
+        "D": "To maintain the oil temperature"
+      },
+      "correct_option": "A",
+      "explanation": "The catalytic converter is designed to reduce harmful emissions, such as carbon monoxide and nitrogen oxides, in the engine's exhaust gases.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM072",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following can be a symptom of a failing alternator?",
+      "options": {
+        "A": "Dim or flickering headlights",
+        "B": "Loud engine noise",
+        "C": "Increased fuel consumption",
+        "D": "Overheating engine"
+      },
+      "correct_option": "A",
+      "explanation": "A failing alternator can cause dim or flickering headlights, as it is responsible for powering the vehicle's electrical system.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM073",
+      "subject": "Auto Mechanics",
+      "question": "What part of the car is responsible for distributing power to the wheels?",
+      "options": {
+        "A": "Transmission",
+        "B": "Alternator",
+        "C": "Fuel system",
+        "D": "Exhaust system"
+      },
+      "correct_option": "A",
+      "explanation": "The transmission is responsible for distributing power from the engine to the wheels, allowing the car to move.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM074",
+      "subject": "Auto Mechanics",
+      "question": "What could be the cause of a car engine running rough or misfiring?",
+      "options": {
+        "A": "Faulty spark plugs",
+        "B": "Clogged fuel injectors",
+        "C": "Low compression in the cylinders",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "A rough-running engine can be caused by a combination of faulty spark plugs, clogged fuel injectors, and low compression in the cylinders.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM075",
+      "subject": "Auto Mechanics",
+      "question": "What is the primary function of the timing belt in an engine?",
+      "options": {
+        "A": "To synchronize the rotation of the crankshaft and camshaft",
+        "B": "To lubricate the pistons",
+        "C": "To filter the fuel",
+        "D": "To compress the air-fuel mixture"
+      },
+      "correct_option": "A",
+      "explanation": "The timing belt synchronizes the rotation of the crankshaft and camshaft, ensuring that the engine's valves open and close at the right time.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM076",
+      "subject": "Auto Mechanics",
+      "question": "Which part of the car helps to absorb road shocks and provide a smooth ride?",
+      "options": {
+        "A": "Shock absorbers",
+        "B": "Piston rings",
+        "C": "Timing belt",
+        "D": "Fuel pump"
+      },
+      "correct_option": "A",
+      "explanation": "Shock absorbers absorb the energy from bumps and road imperfections, providing a smoother and more comfortable ride.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM077",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following can cause excessive fuel consumption in a car?",
+      "options": {
+        "A": "Faulty oxygen sensor",
+        "B": "Worn-out spark plugs",
+        "C": "Clogged air filter",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "A faulty oxygen sensor, worn-out spark plugs, and a clogged air filter can all contribute to increased fuel consumption by disrupting the engine's efficiency.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM078",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the vehicle's exhaust system?",
+      "options": {
+        "A": "To filter air entering the engine",
+        "B": "To release exhaust gases safely from the engine",
+        "C": "To regulate the fuel pressure",
+        "D": "To cool the engine"
+      },
+      "correct_option": "B",
+      "explanation": "The exhaust system directs harmful exhaust gases away from the engine and out of the vehicle, ensuring safe operation and reducing pollution.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM079",
+      "subject": "Auto Mechanics",
+      "question": "Which component of a car’s suspension system is responsible for providing a smooth ride by absorbing shock from the road?",
+      "options": {
+        "A": "Springs",
+        "B": "Shock absorbers",
+        "C": "Control arms",
+        "D": "Ball joints"
+      },
+      "correct_option": "B",
+      "explanation": "Shock absorbers work with the springs to absorb shocks and vibrations from the road, providing a smoother ride.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM080",
+      "subject": "Auto Mechanics",
+      "question": "What does a car’s radiator do?",
+      "options": {
+        "A": "Heats the engine coolant",
+        "B": "Circulates oil through the engine",
+        "C": "Cools the engine by dissipating heat from the coolant",
+        "D": "Regulates fuel pressure"
+      },
+      "correct_option": "C",
+      "explanation": "The radiator helps to cool the engine by transferring heat from the engine coolant to the air, maintaining optimal engine temperature.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM081",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is the most common cause of an engine to overheat?",
+      "options": {
+        "A": "Low coolant level",
+        "B": "Worn spark plugs",
+        "C": "Dirty fuel filter",
+        "D": "Overinflated tires"
+      },
+      "correct_option": "A",
+      "explanation": "Low coolant levels can prevent proper cooling of the engine, leading to overheating.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM082",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is an indication of a bad alternator?",
+      "options": {
+        "A": "Dim headlights",
+        "B": "Difficulty starting the engine",
+        "C": "Dashboard warning light",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Dim headlights, difficulty starting the engine, and a dashboard warning light are all common signs of a failing alternator.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM083",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following components is responsible for ensuring the car remains stable while turning?",
+      "options": {
+        "A": "Steering wheel",
+        "B": "Shock absorbers",
+        "C": "Suspension system",
+        "D": "Fuel tank"
+      },
+      "correct_option": "C",
+      "explanation": "The suspension system ensures that the vehicle remains stable while turning, absorbing shocks and distributing forces to maintain control.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM084",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the fuel injector in an engine?",
+      "options": {
+        "A": "To inject coolant into the engine",
+        "B": "To mix air and fuel before combustion",
+        "C": "To ignite the air-fuel mixture",
+        "D": "To circulate the exhaust gases"
+      },
+      "correct_option": "B",
+      "explanation": "The fuel injector sprays a fine mist of fuel into the intake air stream, mixing air and fuel for efficient combustion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM085",
+      "subject": "Auto Mechanics",
+      "question": "What component is primarily responsible for controlling a car's speed?",
+      "options": {
+        "A": "Throttle body",
+        "B": "Fuel filter",
+        "C": "Starter motor",
+        "D": "Exhaust manifold"
+      },
+      "correct_option": "A",
+      "explanation": "The throttle body controls the amount of air entering the engine, which, combined with the fuel, determines the car's speed.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM086",
+      "subject": "Auto Mechanics",
+      "question": "What could cause the engine to stall while driving?",
+      "options": {
+        "A": "Faulty alternator",
+        "B": "Clogged air filter",
+        "C": "Faulty fuel pump",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "A faulty alternator, clogged air filter, or fuel pump can all cause the engine to stall by disrupting the power or fuel supply.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM087",
+      "subject": "Auto Mechanics",
+      "question": "Which type of transmission system requires the driver to manually change gears?",
+      "options": {
+        "A": "Automatic transmission",
+        "B": "CVT (Continuously Variable Transmission)",
+        "C": "Manual transmission",
+        "D": "Dual-clutch transmission"
+      },
+      "correct_option": "C",
+      "explanation": "A manual transmission requires the driver to manually change gears, typically using a clutch and gear shifter.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM088",
+      "subject": "Auto Mechanics",
+      "question": "What does the term 'overdrive' refer to in an automobile?",
+      "options": {
+        "A": "Higher engine speed at low vehicle speed",
+        "B": "Low engine speed at higher vehicle speed",
+        "C": "Increased fuel consumption",
+        "D": "Excessive engine torque"
+      },
+      "correct_option": "B",
+      "explanation": "Overdrive refers to a gear in the transmission that reduces engine speed at higher vehicle speeds, improving fuel efficiency.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM089",
+      "subject": "Auto Mechanics",
+      "question": "What type of brake system is commonly used in modern vehicles?",
+      "options": {
+        "A": "Drum brakes",
+        "B": "Disc brakes",
+        "C": "Band brakes",
+        "D": "Air brakes"
+      },
+      "correct_option": "B",
+      "explanation": "Disc brakes are the most common brake system used in modern vehicles due to their efficient braking performance and heat dissipation.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM090",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the car's power steering system?",
+      "options": {
+        "A": "To assist the driver in steering the vehicle with less effort",
+        "B": "To increase engine power",
+        "C": "To reduce fuel consumption",
+        "D": "To monitor tire pressure"
+      },
+      "correct_option": "A",
+      "explanation": "The power steering system uses hydraulic or electric power to assist the driver in turning the steering wheel with minimal effort.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM091",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following can cause an oil leak in an engine?",
+      "options": {
+        "A": "Worn seals or gaskets",
+        "B": "Cracked engine block",
+        "C": "Loose oil filter",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Worn seals or gaskets, a cracked engine block, or a loose oil filter can all contribute to oil leaks in an engine.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM092",
+      "subject": "Auto Mechanics",
+      "question": "What is the primary function of the engine's crankshaft?",
+      "options": {
+        "A": "To circulate engine oil",
+        "B": "To convert linear motion into rotational motion",
+        "C": "To cool the engine",
+        "D": "To regulate fuel consumption"
+      },
+      "correct_option": "B",
+      "explanation": "The crankshaft converts the up-and-down motion of the pistons into rotational motion that drives the vehicle's wheels.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM093",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the camshaft in an engine?",
+      "options": {
+        "A": "To synchronize the rotation of the crankshaft and camshaft",
+        "B": "To control the opening and closing of the engine's valves",
+        "C": "To circulate coolant",
+        "D": "To filter exhaust gases"
+      },
+      "correct_option": "B",
+      "explanation": "The camshaft controls the opening and closing of the engine's intake and exhaust valves, ensuring proper timing for the combustion process.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM094",
+      "subject": "Auto Mechanics",
+      "question": "What does the term 'torque' refer to in relation to an engine?",
+      "options": {
+        "A": "The engine's ability to ignite the air-fuel mixture",
+        "B": "The rotational force produced by the engine",
+        "C": "The rate at which the engine consumes fuel",
+        "D": "The volume of air entering the engine"
+      },
+      "correct_option": "B",
+      "explanation": "Torque is the rotational force produced by the engine, which is responsible for turning the wheels and propelling the vehicle.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM095",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the vehicle's timing belt?",
+      "options": {
+        "A": "To control the timing of the engine's intake and exhaust valves",
+        "B": "To prevent excessive fuel consumption",
+        "C": "To circulate coolant through the engine",
+        "D": "To filter air entering the engine"
+      },
+      "correct_option": "A",
+      "explanation": "The timing belt ensures that the intake and exhaust valves open and close at the correct times in relation to the movement of the pistons.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM096",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of a car's radiator?",
+      "options": {
+        "A": "To cool the engine by dissipating heat from the coolant",
+        "B": "To circulate oil through the engine",
+        "C": "To filter harmful gases from the exhaust",
+        "D": "To charge the car battery"
+      },
+      "correct_option": "A",
+      "explanation": "The radiator is responsible for cooling the engine by transferring heat from the coolant to the air.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM097",
+      "subject": "Auto Mechanics",
+      "question": "What causes a car to vibrate excessively at high speeds?",
+      "options": {
+        "A": "Misaligned wheels",
+        "B": "Unbalanced tires",
+        "C": "Worn-out suspension components",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Misaligned wheels, unbalanced tires, and worn-out suspension components can all cause excessive vibration at high speeds.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM098",
+      "subject": "Auto Mechanics",
+      "question": "What is the primary function of the vehicle's fuel pump?",
+      "options": {
+        "A": "To filter the fuel",
+        "B": "To pump fuel from the tank to the engine",
+        "C": "To mix air and fuel",
+        "D": "To ignite the fuel"
+      },
+      "correct_option": "B",
+      "explanation": "The fuel pump is responsible for transporting fuel from the tank to the engine for combustion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM099",
+      "subject": "Auto Mechanics",
+      "question": "What could cause the car to pull to one side when braking?",
+      "options": {
+        "A": "Uneven brake pad wear",
+        "B": "Low brake fluid",
+        "C": "Worn-out suspension components",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Uneven brake pad wear, low brake fluid, or worn suspension components can all cause the car to pull to one side while braking.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM100",
+      "subject": "Auto Mechanics",
+      "question": "What type of fluid is used in the car’s power steering system?",
+      "options": {
+        "A": "Brake fluid",
+        "B": "Transmission fluid",
+        "C": "Power steering fluid",
+        "D": "Engine oil"
+      },
+      "correct_option": "C",
+      "explanation": "Power steering fluid is specially designed to provide the necessary hydraulic pressure for smooth steering operation.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM101",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following signs may indicate a failing alternator?",
+      "options": {
+        "A": "Dim headlights",
+        "B": "Battery warning light on the dashboard",
+        "C": "Electrical issues (radio, windows, etc.)",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Dim headlights, the battery warning light, and electrical issues are all signs of a failing alternator.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM102",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of a car’s thermostat?",
+      "options": {
+        "A": "To regulate the fuel pressure",
+        "B": "To control the engine's temperature by regulating coolant flow",
+        "C": "To clean the engine’s exhaust gases",
+        "D": "To monitor oil levels"
+      },
+      "correct_option": "B",
+      "explanation": "The thermostat controls the engine temperature by regulating the flow of coolant, ensuring the engine operates at an optimal temperature.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM103",
+      "subject": "Auto Mechanics",
+      "question": "What could cause a car’s engine to overheat?",
+      "options": {
+        "A": "Low coolant level",
+        "B": "Faulty radiator",
+        "C": "Broken thermostat",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Low coolant levels, a faulty radiator, or a broken thermostat can prevent proper cooling, leading to engine overheating.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM104",
+      "subject": "Auto Mechanics",
+      "question": "Which component of the engine is responsible for mixing air and fuel?",
+      "options": {
+        "A": "Fuel injector",
+        "B": "Air filter",
+        "C": "Throttle body",
+        "D": "Exhaust valve"
+      },
+      "correct_option": "A",
+      "explanation": "The fuel injector is responsible for mixing air and fuel in the correct ratio for combustion in the engine.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM105",
+      "subject": "Auto Mechanics",
+      "question": "What is a common sign of a failing transmission?",
+      "options": {
+        "A": "Slipping gears",
+        "B": "Unusual noises when shifting",
+        "C": "Delayed acceleration",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Slipping gears, unusual noises, and delayed acceleration are all common symptoms of a failing transmission.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM106",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the engine’s timing belt?",
+      "options": {
+        "A": "To connect the crankshaft to the pistons",
+        "B": "To control the timing of the engine's intake and exhaust valves",
+        "C": "To circulate coolant through the engine",
+        "D": "To provide fuel to the engine"
+      },
+      "correct_option": "B",
+      "explanation": "The timing belt controls the timing of the intake and exhaust valves in the engine, ensuring that they open and close at the correct time.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM107",
+      "subject": "Auto Mechanics",
+      "question": "What part of the car’s suspension system helps to keep the tires in contact with the road?",
+      "options": {
+        "A": "Springs",
+        "B": "Shock absorbers",
+        "C": "Control arms",
+        "D": "Ball joints"
+      },
+      "correct_option": "A",
+      "explanation": "The springs in the suspension system help to keep the tires in contact with the road by absorbing shock and maintaining vehicle stability.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM108",
+      "subject": "Auto Mechanics",
+      "question": "What does a malfunctioning oxygen sensor cause in a vehicle?",
+      "options": {
+        "A": "Increased fuel efficiency",
+        "B": "Reduced engine power",
+        "C": "Increased exhaust emissions",
+        "D": "All of the above"
+      },
+      "correct_option": "C",
+      "explanation": "A malfunctioning oxygen sensor can cause incorrect air-fuel mixture readings, leading to increased exhaust emissions and poor engine performance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM109",
+      "subject": "Auto Mechanics",
+      "question": "What does a dirty air filter typically affect?",
+      "options": {
+        "A": "Fuel efficiency",
+        "B": "Engine performance",
+        "C": "Exhaust emissions",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "A dirty air filter restricts airflow to the engine, which can affect fuel efficiency, engine performance, and exhaust emissions.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM110",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the radiator fan in a vehicle?",
+      "options": {
+        "A": "To circulate engine oil",
+        "B": "To assist in cooling the engine",
+        "C": "To control the exhaust system",
+        "D": "To filter air entering the cabin"
+      },
+      "correct_option": "B",
+      "explanation": "The radiator fan helps to cool the engine by blowing air through the radiator, aiding in the cooling of the engine's coolant.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM111",
+      "subject": "Auto Mechanics",
+      "question": "What does a low engine oil level typically cause?",
+      "options": {
+        "A": "Engine overheating",
+        "B": "Excessive fuel consumption",
+        "C": "Poor acceleration",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Low engine oil can lead to engine overheating, poor acceleration, and increased fuel consumption as the engine parts lack proper lubrication.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM112",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following components helps to increase braking performance?",
+      "options": {
+        "A": "Brake booster",
+        "B": "Brake fluid",
+        "C": "Brake rotors",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "The brake booster, brake fluid, and brake rotors all contribute to the overall braking performance of the vehicle.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM113",
+      "subject": "Auto Mechanics",
+      "question": "What does the clutch pedal in a manual transmission vehicle do?",
+      "options": {
+        "A": "Regulates fuel injection",
+        "B": "Disconnects the engine from the transmission",
+        "C": "Increases the engine's RPM",
+        "D": "Controls the speed of the car"
+      },
+      "correct_option": "B",
+      "explanation": "The clutch pedal disconnects the engine from the transmission, allowing the driver to shift gears in a manual transmission vehicle.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM114",
+      "subject": "Auto Mechanics",
+      "question": "What could cause a vehicle to have reduced engine power?",
+      "options": {
+        "A": "Faulty spark plugs",
+        "B": "Clogged air filter",
+        "C": "Low fuel pressure",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Faulty spark plugs, a clogged air filter, and low fuel pressure can all contribute to reduced engine power and performance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM115",
+      "subject": "Auto Mechanics",
+      "question": "What does the term 'shock absorbers' refer to in the suspension system?",
+      "options": {
+        "A": "The parts that absorb heat from the engine",
+        "B": "The parts that control tire pressure",
+        "C": "The components that dampen the impact from road irregularities",
+        "D": "The components that filter exhaust gases"
+      },
+      "correct_option": "C",
+      "explanation": "Shock absorbers are designed to dampen the impact of road bumps, ensuring a smooth and stable ride.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM116",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the vehicle’s camshaft?",
+      "options": {
+        "A": "To drive the timing belt",
+        "B": "To control the intake and exhaust valves",
+        "C": "To circulate coolant",
+        "D": "To filter the exhaust gases"
+      },
+      "correct_option": "B",
+      "explanation": "The camshaft controls the opening and closing of the intake and exhaust valves, allowing the engine to intake air and expel exhaust gases.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM117",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is a common reason for a car to make a squealing noise when braking?",
+      "options": {
+        "A": "Worn brake pads",
+        "B": "Low brake fluid",
+        "C": "Faulty alternator",
+        "D": "Low tire pressure"
+      },
+      "correct_option": "A",
+      "explanation": "A squealing noise when braking is typically caused by worn-out brake pads, which may need to be replaced.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM118",
+      "subject": "Auto Mechanics",
+      "question": "What type of transmission system is known for being more fuel-efficient and providing smoother acceleration?",
+      "options": {
+        "A": "Manual transmission",
+        "B": "Automatic transmission",
+        "C": "Continuously Variable Transmission (CVT)",
+        "D": "Dual-clutch transmission"
+      },
+      "correct_option": "C",
+      "explanation": "Continuously Variable Transmissions (CVT) provide smoother acceleration and are generally more fuel-efficient due to their ability to adjust seamlessly to varying engine speeds.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM119",
+      "subject": "Auto Mechanics",
+      "question": "What is a common cause of an engine misfire?",
+      "options": {
+        "A": "Faulty spark plugs",
+        "B": "Clogged fuel injectors",
+        "C": "Low compression in the cylinders",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "A faulty spark plug, clogged fuel injector, or low compression in the cylinders can all cause the engine to misfire, affecting performance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM120",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the vehicle’s air conditioning compressor?",
+      "options": {
+        "A": "To circulate coolant through the engine",
+        "B": "To remove humidity from the cabin air",
+        "C": "To circulate refrigerant through the system",
+        "D": "To filter exhaust gases"
+      },
+      "correct_option": "C",
+      "explanation": "The air conditioning compressor circulates refrigerant through the system, allowing the air conditioning system to cool the air inside the vehicle.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM121",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the catalytic converter in the exhaust system?",
+      "options": {
+        "A": "To increase the vehicle's speed",
+        "B": "To reduce harmful emissions",
+        "C": "To increase fuel efficiency",
+        "D": "To circulate air through the engine"
+      },
+      "correct_option": "B",
+      "explanation": "The catalytic converter reduces harmful emissions from the exhaust gases, converting pollutants into less harmful substances before they are released into the atmosphere.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM122",
+      "subject": "Auto Mechanics",
+      "question": "What causes a car to have poor acceleration or sluggish response?",
+      "options": {
+        "A": "Clogged fuel filter",
+        "B": "Faulty transmission",
+        "C": "Worn spark plugs",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "A clogged fuel filter, faulty transmission, or worn spark plugs can all cause poor acceleration or sluggish response from the engine.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM123",
+      "subject": "Auto Mechanics",
+      "question": "Which part of the car is responsible for generating the spark that ignites the fuel-air mixture?",
+      "options": {
+        "A": "Ignition coil",
+        "B": "Fuel injector",
+        "C": "Starter motor",
+        "D": "Throttle body"
+      },
+      "correct_option": "A",
+      "explanation": "The ignition coil generates a spark that ignites the air-fuel mixture in the combustion chamber, enabling the engine to run.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM124",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the car's exhaust manifold?",
+      "options": {
+        "A": "To filter the air entering the engine",
+        "B": "To release exhaust gases from the engine",
+        "C": "To circulate coolant through the engine",
+        "D": "To reduce engine vibration"
+      },
+      "correct_option": "B",
+      "explanation": "The exhaust manifold collects exhaust gases from the engine's cylinders and directs them to the exhaust system for release.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM125",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the crankshaft in an engine?",
+      "options": {
+        "A": "To convert rotational energy into linear energy",
+        "B": "To distribute fuel to the cylinders",
+        "C": "To convert linear motion of the pistons into rotational motion",
+        "D": "To regulate the engine's temperature"
+      },
+      "correct_option": "C",
+      "explanation": "The crankshaft converts the linear motion of the pistons into rotational motion, which powers the vehicle's wheels.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM126",
+      "subject": "Auto Mechanics",
+      "question": "What is a common cause of engine knocking?",
+      "options": {
+        "A": "Incorrect fuel octane rating",
+        "B": "Dirty air filters",
+        "C": "Low engine oil",
+        "D": "Clogged fuel injectors"
+      },
+      "correct_option": "A",
+      "explanation": "Engine knocking is often caused by using fuel with an incorrect octane rating, which causes premature ignition in the engine's cylinders.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM127",
+      "subject": "Auto Mechanics",
+      "question": "What component regulates the airflow into the engine?",
+      "options": {
+        "A": "Throttle body",
+        "B": "Fuel injector",
+        "C": "Air filter",
+        "D": "Turbocharger"
+      },
+      "correct_option": "A",
+      "explanation": "The throttle body controls the amount of air entering the engine, which is combined with fuel for combustion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM128",
+      "subject": "Auto Mechanics",
+      "question": "What causes a vehicle's air conditioning system to blow warm air?",
+      "options": {
+        "A": "Low refrigerant levels",
+        "B": "Clogged condenser",
+        "C": "Faulty compressor",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Low refrigerant levels, a clogged condenser, or a faulty compressor can all cause the air conditioning system to blow warm air.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM129",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of a vehicle’s suspension system?",
+      "options": {
+        "A": "To absorb shocks from the road and maintain stability",
+        "B": "To circulate oil through the engine",
+        "C": "To increase the car’s speed",
+        "D": "To filter exhaust gases"
+      },
+      "correct_option": "A",
+      "explanation": "The suspension system absorbs shocks from the road, ensuring a smooth ride and maintaining stability while driving.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM130",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is NOT part of the brake system?",
+      "options": {
+        "A": "Brake pads",
+        "B": "Brake discs",
+        "C": "Crankshaft",
+        "D": "Brake calipers"
+      },
+      "correct_option": "C",
+      "explanation": "The crankshaft is part of the engine, not the brake system. Brake pads, discs, and calipers are all parts of the braking system.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM131",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the radiator in an automobile?",
+      "options": {
+        "A": "To circulate coolant around the engine",
+        "B": "To circulate oil through the engine",
+        "C": "To filter exhaust gases",
+        "D": "To provide power to the air conditioning system"
+      },
+      "correct_option": "A",
+      "explanation": "The radiator circulates coolant around the engine to dissipate heat, maintaining the engine at an optimal temperature.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM132",
+      "subject": "Auto Mechanics",
+      "question": "What does the timing belt control in an engine?",
+      "options": {
+        "A": "The timing of the exhaust valves",
+        "B": "The fuel injection timing",
+        "C": "The timing of the intake and exhaust valves",
+        "D": "The engine's coolant temperature"
+      },
+      "correct_option": "C",
+      "explanation": "The timing belt controls the timing of the intake and exhaust valves, ensuring they open and close at the correct times relative to the movement of the pistons.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM133",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is a typical sign of a failing alternator?",
+      "options": {
+        "A": "Dim or flickering headlights",
+        "B": "Excessive exhaust smoke",
+        "C": "Unusual tire noise",
+        "D": "Unstable fuel consumption"
+      },
+      "correct_option": "A",
+      "explanation": "A failing alternator often causes dim or flickering headlights because it is responsible for powering the vehicle’s electrical systems.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM134",
+      "subject": "Auto Mechanics",
+      "question": "What does a car’s exhaust system do?",
+      "options": {
+        "A": "Reduces engine power",
+        "B": "Filters fuel before combustion",
+        "C": "Dissipates exhaust gases safely from the engine",
+        "D": "Increases fuel efficiency"
+      },
+      "correct_option": "C",
+      "explanation": "The exhaust system removes and dissipates exhaust gases produced during combustion, helping to maintain engine efficiency and reduce harmful emissions.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM135",
+      "subject": "Auto Mechanics",
+      "question": "What could cause a vehicle to have trouble starting in cold weather?",
+      "options": {
+        "A": "Weak battery",
+        "B": "Low fuel levels",
+        "C": "Frozen fuel lines",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Cold weather can cause the battery to lose power, fuel levels to drop, or fuel lines to freeze, all of which can make it difficult for the car to start.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM136",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the vehicle’s air filter?",
+      "options": {
+        "A": "To cool the engine",
+        "B": "To reduce fuel consumption",
+        "C": "To filter dirt and debris from the air entering the engine",
+        "D": "To increase engine power"
+      },
+      "correct_option": "C",
+      "explanation": "The air filter ensures that clean air enters the engine, preventing dirt and debris from causing damage to internal components.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM137",
+      "subject": "Auto Mechanics",
+      "question": "What is the primary cause of a vehicle pulling to one side when driving?",
+      "options": {
+        "A": "Uneven tire pressure",
+        "B": "Misaligned wheels",
+        "C": "Faulty steering mechanism",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Uneven tire pressure, misaligned wheels, and a faulty steering mechanism can all cause a vehicle to pull to one side when driving.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM138",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is a common cause of a vehicle's engine to overheat?",
+      "options": {
+        "A": "Low coolant levels",
+        "B": "Clogged radiator",
+        "C": "Faulty thermostat",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Low coolant levels, a clogged radiator, or a faulty thermostat can all cause the engine to overheat by preventing the proper flow of coolant.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM139",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the starter motor in a car?",
+      "options": {
+        "A": "To start the engine by turning the crankshaft",
+        "B": "To circulate engine oil",
+        "C": "To ignite the air-fuel mixture",
+        "D": "To charge the battery"
+      },
+      "correct_option": "A",
+      "explanation": "The starter motor turns the crankshaft to start the engine, allowing the combustion process to begin.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM140",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of a car's alternator?",
+      "options": {
+        "A": "To start the engine",
+        "B": "To charge the battery and power electrical systems",
+        "C": "To filter exhaust gases",
+        "D": "To regulate fuel consumption"
+      },
+      "correct_option": "B",
+      "explanation": "The alternator is responsible for charging the battery and supplying power to the vehicle's electrical systems once the engine is running.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM141",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the oil filter in an engine?",
+      "options": {
+        "A": "To regulate oil pressure",
+        "B": "To remove contaminants from engine oil",
+        "C": "To cool the engine oil",
+        "D": "To circulate oil to engine components"
+      },
+      "correct_option": "B",
+      "explanation": "The oil filter removes contaminants and debris from the engine oil, preventing damage to the engine's internal components.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM142",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is a common cause of a car's engine to overheat?",
+      "options": {
+        "A": "Faulty radiator fan",
+        "B": "Low coolant levels",
+        "C": "Clogged radiator",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "All of these factors—faulty radiator fan, low coolant levels, and a clogged radiator—can cause the engine to overheat.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM143",
+      "subject": "Auto Mechanics",
+      "question": "What could be a symptom of a failing fuel pump?",
+      "options": {
+        "A": "Engine stalling",
+        "B": "Poor acceleration",
+        "C": "Engine misfires",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "A failing fuel pump can cause engine stalling, poor acceleration, and misfires due to insufficient fuel delivery to the engine.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM144",
+      "subject": "Auto Mechanics",
+      "question": "Which part of the brake system generates the friction needed to stop the vehicle?",
+      "options": {
+        "A": "Brake pads",
+        "B": "Brake discs",
+        "C": "Brake calipers",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "The brake pads, discs, and calipers all work together to generate friction and stop the vehicle.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM145",
+      "subject": "Auto Mechanics",
+      "question": "What does the term 'ABS' stand for in a car’s braking system?",
+      "options": {
+        "A": "Automatic Brake System",
+        "B": "Anti-lock Braking System",
+        "C": "Air Brake System",
+        "D": "Auxiliary Braking System"
+      },
+      "correct_option": "B",
+      "explanation": "ABS stands for Anti-lock Braking System, which helps prevent wheel lockup and maintain steering control during heavy braking.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM146",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of a turbocharger?",
+      "options": {
+        "A": "To increase engine power by forcing more air into the engine",
+        "B": "To cool the engine",
+        "C": "To reduce fuel consumption",
+        "D": "To filter the exhaust gases"
+      },
+      "correct_option": "A",
+      "explanation": "A turbocharger increases engine power by forcing more air into the engine, allowing it to burn more fuel and produce more power.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM147",
+      "subject": "Auto Mechanics",
+      "question": "What causes a car’s battery to drain?",
+      "options": {
+        "A": "Leaving lights on",
+        "B": "Faulty alternator",
+        "C": "Electrical components malfunctioning",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Leaving the lights on, a faulty alternator, or malfunctioning electrical components can all drain a car's battery.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM148",
+      "subject": "Auto Mechanics",
+      "question": "What does the 'check engine' light typically indicate?",
+      "options": {
+        "A": "Low oil levels",
+        "B": "Engine problems or emissions issues",
+        "C": "Tire pressure is low",
+        "D": "Fuel tank is empty"
+      },
+      "correct_option": "B",
+      "explanation": "The 'check engine' light often indicates engine problems or issues related to the vehicle's emissions system.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM149",
+      "subject": "Auto Mechanics",
+      "question": "What does a clogged fuel filter cause in a vehicle?",
+      "options": {
+        "A": "Engine misfires",
+        "B": "Poor acceleration",
+        "C": "Stalling",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "A clogged fuel filter can cause engine misfires, poor acceleration, and stalling due to restricted fuel flow.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM150",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following is the main cause of brake fade?",
+      "options": {
+        "A": "Overheating of the brake system",
+        "B": "Low brake fluid",
+        "C": "Worn-out brake pads",
+        "D": "All of the above"
+      },
+      "correct_option": "A",
+      "explanation": "Brake fade occurs when the brake system overheats, reducing its ability to generate friction and effectively stop the vehicle.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM151",
+      "subject": "Auto Mechanics",
+      "question": "What is the role of the thermostat in a vehicle?",
+      "options": {
+        "A": "To regulate the engine’s temperature by controlling coolant flow",
+        "B": "To filter exhaust gases",
+        "C": "To monitor tire pressure",
+        "D": "To circulate fuel to the engine"
+      },
+      "correct_option": "A",
+      "explanation": "The thermostat regulates the engine's temperature by controlling the flow of coolant, preventing the engine from overheating or freezing.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM152",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the timing belt?",
+      "options": {
+        "A": "To regulate fuel flow",
+        "B": "To synchronize the rotation of the crankshaft and camshaft",
+        "C": "To filter air entering the engine",
+        "D": "To control the exhaust system"
+      },
+      "correct_option": "B",
+      "explanation": "The timing belt ensures that the crankshaft and camshaft rotate in sync, enabling proper timing of the engine’s valves and pistons.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM153",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the catalytic converter in a car?",
+      "options": {
+        "A": "To reduce harmful emissions",
+        "B": "To increase engine power",
+        "C": "To circulate coolant",
+        "D": "To filter fuel"
+      },
+      "correct_option": "A",
+      "explanation": "The catalytic converter reduces harmful emissions from the engine, converting toxic gases into less harmful substances before they are released into the atmosphere.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM154",
+      "subject": "Auto Mechanics",
+      "question": "What part of the engine is responsible for the ignition of the air-fuel mixture?",
+      "options": {
+        "A": "Fuel injector",
+        "B": "Spark plug",
+        "C": "Crankshaft",
+        "D": "Starter motor"
+      },
+      "correct_option": "B",
+      "explanation": "The spark plug ignites the air-fuel mixture inside the engine's cylinders, starting the combustion process.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM155",
+      "subject": "Auto Mechanics",
+      "question": "What does a car's shock absorber do?",
+      "options": {
+        "A": "Absorbs shocks from bumps and road irregularities",
+        "B": "Increases engine power",
+        "C": "Filters exhaust gases",
+        "D": "Circulates coolant through the engine"
+      },
+      "correct_option": "A",
+      "explanation": "Shock absorbers dampen the impact from bumps and irregularities in the road, providing a smoother and more stable ride.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM156",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of a car's exhaust manifold?",
+      "options": {
+        "A": "To filter the exhaust gases",
+        "B": "To collect exhaust gases from the engine’s cylinders and direct them to the exhaust system",
+        "C": "To regulate the engine’s temperature",
+        "D": "To circulate coolant around the engine"
+      },
+      "correct_option": "B",
+      "explanation": "The exhaust manifold collects exhaust gases from the engine's cylinders and directs them to the exhaust system for proper disposal.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM157",
+      "subject": "Auto Mechanics",
+      "question": "What is the role of a vehicle's air intake system?",
+      "options": {
+        "A": "To filter the air entering the engine and provide it with the necessary oxygen for combustion",
+        "B": "To circulate fuel throughout the engine",
+        "C": "To reduce fuel consumption",
+        "D": "To monitor tire pressure"
+      },
+      "correct_option": "A",
+      "explanation": "The air intake system filters the air before it enters the engine and supplies the oxygen needed for combustion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM158",
+      "subject": "Auto Mechanics",
+      "question": "What can cause excessive exhaust smoke in a vehicle?",
+      "options": {
+        "A": "Faulty fuel injectors",
+        "B": "Worn-out piston rings",
+        "C": "Low oil levels",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Excessive exhaust smoke can be caused by faulty fuel injectors, worn-out piston rings, or low oil levels, all of which affect engine performance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM159",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of a vehicle's transmission?",
+      "options": {
+        "A": "To regulate fuel pressure",
+        "B": "To transfer power from the engine to the wheels",
+        "C": "To monitor tire pressure",
+        "D": "To circulate oil through the engine"
+      },
+      "correct_option": "B",
+      "explanation": "The transmission transfers power from the engine to the wheels, allowing the vehicle to change gears and move efficiently.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM160",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the vehicle’s differential?",
+      "options": {
+        "A": "To reduce engine noise",
+        "B": "To allow the wheels to rotate at different speeds while turning",
+        "C": "To filter exhaust gases",
+        "D": "To distribute fuel evenly to the engine"
+      },
+      "correct_option": "B",
+      "explanation": "The differential allows the wheels to rotate at different speeds when turning, ensuring smooth handling and reduced tire wear.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM161",
+      "subject": "Auto Mechanics",
+      "question": "Which of the following components is part of a car’s cooling system?",
+      "options": {
+        "A": "Radiator",
+        "B": "Thermostat",
+        "C": "Water pump",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "The radiator, thermostat, and water pump are all integral parts of the vehicle's cooling system, which regulates the engine temperature.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM162",
+      "subject": "Auto Mechanics",
+      "question": "What could cause the steering wheel to vibrate?",
+      "options": {
+        "A": "Misaligned wheels",
+        "B": "Worn-out suspension components",
+        "C": "Imbalanced tires",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Misaligned wheels, worn-out suspension components, and imbalanced tires are all common causes of steering wheel vibration.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM163",
+      "subject": "Auto Mechanics",
+      "question": "What is the primary function of a car's crankshaft?",
+      "options": {
+        "A": "To control the exhaust valves",
+        "B": "To convert linear motion of the pistons into rotational motion",
+        "C": "To circulate engine oil",
+        "D": "To monitor fuel levels"
+      },
+      "correct_option": "B",
+      "explanation": "The crankshaft converts the linear motion of the pistons into rotational motion, which powers the vehicle's wheels.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM164",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the air conditioning condenser?",
+      "options": {
+        "A": "To circulate refrigerant gas",
+        "B": "To remove heat from the refrigerant",
+        "C": "To circulate air through the cabin",
+        "D": "To filter air entering the cabin"
+      },
+      "correct_option": "B",
+      "explanation": "The air conditioning condenser removes heat from the refrigerant gas, allowing it to cool and change into a liquid state.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM165",
+      "subject": "Auto Mechanics",
+      "question": "What is the role of the fuel injector?",
+      "options": {
+        "A": "To ignite the fuel-air mixture",
+        "B": "To inject fuel into the combustion chamber",
+        "C": "To filter air entering the engine",
+        "D": "To monitor tire pressure"
+      },
+      "correct_option": "B",
+      "explanation": "The fuel injector delivers fuel into the combustion chamber in the correct amount and at the right time for combustion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM166",
+      "subject": "Auto Mechanics",
+      "question": "What does a leaking head gasket typically cause?",
+      "options": {
+        "A": "Loss of coolant",
+        "B": "Overheating",
+        "C": "Loss of engine power",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "A leaking head gasket can cause coolant loss, engine overheating, and a decrease in engine power due to a compromised seal between the engine block and cylinder head.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM167",
+      "subject": "Auto Mechanics",
+      "question": "What is the main function of a car’s exhaust system?",
+      "options": {
+        "A": "To increase fuel efficiency",
+        "B": "To reduce harmful emissions and noise",
+        "C": "To cool the engine",
+        "D": "To circulate air into the engine"
+      },
+      "correct_option": "B",
+      "explanation": "The exhaust system reduces harmful emissions and noise produced by the engine while directing exhaust gases out of the vehicle.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM168",
+      "subject": "Auto Mechanics",
+      "question": "What could cause a car to pull to one side while driving?",
+      "options": {
+        "A": "Uneven tire pressure",
+        "B": "Worn-out brake pads",
+        "C": "Misaligned wheels",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Uneven tire pressure, worn-out brake pads, and misaligned wheels can all cause a vehicle to pull to one side while driving.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM169",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the timing chain?",
+      "options": {
+        "A": "To control the timing of the intake and exhaust valves",
+        "B": "To regulate fuel pressure",
+        "C": "To circulate coolant through the engine",
+        "D": "To filter the air entering the engine"
+      },
+      "correct_option": "A",
+      "explanation": "The timing chain synchronizes the rotation of the crankshaft and camshaft to ensure the intake and exhaust valves open and close at the right time.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM170",
+      "subject": "Auto Mechanics",
+      "question": "What is a common cause of a car’s engine misfiring?",
+      "options": {
+        "A": "Faulty spark plugs",
+        "B": "Clogged fuel injectors",
+        "C": "Low compression",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Engine misfires can be caused by faulty spark plugs, clogged fuel injectors, or low compression, all of which interfere with proper combustion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM171",
+      "subject": "Auto Mechanics",
+      "question": "What part of the car connects the tires to the suspension system?",
+      "options": {
+        "A": "Control arms",
+        "B": "Shock absorbers",
+        "C": "Tie rods",
+        "D": "Ball joints"
+      },
+      "correct_option": "A",
+      "explanation": "Control arms connect the tires to the suspension system, allowing for controlled movement and flexibility while driving.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM172",
+      "subject": "Auto Mechanics",
+      "question": "What causes brake fade?",
+      "options": {
+        "A": "Excessive heat buildup in the brake system",
+        "B": "Low brake fluid",
+        "C": "Worn-out brake pads",
+        "D": "Faulty brake rotors"
+      },
+      "correct_option": "A",
+      "explanation": "Brake fade occurs when the brake system overheats, reducing its ability to generate friction and effectively stop the vehicle.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM173",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the fuel tank?",
+      "options": {
+        "A": "To filter the fuel",
+        "B": "To store fuel for the engine",
+        "C": "To regulate fuel pressure",
+        "D": "To mix fuel with air"
+      },
+      "correct_option": "B",
+      "explanation": "The fuel tank stores the fuel that is delivered to the engine for combustion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM174",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of a car’s power steering pump?",
+      "options": {
+        "A": "To circulate coolant through the engine",
+        "B": "To assist in turning the steering wheel",
+        "C": "To filter exhaust gases",
+        "D": "To maintain tire pressure"
+      },
+      "correct_option": "B",
+      "explanation": "The power steering pump assists in turning the steering wheel by supplying hydraulic pressure, making steering easier.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM175",
+      "subject": "Auto Mechanics",
+      "question": "What does a vehicle’s timing belt connect?",
+      "options": {
+        "A": "The crankshaft to the alternator",
+        "B": "The crankshaft to the camshaft",
+        "C": "The camshaft to the fuel injector",
+        "D": "The fuel injector to the spark plug"
+      },
+      "correct_option": "B",
+      "explanation": "The timing belt connects the crankshaft to the camshaft, ensuring proper timing for valve operation.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM176",
+      "subject": "Auto Mechanics",
+      "question": "What could cause a car to have reduced acceleration?",
+      "options": {
+        "A": "Clogged air filter",
+        "B": "Worn-out spark plugs",
+        "C": "Faulty fuel pump",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "A clogged air filter, worn-out spark plugs, or a faulty fuel pump can all reduce a car’s acceleration by affecting the engine’s performance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM177",
+      "subject": "Auto Mechanics",
+      "question": "What is the role of the radiator in a car’s cooling system?",
+      "options": {
+        "A": "To store coolant",
+        "B": "To cool the coolant",
+        "C": "To circulate coolant through the engine",
+        "D": "To monitor engine temperature"
+      },
+      "correct_option": "B",
+      "explanation": "The radiator cools the coolant that circulates through the engine, helping to maintain the engine at the right operating temperature.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM178",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the vehicle’s alternator?",
+      "options": {
+        "A": "To charge the battery and power electrical components",
+        "B": "To filter exhaust gases",
+        "C": "To monitor tire pressure",
+        "D": "To regulate fuel flow"
+      },
+      "correct_option": "A",
+      "explanation": "The alternator charges the battery and powers the vehicle's electrical components while the engine is running.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM179",
+      "subject": "Auto Mechanics",
+      "question": "What does a car’s exhaust system do?",
+      "options": {
+        "A": "Circulates air around the engine",
+        "B": "Reduces exhaust emissions and noise",
+        "C": "Filters fuel before combustion",
+        "D": "Improves fuel efficiency"
+      },
+      "correct_option": "B",
+      "explanation": "The exhaust system reduces harmful emissions and noise produced by the engine and directs exhaust gases safely out of the vehicle.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM180",
+      "subject": "Auto Mechanics",
+      "question": "What does an oil filter do in an engine?",
+      "options": {
+        "A": "Circulates engine oil",
+        "B": "Cools engine components",
+        "C": "Removes contaminants from the oil",
+        "D": "Monitors oil temperature"
+      },
+      "correct_option": "C",
+      "explanation": "The oil filter removes contaminants from the engine oil, preventing damage to the engine's internal components.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM181",
+      "subject": "Auto Mechanics",
+      "question": "What is the main cause of engine knocking?",
+      "options": {
+        "A": "Low engine oil",
+        "B": "Incorrect fuel octane rating",
+        "C": "Overheating",
+        "D": "Clogged fuel injectors"
+      },
+      "correct_option": "B",
+      "explanation": "Engine knocking is often caused by using fuel with an incorrect octane rating, which causes premature ignition in the engine’s cylinders.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM182",
+      "subject": "Auto Mechanics",
+      "question": "Which part of the vehicle is responsible for controlling the airflow to the engine?",
+      "options": {
+        "A": "Throttle body",
+        "B": "Fuel injector",
+        "C": "Air filter",
+        "D": "Alternator"
+      },
+      "correct_option": "A",
+      "explanation": "The throttle body controls the amount of air entering the engine, which is then mixed with fuel for combustion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM183",
+      "subject": "Auto Mechanics",
+      "question": "What can cause poor acceleration in a vehicle?",
+      "options": {
+        "A": "Clogged air filter",
+        "B": "Worn-out spark plugs",
+        "C": "Dirty fuel injectors",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "A clogged air filter, worn-out spark plugs, or dirty fuel injectors can all cause poor acceleration by limiting the amount of air or fuel available for combustion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM184",
+      "subject": "Auto Mechanics",
+      "question": "What part of the braking system generates the force to stop the vehicle?",
+      "options": {
+        "A": "Brake calipers",
+        "B": "Brake rotors",
+        "C": "Brake pads",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "The brake calipers, rotors, and pads all work together to generate the force necessary to stop the vehicle by creating friction.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM185",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of a car's suspension system?",
+      "options": {
+        "A": "To absorb road shocks and maintain tire contact with the road",
+        "B": "To monitor engine performance",
+        "C": "To circulate fuel throughout the engine",
+        "D": "To increase vehicle speed"
+      },
+      "correct_option": "A",
+      "explanation": "The suspension system absorbs shocks from the road, providing a smooth ride and maintaining optimal tire contact for better stability.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM186",
+      "subject": "Auto Mechanics",
+      "question": "What causes the engine to misfire?",
+      "options": {
+        "A": "Faulty spark plugs",
+        "B": "Low compression",
+        "C": "Clogged fuel injectors",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Misfires can occur due to faulty spark plugs, low compression, or clogged fuel injectors, which affect the proper combustion process.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM187",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of a car's fuel filter?",
+      "options": {
+        "A": "To regulate fuel pressure",
+        "B": "To filter contaminants from the fuel before it reaches the engine",
+        "C": "To monitor fuel consumption",
+        "D": "To circulate fuel through the engine"
+      },
+      "correct_option": "B",
+      "explanation": "The fuel filter removes contaminants from the fuel, ensuring clean fuel reaches the engine for optimal performance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM188",
+      "subject": "Auto Mechanics",
+      "question": "What does the car's timing belt control?",
+      "options": {
+        "A": "Fuel delivery",
+        "B": "Air intake",
+        "C": "The synchronization of the camshaft and crankshaft",
+        "D": "Oil circulation"
+      },
+      "correct_option": "C",
+      "explanation": "The timing belt ensures the camshaft and crankshaft are synchronized so that the engine's intake and exhaust valves open and close at the right time.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM189",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of the air filter in a car?",
+      "options": {
+        "A": "To regulate engine temperature",
+        "B": "To filter dirt and debris from the air entering the engine",
+        "C": "To reduce engine emissions",
+        "D": "To circulate air through the cabin"
+      },
+      "correct_option": "B",
+      "explanation": "The air filter prevents dirt and debris from entering the engine, helping to protect engine components and ensure proper combustion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM190",
+      "subject": "Auto Mechanics",
+      "question": "What is the role of a car's radiator?",
+      "options": {
+        "A": "To store engine coolant",
+        "B": "To cool the engine by dissipating heat from the coolant",
+        "C": "To circulate oil through the engine",
+        "D": "To monitor engine temperature"
+      },
+      "correct_option": "B",
+      "explanation": "The radiator cools the engine by dissipating heat from the coolant as it circulates through the engine.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM191",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of the car's clutch?",
+      "options": {
+        "A": "To increase fuel efficiency",
+        "B": "To engage and disengage the engine from the transmission",
+        "C": "To filter exhaust gases",
+        "D": "To circulate coolant through the engine"
+      },
+      "correct_option": "B",
+      "explanation": "The clutch allows the driver to engage and disengage the engine from the transmission, enabling the car to change gears smoothly.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM192",
+      "subject": "Auto Mechanics",
+      "question": "What is the cause of poor braking performance?",
+      "options": {
+        "A": "Worn-out brake pads",
+        "B": "Leaking brake fluid",
+        "C": "Air in the brake lines",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Worn-out brake pads, leaking brake fluid, or air in the brake lines can all lead to poor braking performance by reducing the effectiveness of the brake system.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM193",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of a car’s power steering fluid?",
+      "options": {
+        "A": "To lubricate the engine",
+        "B": "To assist with steering the vehicle",
+        "C": "To clean the air filters",
+        "D": "To cool the transmission"
+      },
+      "correct_option": "B",
+      "explanation": "Power steering fluid assists with steering the vehicle by providing hydraulic pressure to the steering system, making it easier to turn the wheel.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM194",
+      "subject": "Auto Mechanics",
+      "question": "What could cause the engine to overheat?",
+      "options": {
+        "A": "Low coolant levels",
+        "B": "Faulty thermostat",
+        "C": "Clogged radiator",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Low coolant levels, a faulty thermostat, and a clogged radiator can all prevent proper cooling, causing the engine to overheat.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM195",
+      "subject": "Auto Mechanics",
+      "question": "What is a common sign of a failing alternator?",
+      "options": {
+        "A": "Dim headlights",
+        "B": "Engine stalling",
+        "C": "Battery warning light on the dashboard",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "A failing alternator can cause dim headlights, engine stalling, and the battery warning light to turn on due to insufficient charging of the battery.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM196",
+      "subject": "Auto Mechanics",
+      "question": "What is the role of the crankshaft in an engine?",
+      "options": {
+        "A": "To convert the linear motion of the pistons into rotational motion",
+        "B": "To pump fuel into the engine",
+        "C": "To control the timing of the engine’s intake and exhaust valves",
+        "D": "To filter exhaust gases"
+      },
+      "correct_option": "A",
+      "explanation": "The crankshaft converts the linear motion of the pistons into rotational motion, which drives the vehicle's wheels.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM197",
+      "subject": "Auto Mechanics",
+      "question": "What is a common cause of engine misfires?",
+      "options": {
+        "A": "Faulty spark plugs",
+        "B": "Clogged fuel injectors",
+        "C": "Low compression",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Misfires can occur due to faulty spark plugs, clogged fuel injectors, or low compression in the engine, all of which disrupt proper combustion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM198",
+      "subject": "Auto Mechanics",
+      "question": "What is the function of a car’s timing belt?",
+      "options": {
+        "A": "To circulate engine coolant",
+        "B": "To synchronize the rotation of the crankshaft and camshaft",
+        "C": "To regulate fuel flow",
+        "D": "To monitor tire pressure"
+      },
+      "correct_option": "B",
+      "explanation": "The timing belt synchronizes the crankshaft and camshaft to ensure that the engine's intake and exhaust valves open and close at the right time.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM199",
+      "subject": "Auto Mechanics",
+      "question": "What is the role of the spark plug in an engine?",
+      "options": {
+        "A": "To ignite the air-fuel mixture",
+        "B": "To monitor engine temperature",
+        "C": "To circulate oil through the engine",
+        "D": "To filter air entering the engine"
+      },
+      "correct_option": "A",
+      "explanation": "The spark plug ignites the air-fuel mixture inside the engine’s cylinders, starting the combustion process.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM200",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of a car's fuel pump?",
+      "options": {
+        "A": "To circulate fuel throughout the engine",
+        "B": "To filter fuel",
+        "C": "To inject fuel into the combustion chamber",
+        "D": "To store fuel in the fuel tank"
+      },
+      "correct_option": "A",
+      "explanation": "The fuel pump circulates fuel from the tank to the engine, ensuring the engine has a steady supply of fuel for combustion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM201",
+      "subject": "Auto Mechanics",
+      "question": "What is a symptom of a clogged fuel filter?",
+      "options": {
+        "A": "Engine misfires",
+        "B": "Loss of power during acceleration",
+        "C": "Stalling",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "A clogged fuel filter restricts fuel flow to the engine, causing misfires, loss of power, and stalling.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM202",
+      "subject": "Auto Mechanics",
+      "question": "What is the purpose of a vehicle’s air conditioning compressor?",
+      "options": {
+        "A": "To circulate coolant throughout the engine",
+        "B": "To compress and circulate refrigerant in the AC system",
+        "C": "To circulate air through the cabin",
+        "D": "To remove moisture from the air"
+      },
+      "correct_option": "B",
+      "explanation": "The air conditioning compressor compresses and circulates refrigerant, allowing the air conditioning system to cool the air inside the vehicle.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM203",
+      "subject": "Auto Mechanics",
+      "question": "What does a leaking head gasket typically cause?",
+      "options": {
+        "A": "Loss of coolant",
+        "B": "Overheating",
+        "C": "Loss of engine power",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "A leaking head gasket can cause coolant loss, engine overheating, and a loss of engine power by allowing coolant or exhaust gases to mix with the engine oil.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM204",
+      "subject": "Auto Mechanics",
+      "question": "What is the role of a car’s radiator?",
+      "options": {
+        "A": "To store coolant",
+        "B": "To cool the engine by dissipating heat from the coolant",
+        "C": "To circulate oil through the engine",
+        "D": "To monitor engine temperature"
+      },
+      "correct_option": "B",
+      "explanation": "The radiator cools the engine by transferring heat from the coolant to the surrounding air.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM205",
+      "subject": "Auto Mechanics",
+      "question": "What could cause a car’s engine to misfire?",
+      "options": {
+        "A": "Faulty spark plugs",
+        "B": "Clogged fuel injectors",
+        "C": "Low compression in the engine",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Engine misfires can be caused by faulty spark plugs, clogged fuel injectors, or low compression, which affect the combustion process.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AM206",
+      "subject": "Auto Mechanics",
+      "topic": "Internal Combustion Engine Components",
+      "question": "Study the diagram provided and choose the correct answer. The part labeled W in the engine diagram performs which of the following functions?",
+      "options": {
+        "A": "Opens and closes to allow fuel–air mixture into the combustion chamber",
+        "B": "Transfers the reciprocating motion of the piston to the crankshaft",
+        "C": "Houses the crankshaft and maintains lubrication",
+        "D": "Supports the connecting rod and allows it to rotate freely"
+      },
+      "correct_option": "B",
+      "explanation": "Label W points to the connecting rod, which transmits the reciprocating motion of the piston to the crankshaft, converting it into rotary motion.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/gsm repairs/AM_206.jpg",
+      "diagram_id": "AM_206"
+    },
+    {
+      "id": "AM207",
+      "subject": "Auto Mechanics",
+      "topic": "Vehicle Braking System Components",
+      "question": "Study the diagram provided and choose the correct answer. The part labeled S performs which of the following functions in the braking system?",
+      "options": {
+        "A": "Converts hydraulic pressure into rotary motion",
+        "B": "Provides frictional force to stop or slow the wheel",
+        "C": "Houses the brake fluid reservoir",
+        "D": "Adjusts the brake pedal height"
+      },
+      "correct_option": "B",
+      "explanation": "Label S points to the brake shoe lining or brake pad surface which produces friction against the drum or disc to slow or stop the vehicle.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/gsm repairs/AM_207.jpeg",
+      "diagram_id": "AM_207"
+    },
+    {
+      "id": "AM208",
+      "subject": "Auto Mechanics",
+      "topic": "Manual Transmission System",
+      "question": "Study the diagram provided and choose the correct answer. In the gearbox layout shown, which component transmits power from the engine to the layshaft?",
+      "options": {
+        "A": "Main shaft",
+        "B": "Constant mesh gears",
+        "C": "Input shaft",
+        "D": "Synchronizer unit"
+      },
+      "correct_option": "C",
+      "explanation": "The input shaft receives power directly from the engine and transfers it to the layshaft through the constant mesh gears.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/gsm repairs/AM_208.png",
+      "diagram_id": "AM_208"
+    },
+    {
+      "id": "AM209",
+      "subject": "Auto Mechanics",
+      "topic": "Vehicle Chassis and Power Transmission",
+      "question": "Study the diagram provided and choose the correct answer. The component labeled T in the chassis layout performs which of the following functions?",
+      "options": {
+        "A": "Transfers power from the gearbox to the rear axle",
+        "B": "Supports the engine and absorbs vibrations",
+        "C": "Controls the steering mechanism",
+        "D": "Adjusts the camber angle of the front wheels"
+      },
+      "correct_option": "A",
+      "explanation": "Label T indicates the propeller shaft, whose main function is transmitting rotational power from the gearbox to the rear axle in a rear-wheel-drive vehicle.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/gsm repairs/AM_209.gif",
+      "diagram_id": "AM_209"
+    },
+    {
+      "id": "AM210",
+      "subject": "Auto Mechanics",
+      "topic": "Hydraulic Braking System",
+      "question": "Study the diagram provided and choose the correct answer. In the hydraulic braking system illustrated, which component is responsible for converting the driver's foot pressure into hydraulic pressure?",
+      "options": {
+        "A": "Brake disc",
+        "B": "Large piston",
+        "C": "Brake pads",
+        "D": "Master cylinder"
+      },
+      "correct_option": "D",
+      "explanation": "The master cylinder converts the mechanical force from the driver's foot into hydraulic pressure that is transmitted through the brake fluid to apply the brakes.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/gsm repairs/AM_210.jpeg",
+      "diagram_id": "AM_210"
+    },
+    {
+      "id": "AM211",
+      "subject": "Auto Mechanics",
+      "topic": "Wheel Rims",
+      "question": "Study the sketches of the wheel rims shown and choose the correct answer. Which type of wheel rim includes a central depression that makes tyre removal easier?",
+      "options": {
+        "A": "Flat base rim",
+        "B": "Well base rim",
+        "C": "Divided rim",
+        "D": "Beaded-edge rim"
+      },
+      "correct_option": "B",
+      "explanation": "A well-base rim has a deep central well that allows the tyre bead to drop into it during removal or fitting, making the process easier.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/gsm repairs/AM_211.png",
+      "diagram_id": "AM_211"
+    },
+    {
+      "id": "AM212",
+      "subject": "Auto Mechanics",
+      "topic": "Garage Equipment",
+      "question": "The image shows a piece of workshop equipment used to raise a vehicle off the ground for repairs. What is this equipment called?",
+      "options": {
+        "A": "Hydraulic jack",
+        "B": "Wheel balancer",
+        "C": "Two-post lift",
+        "D": "Creeper stand"
+      },
+      "correct_option": "C",
+      "explanation": "A two-post lift raises a vehicle using two vertical posts and lifting arms, allowing easy access to the underside for servicing and repairs.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/gsm repairs/AM_212.png",
+      "diagram_id": "AM_212"
+    },
+    {
+      "id": "AM213",
+      "subject": "Auto Mechanics",
+      "topic": "Carburetion System",
+      "question": "The diagram in Figure 1 illustrates a simple carburettor. What is the component labelled *Q* responsible for?",
+      "options": {
+        "A": "Maintaining constant fuel level in the float chamber",
+        "B": "Controlling the amount of air entering the carburettor",
+        "C": "Metering the correct amount of fuel into the airstream",
+        "D": "Regulating the fuel flow into the main jet"
+      },
+      "correct_option": "C",
+      "explanation": "Label Q represents the metering orifice/nozzle, which controls the quantity of fuel mixing with the incoming air to form the correct fuel–air mixture.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/gsm repairs/AM_213.png",
+      "diagram_id": "AM_213"
+    },
+    {
+      "id": "AM214",
+      "subject": "Auto Mechanics",
+      "topic": "Automobile Workshop Tools",
+      "question": "The illustration shows various tools and components used in automobile repair. Which of the following tools in the image is specifically used for applying paint to a vehicle’s body?",
+      "options": {
+        "A": "Shock absorber",
+        "B": "Spray gun",
+        "C": "Torque wrench",
+        "D": "Screwdriver"
+      },
+      "correct_option": "B",
+      "explanation": "The spray gun shown on the left side of the image is used in auto-body workshops to apply paint evenly during refinishing operations.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/gsm repairs/AM_214.png",
+      "diagram_id": "AM_214"
+    },
+    {
+      "id": "AM215",
+      "subject": "Auto Mechanics",
+      "topic": "Engine Components",
+      "question": "The diagram illustrates part of an engine flywheel assembly. What is the primary function of the starter ring gear?",
+      "options": {
+        "A": "To provide friction for clutch engagement",
+        "B": "To engage with the starter motor pinion during engine starting",
+        "C": "To balance the rotational movement of the crankshaft",
+        "D": "To house the crankshaft bearings"
+      },
+      "correct_option": "B",
+      "explanation": "The starter ring gear is mounted on the flywheel rim and is engaged by the starter motor pinion to crank the engine during starting.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/gsm repairs/AM_215.png",
+      "diagram_id": "AM_215"
+    },
+    {
+      "id": "AM216",
+      "subject": "Auto Mechanics",
+      "topic": "Fuel Injection System",
+      "question": "The diagram shows a diesel fuel injector. What is the function of the component labeled J?",
+      "options": {
+        "A": "To adjust the injector opening pressure",
+        "B": "To atomize the fuel at the nozzle",
+        "C": "To allow excess fuel to return to the fuel tank",
+        "D": "To filter fuel before injection"
+      },
+      "correct_option": "A",
+      "explanation": "Component J is the injector pressure adjusting screw. It works with the spring to set the injector opening pressure at which fuel is sprayed into the combustion chamber.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/gsm repairs/AM_216.jpg",
+      "diagram_id": "AM_216"
+    },
+    {
+      "id": "AM217",
+      "subject": "Auto Mechanics",
+      "topic": "Fuel Supply System",
+      "question": "The diagram illustrates a simple gravity-feed fuel system. What is the function of the tap located below the fuel tank?",
+      "options": {
+        "A": "To increase the fuel pressure to the carburettor",
+        "B": "To stop or allow fuel to flow from the tank",
+        "C": "To filter impurities before the fuel reaches the carburettor",
+        "D": "To mix air with fuel before entering the engine"
+      },
+      "correct_option": "B",
+      "explanation": "The tap under the tank acts as a shut-off valve that controls the flow of fuel from the tank to the carburettor.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/gsm repairs/AM_217.png",
+      "diagram_id": "AM_217"
+    }
+  ]
+}

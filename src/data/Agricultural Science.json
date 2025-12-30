@@ -1,0 +1,4120 @@
+{
+  "subject": "Agricultural Science",
+  "total_questions": 350,
+  "questions": [
+    {
+      "id": "AG001",
+      "subject": "Agricultural Science",
+      "topic": "Soil Science",
+      "question": "Which soil type is most suitable for rice cultivation?",
+      "options": {
+        "A": "Clay soil",
+        "B": "Sandy soil",
+        "C": "Loamy soil",
+        "D": "Laterite soil"
+      },
+      "correct_option": "A",
+      "explanation": "Clay soil retains water well, which is ideal for rice cultivation that requires flooded fields.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG002",
+      "subject": "Agricultural Science",
+      "topic": "Soil Fertility",
+      "question": "Nitrogen in the soil primarily helps plants to:",
+      "options": {
+        "A": "Develop leaves",
+        "B": "Flower early",
+        "C": "Develop roots",
+        "D": "Improve fruit quality"
+      },
+      "correct_option": "A",
+      "explanation": "Nitrogen is essential for leaf growth and green vegetative development.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG003",
+      "subject": "Agricultural Science",
+      "topic": "Plant Propagation",
+      "question": "Which of the following is a vegetative propagation method?",
+      "options": {
+        "A": "Cutting",
+        "B": "Seed sowing",
+        "C": "Grafting",
+        "D": "Layering"
+      },
+      "correct_option": "A",
+      "explanation": "Cutting is a form of vegetative propagation using plant parts to produce new plants.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG004",
+      "subject": "Agricultural Science",
+      "topic": "Animal Husbandry",
+      "question": "Which animal is a ruminant?",
+      "options": {
+        "A": "Goat",
+        "B": "Pig",
+        "C": "Chicken",
+        "D": "Rabbit"
+      },
+      "correct_option": "A",
+      "explanation": "Ruminants are animals that have a multi-chambered stomach for digesting fibrous plant material; goats are ruminants.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG005",
+      "subject": "Agricultural Science",
+      "topic": "Crop Diseases",
+      "question": "Which fungus causes rust disease in cereals?",
+      "options": {
+        "A": "Puccinia",
+        "B": "Alternaria",
+        "C": "Aspergillus",
+        "D": "Fusarium"
+      },
+      "correct_option": "A",
+      "explanation": "Puccinia species are responsible for rust diseases in wheat, maize, and other cereals.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG006",
+      "subject": "Agricultural Science",
+      "topic": "Soil Science",
+      "question": "The topmost layer of soil rich in organic matter is called:",
+      "options": {
+        "A": "Humus",
+        "B": "Subsoil",
+        "C": "Bedrock",
+        "D": "Clay layer"
+      },
+      "correct_option": "A",
+      "explanation": "Humus is the organic-rich layer at the top of the soil that supports plant growth.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG007",
+      "subject": "Agricultural Science",
+      "topic": "Irrigation",
+      "question": "Which irrigation method is most suitable for vegetables in sandy soil?",
+      "options": {
+        "A": "Drip irrigation",
+        "B": "Flood irrigation",
+        "C": "Furrow irrigation",
+        "D": "Sprinkler irrigation"
+      },
+      "correct_option": "A",
+      "explanation": "Drip irrigation provides water directly to the roots, minimizing wastage in sandy soils that drain quickly.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG008",
+      "subject": "Agricultural Science",
+      "topic": "Fertilizers",
+      "question": "Which of the following is a nitrogenous fertilizer?",
+      "options": {
+        "A": "Urea",
+        "B": "Superphosphate",
+        "C": "Muriate of potash",
+        "D": "Lime"
+      },
+      "correct_option": "A",
+      "explanation": "Urea is rich in nitrogen, which promotes vegetative growth in plants.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG009",
+      "subject": "Agricultural Science",
+      "topic": "Pest Control",
+      "question": "Which insect is known to damage maize crops?",
+      "options": {
+        "A": "Stem borer",
+        "B": "Locust",
+        "C": "Grasshopper",
+        "D": "Aphid"
+      },
+      "correct_option": "A",
+      "explanation": "The maize stem borer larvae bore into stems, reducing crop yield.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG010",
+      "subject": "Agricultural Science",
+      "topic": "Animal Nutrition",
+      "question": "Ruminants obtain energy mainly from:",
+      "options": {
+        "A": "Cellulose",
+        "B": "Proteins",
+        "C": "Fats",
+        "D": "Minerals"
+      },
+      "correct_option": "A",
+      "explanation": "Ruminants digest cellulose in plant material with the help of gut microorganisms to obtain energy.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG011",
+      "subject": "Agricultural Science",
+      "topic": "Farm Tools",
+      "question": "A tool used for breaking hard soil clods is:",
+      "options": {
+        "A": "Hoe",
+        "B": "Rake",
+        "C": "Plough",
+        "D": "Spade"
+      },
+      "correct_option": "A",
+      "explanation": "A hoe is used to break soil, remove weeds, and cultivate the land.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG012",
+      "subject": "Agricultural Science",
+      "topic": "Crop Rotation",
+      "question": "Crop rotation helps to:",
+      "options": {
+        "A": "Maintain soil fertility",
+        "B": "Increase pests",
+        "C": "Reduce yield",
+        "D": "Harm the soil"
+      },
+      "correct_option": "A",
+      "explanation": "Rotating crops prevents nutrient depletion and reduces pest buildup.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG013",
+      "subject": "Agricultural Science",
+      "topic": "Animal Breeds",
+      "question": "Which cow breed is known for high milk production?",
+      "options": {
+        "A": "Friesian",
+        "B": "Nigerian Shorthorn",
+        "C": "Sokoto Gudali",
+        "D": "Local Zebu"
+      },
+      "correct_option": "A",
+      "explanation": "Friesian cows are renowned for their high milk yield.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG014",
+      "subject": "Agricultural Science",
+      "topic": "Planting Methods",
+      "question": "Broadcasting seeds is suitable for:",
+      "options": {
+        "A": "Cereals",
+        "B": "Vegetables",
+        "C": "Tubers",
+        "D": "Fruits"
+      },
+      "correct_option": "A",
+      "explanation": "Broadcasting spreads seeds evenly over a large area, commonly used for cereal crops.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG015",
+      "subject": "Agricultural Science",
+      "topic": "Weed Control",
+      "question": "Which method is used for permanent weed removal?",
+      "options": {
+        "A": "Mulching",
+        "B": "Hand weeding",
+        "C": "Herbicides",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "explanation": "Weed control can involve mulching, manual removal, or chemical herbicides.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG016",
+      "subject": "Agricultural Science",
+      "topic": "Soil pH",
+      "question": "Ideal pH for most crops is:",
+      "options": {
+        "A": "6.0–7.0",
+        "B": "4.0–5.0",
+        "C": "8.0–9.0",
+        "D": "3.0–4.0"
+      },
+      "correct_option": "A",
+      "explanation": "Most crops grow best in slightly acidic to neutral soil (pH 6–7).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG017",
+      "subject": "Agricultural Science",
+      "topic": "Animal Diseases",
+      "question": "Rinderpest affects which animals?",
+      "options": {
+        "A": "Cattle",
+        "B": "Goats",
+        "C": "Poultry",
+        "D": "Fish"
+      },
+      "correct_option": "A",
+      "explanation": "Rinderpest is a viral disease affecting cattle and other cloven-hoofed animals.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG018",
+      "subject": "Agricultural Science",
+      "topic": "Seed Selection",
+      "question": "Certified seeds are important because they:",
+      "options": {
+        "A": "Ensure good germination",
+        "B": "Have low yield",
+        "C": "Are cheaper",
+        "D": "Require less care"
+      },
+      "correct_option": "A",
+      "explanation": "Certified seeds have been tested and have high germination rates and quality.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG019",
+      "subject": "Agricultural Science",
+      "topic": "Water Management",
+      "question": "Waterlogging reduces crop yield because it:",
+      "options": {
+        "A": "Reduces oxygen to roots",
+        "B": "Provides more nutrients",
+        "C": "Kills weeds only",
+        "D": "Encourages growth"
+      },
+      "correct_option": "A",
+      "explanation": "Excess water limits oxygen availability, harming root growth and reducing yield.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG020",
+      "subject": "Agricultural Science",
+      "topic": "Farm Records",
+      "question": "Farm records help a farmer to:",
+      "options": {
+        "A": "Plan and monitor farm activities",
+        "B": "Increase pests",
+        "C": "Confuse workers",
+        "D": "Ignore production costs"
+      },
+      "correct_option": "A",
+      "explanation": "Proper records allow farmers to track production, costs, and yields for better management.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG021",
+      "subject": "Agricultural Science",
+      "topic": "Soil Science",
+      "question": "Which soil property affects water retention and drainage?",
+      "options": {
+        "A": "Texture",
+        "B": "Color",
+        "C": "Depth",
+        "D": "Temperature"
+      },
+      "correct_option": "A",
+      "explanation": "Soil texture (proportion of sand, silt, and clay) determines water holding capacity and drainage.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG022",
+      "subject": "Agricultural Science",
+      "topic": "Crop Diseases",
+      "question": "Mosaic disease commonly affects:",
+      "options": {
+        "A": "Cassava",
+        "B": "Wheat",
+        "C": "Rice",
+        "D": "Maize"
+      },
+      "correct_option": "A",
+      "explanation": "Cassava mosaic virus causes leaf mottling, stunting, and reduces yield.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG023",
+      "subject": "Agricultural Science",
+      "topic": "Animal Husbandry",
+      "question": "Which poultry breed is best for meat production?",
+      "options": {
+        "A": "Broiler",
+        "B": "Layers",
+        "C": "Local fowl",
+        "D": "Friesian"
+      },
+      "correct_option": "A",
+      "explanation": "Broilers are specifically bred for rapid growth and meat production.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG024",
+      "subject": "Agricultural Science",
+      "topic": "Soil Fertility",
+      "question": "Lime is applied to soil to:",
+      "options": {
+        "A": "Reduce acidity",
+        "B": "Increase acidity",
+        "C": "Provide nitrogen",
+        "D": "Kill pests"
+      },
+      "correct_option": "A",
+      "explanation": "Lime neutralizes acidic soils, improving nutrient availability for crops.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG025",
+      "subject": "Agricultural Science",
+      "topic": "Plant Propagation",
+      "question": "Grafting is mainly used to:",
+      "options": {
+        "A": "Improve variety and yield",
+        "B": "Produce seeds",
+        "C": "Control weeds",
+        "D": "Reduce soil acidity"
+      },
+      "correct_option": "A",
+      "explanation": "Grafting joins two plant parts to combine desirable traits and improve productivity.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG026",
+      "subject": "Agricultural Science",
+      "topic": "Pest Control",
+      "question": "Aphids are controlled using:",
+      "options": {
+        "A": "Insecticides",
+        "B": "Herbicides",
+        "C": "Fungicides",
+        "D": "Fertilizers"
+      },
+      "correct_option": "A",
+      "explanation": "Aphids are sap-sucking insects; insecticides help reduce infestations.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG027",
+      "subject": "Agricultural Science",
+      "topic": "Irrigation",
+      "question": "Flood irrigation is suitable for:",
+      "options": {
+        "A": "Rice fields",
+        "B": "Vegetables",
+        "C": "Fruit trees",
+        "D": "Tubers"
+      },
+      "correct_option": "A",
+      "explanation": "Flood irrigation provides the standing water needed for paddy rice cultivation.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG028",
+      "subject": "Agricultural Science",
+      "topic": "Crop Rotation",
+      "question": "Legumes are rotated with cereals to:",
+      "options": {
+        "A": "Fix nitrogen",
+        "B": "Attract pests",
+        "C": "Reduce soil fertility",
+        "D": "Reduce yields"
+      },
+      "correct_option": "A",
+      "explanation": "Legumes fix atmospheric nitrogen, enriching soil for subsequent cereal crops.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG029",
+      "subject": "Agricultural Science",
+      "topic": "Animal Breeds",
+      "question": "Which goat breed is best for meat production in Nigeria?",
+      "options": {
+        "A": "West African Dwarf",
+        "B": "Sahel",
+        "C": "Friesian",
+        "D": "Sokoto Gudali"
+      },
+      "correct_option": "B",
+      "explanation": "Sahel goats are large and fast-growing, ideal for meat production.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG030",
+      "subject": "Agricultural Science",
+      "topic": "Seed Selection",
+      "question": "Certified seeds are preferred because they:",
+      "options": {
+        "A": "Have high germination and purity",
+        "B": "Are cheap",
+        "C": "Require less care",
+        "D": "Grow slower"
+      },
+      "correct_option": "A",
+      "explanation": "Certified seeds are tested for germination, purity, and disease resistance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG031",
+      "subject": "Agricultural Science",
+      "topic": "Farm Records",
+      "question": "Which farm record tracks income and expenditure?",
+      "options": {
+        "A": "Financial record",
+        "B": "Field record",
+        "C": "Weather record",
+        "D": "Inventory record"
+      },
+      "correct_option": "A",
+      "explanation": "Financial records help farmers monitor profitability and manage expenses.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG032",
+      "subject": "Agricultural Science",
+      "topic": "Weed Control",
+      "question": "Mulching helps in weed control by:",
+      "options": {
+        "A": "Suppressing weed growth",
+        "B": "Fertilizing soil",
+        "C": "Irrigating plants",
+        "D": "Controlling pests"
+      },
+      "correct_option": "A",
+      "explanation": "Mulch blocks sunlight, preventing weed germination and growth.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG033",
+      "subject": "Agricultural Science",
+      "topic": "Animal Diseases",
+      "question": "Newcastle disease affects:",
+      "options": {
+        "A": "Poultry",
+        "B": "Cattle",
+        "C": "Sheep",
+        "D": "Goats"
+      },
+      "correct_option": "A",
+      "explanation": "Newcastle disease is a viral infection causing high mortality in chickens.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG034",
+      "subject": "Agricultural Science",
+      "topic": "Fertilizers",
+      "question": "Potassium fertilizer improves:",
+      "options": {
+        "A": "Fruit size and quality",
+        "B": "Leaf growth only",
+        "C": "Root nodulation",
+        "D": "Soil acidity"
+      },
+      "correct_option": "A",
+      "explanation": "Potassium enhances flowering, fruit development, and disease resistance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG035",
+      "subject": "Agricultural Science",
+      "topic": "Plant Diseases",
+      "question": "Blight commonly affects which crop?",
+      "options": {
+        "A": "Tomatoes",
+        "B": "Maize",
+        "C": "Cassava",
+        "D": "Rice"
+      },
+      "correct_option": "A",
+      "explanation": "Tomato blight, caused by fungi, affects leaves and fruits, reducing yield.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG036",
+      "subject": "Agricultural Science",
+      "topic": "Irrigation",
+      "question": "Sprinkler irrigation is suitable for:",
+      "options": {
+        "A": "Vegetables and lawns",
+        "B": "Rice paddies",
+        "C": "Cereal fields",
+        "D": "Fruit orchards only"
+      },
+      "correct_option": "A",
+      "explanation": "Sprinklers distribute water evenly over vegetables and lawns efficiently.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG037",
+      "subject": "Agricultural Science",
+      "topic": "Soil Conservation",
+      "question": "Terracing helps to prevent:",
+      "options": {
+        "A": "Soil erosion",
+        "B": "Pest infestation",
+        "C": "Waterlogging",
+        "D": "Weed growth"
+      },
+      "correct_option": "A",
+      "explanation": "Terracing reduces surface runoff, preventing soil erosion on slopes.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG038",
+      "subject": "Agricultural Science",
+      "topic": "Crop Varieties",
+      "question": "Drought-tolerant maize is developed to:",
+      "options": {
+        "A": "Grow under low rainfall",
+        "B": "Require high water",
+        "C": "Produce less yield",
+        "D": "Increase pests"
+      },
+      "correct_option": "A",
+      "explanation": "Drought-tolerant varieties survive and yield under water stress.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG039",
+      "subject": "Agricultural Science",
+      "topic": "Animal Breeding",
+      "question": "Crossbreeding is done to:",
+      "options": {
+        "A": "Combine desirable traits",
+        "B": "Reduce productivity",
+        "C": "Increase disease susceptibility",
+        "D": "Lower growth rate"
+      },
+      "correct_option": "A",
+      "explanation": "Crossbreeding improves productivity, disease resistance, and adaptation.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG040",
+      "subject": "Agricultural Science",
+      "topic": "Seed Storage",
+      "question": "Seeds are stored in cool, dry conditions to:",
+      "options": {
+        "A": "Maintain viability",
+        "B": "Encourage sprouting",
+        "C": "Increase pest attack",
+        "D": "Increase moisture content"
+      },
+      "correct_option": "A",
+      "explanation": "Cool, dry conditions reduce metabolic activity, maintaining seed germination.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG041",
+      "subject": "Agricultural Science",
+      "topic": "Animal Nutrition",
+      "question": "Minerals in livestock feed are important for:",
+      "options": {
+        "A": "Bone and teeth formation",
+        "B": "Energy production only",
+        "C": "Weight loss",
+        "D": "Water intake"
+      },
+      "correct_option": "A",
+      "explanation": "Minerals like calcium and phosphorus support healthy bones and teeth in animals.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG042",
+      "subject": "Agricultural Science",
+      "topic": "Plant Propagation",
+      "question": "Layering is useful when:",
+      "options": {
+        "A": "Propagation of woody plants",
+        "B": "Seed germination",
+        "C": "Fertilizer application",
+        "D": "Irrigation"
+      },
+      "correct_option": "A",
+      "explanation": "Layering allows new plants to develop from stems while attached to the parent plant.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG043",
+      "subject": "Agricultural Science",
+      "topic": "Pest Control",
+      "question": "Integrated Pest Management (IPM) aims to:",
+      "options": {
+        "A": "Reduce pest population sustainably",
+        "B": "Eliminate all insects",
+        "C": "Increase pesticide use",
+        "D": "Ignore pest monitoring"
+      },
+      "correct_option": "A",
+      "explanation": "IPM combines biological, cultural, and chemical methods to control pests effectively and safely.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG044",
+      "subject": "Agricultural Science",
+      "topic": "Farm Records",
+      "question": "Inventory records help farmers to:",
+      "options": {
+        "A": "Monitor stock levels",
+        "B": "Track rainfall",
+        "C": "Measure soil pH",
+        "D": "Plant crops"
+      },
+      "correct_option": "A",
+      "explanation": "Inventory records track seeds, fertilizers, and other inputs to avoid shortages or wastage.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG045",
+      "subject": "Agricultural Science",
+      "topic": "Animal Diseases",
+      "question": "Foot-and-mouth disease affects:",
+      "options": {
+        "A": "Cattle, sheep, and goats",
+        "B": "Poultry only",
+        "C": "Fish",
+        "D": "Rabbits only"
+      },
+      "correct_option": "A",
+      "explanation": "FMD is a highly contagious viral disease affecting cloven-hoofed animals.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG046",
+      "subject": "Agricultural Science",
+      "topic": "Soil Conservation",
+      "question": "Contour farming is used to:",
+      "options": {
+        "A": "Reduce soil erosion",
+        "B": "Increase weed growth",
+        "C": "Improve irrigation only",
+        "D": "Increase pests"
+      },
+      "correct_option": "A",
+      "explanation": "Plowing along the natural contours slows water runoff, reducing soil loss.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG047",
+      "subject": "Agricultural Science",
+      "topic": "Fertilizers",
+      "question": "Superphosphate is mainly used to provide:",
+      "options": {
+        "A": "Phosphorus",
+        "B": "Nitrogen",
+        "C": "Potassium",
+        "D": "Calcium only"
+      },
+      "correct_option": "A",
+      "explanation": "Superphosphate supplies phosphorus, which aids root development and flowering.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG048",
+      "subject": "Agricultural Science",
+      "topic": "Crop Diseases",
+      "question": "Late blight is a serious disease of:",
+      "options": {
+        "A": "Potatoes",
+        "B": "Rice",
+        "C": "Maize",
+        "D": "Cassava"
+      },
+      "correct_option": "A",
+      "explanation": "Late blight, caused by Phytophthora infestans, affects potato leaves and tubers.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG049",
+      "subject": "Agricultural Science",
+      "topic": "Animal Breeds",
+      "question": "Layers are poultry bred for:",
+      "options": {
+        "A": "Egg production",
+        "B": "Meat production",
+        "C": "Both meat and eggs",
+        "D": "Ornamental purposes"
+      },
+      "correct_option": "A",
+      "explanation": "Layer breeds like Leghorns are specialized for high egg production.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG050",
+      "subject": "Agricultural Science",
+      "topic": "Seed Selection",
+      "question": "High germination percentage indicates:",
+      "options": {
+        "A": "Good seed quality",
+        "B": "Low seed viability",
+        "C": "Poor performance",
+        "D": "High pest risk"
+      },
+      "correct_option": "A",
+      "explanation": "High germination ensures seeds are viable and will produce healthy crops.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG051",
+      "subject": "Agricultural Science",
+      "topic": "Livestock Nutrition",
+      "question": "Which class of feed provides the highest energy to livestock?",
+      "options": {
+        "A": "Carbohydrates",
+        "B": "Minerals",
+        "C": "Vitamins",
+        "D": "Water"
+      },
+      "correct_option": "A",
+      "explanation": "Carbohydrates supply the bulk of energy needed for growth, movement, and body functions.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG052",
+      "subject": "Agricultural Science",
+      "topic": "Crop Production",
+      "question": "Maize is classified as a:",
+      "options": {
+        "A": "Cereal crop",
+        "B": "Vegetable crop",
+        "C": "Tuber crop",
+        "D": "Legume crop"
+      },
+      "correct_option": "A",
+      "explanation": "Maize is a cereal crop grown for its grain used for food and industry.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG053",
+      "subject": "Agricultural Science",
+      "topic": "Soil Science",
+      "question": "Which soil type has the highest water-holding capacity?",
+      "options": {
+        "A": "Clay soil",
+        "B": "Sandy soil",
+        "C": "Silt soil",
+        "D": "Loamy soil"
+      },
+      "correct_option": "A",
+      "explanation": "Clay soil particles are very small and retain water strongly, leading to high water-holding capacity.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG054",
+      "subject": "Agricultural Science",
+      "topic": "Farm Tools",
+      "question": "A dibber is used for:",
+      "options": {
+        "A": "Making holes for planting seeds",
+        "B": "Applying manure",
+        "C": "Tilling the soil",
+        "D": "Reaping grains"
+      },
+      "correct_option": "A",
+      "explanation": "A dibber is a hand tool used to create holes for seeds or seedlings.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG055",
+      "subject": "Agricultural Science",
+      "topic": "Animal Production",
+      "question": "Ruminants are characterized by:",
+      "options": {
+        "A": "Four-chambered stomach",
+        "B": "Laying eggs",
+        "C": "Short digestion system",
+        "D": "Single stomach only"
+      },
+      "correct_option": "A",
+      "explanation": "Ruminants like cattle have four stomach compartments for digesting fibrous materials.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG056",
+      "subject": "Agricultural Science",
+      "topic": "Pests of Crops",
+      "question": "Stem borers are major pests of:",
+      "options": {
+        "A": "Maize",
+        "B": "Cocoa",
+        "C": "Cassava",
+        "D": "Oil palm"
+      },
+      "correct_option": "A",
+      "explanation": "Stem borers damage maize by feeding inside stems, reducing yield.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG057",
+      "subject": "Agricultural Science",
+      "topic": "Fertilizers",
+      "question": "Which fertilizer supplies nitrogen?",
+      "options": {
+        "A": "Urea",
+        "B": "Superphosphate",
+        "C": "Muriate of potash",
+        "D": "Dolomite"
+      },
+      "correct_option": "A",
+      "explanation": "Urea contains a high percentage of nitrogen essential for vegetative growth.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG058",
+      "subject": "Agricultural Science",
+      "topic": "Crop Varieties",
+      "question": "Hybrid seeds are produced by:",
+      "options": {
+        "A": "Crossing two superior parent plants",
+        "B": "Saving seeds from local farms",
+        "C": "Mixing soils",
+        "D": "Drying seeds in sunlight"
+      },
+      "correct_option": "A",
+      "explanation": "Hybrid seeds result from controlled crossing of selected parent plants for better yield.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG059",
+      "subject": "Agricultural Science",
+      "topic": "Irrigation",
+      "question": "Drip irrigation is most suitable for:",
+      "options": {
+        "A": "Fruit trees and vegetables",
+        "B": "Rice production",
+        "C": "Large cereal fields",
+        "D": "Flood irrigation"
+      },
+      "correct_option": "A",
+      "explanation": "Drip irrigation conserves water by delivering it directly to plant roots, ideal for fruit trees and vegetables.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG060",
+      "subject": "Agricultural Science",
+      "topic": "Soil Conservation",
+      "question": "Cover cropping helps to:",
+      "options": {
+        "A": "Reduce erosion and improve soil fertility",
+        "B": "Increase soil erosion",
+        "C": "Increase pest attacks",
+        "D": "Harden the soil"
+      },
+      "correct_option": "A",
+      "explanation": "Cover crops protect the soil from erosion and add organic matter.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG061",
+      "subject": "Agricultural Science",
+      "topic": "Animal Diseases",
+      "question": "Which disease is caused by bacteria?",
+      "options": {
+        "A": "Anthrax",
+        "B": "Rinderpest",
+        "C": "Trypanosomiasis",
+        "D": "Endoparasites"
+      },
+      "correct_option": "A",
+      "explanation": "Anthrax is a serious bacterial disease caused by Bacillus anthracis.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG062",
+      "subject": "Agricultural Science",
+      "topic": "Weed Control",
+      "question": "Selective herbicides are used because they:",
+      "options": {
+        "A": "Kill weeds without harming crops",
+        "B": "Kill crops only",
+        "C": "Act as fertilizers",
+        "D": "Increase soil acidity"
+      },
+      "correct_option": "A",
+      "explanation": "Selective herbicides target specific weed species while sparing crops.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG063",
+      "subject": "Agricultural Science",
+      "topic": "Farm Structures",
+      "question": "Which structure is used for storing grains?",
+      "options": {
+        "A": "Silo",
+        "B": "Pig pen",
+        "C": "Fence",
+        "D": "Water trough"
+      },
+      "correct_option": "A",
+      "explanation": "Silos are designed to store and preserve dry grains safely.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG064",
+      "subject": "Agricultural Science",
+      "topic": "Animal Production",
+      "question": "Deworming in animals is done to remove:",
+      "options": {
+        "A": "Internal parasites",
+        "B": "External parasites",
+        "C": "Viruses",
+        "D": "Mineral deficiencies"
+      },
+      "correct_option": "A",
+      "explanation": "Deworming eliminates internal worms such as tapeworms and roundworms.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG065",
+      "subject": "Agricultural Science",
+      "topic": "Crop Nutrition",
+      "question": "Chlorosis in leaves is caused by deficiency of:",
+      "options": {
+        "A": "Nitrogen",
+        "B": "Potassium",
+        "C": "Calcium",
+        "D": "Sulphur"
+      },
+      "correct_option": "A",
+      "explanation": "Nitrogen deficiency causes yellowing (chlorosis) of leaves.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG066",
+      "subject": "Agricultural Science",
+      "topic": "Propagation",
+      "question": "Budding is commonly used in the propagation of:",
+      "options": {
+        "A": "Citrus fruits",
+        "B": "Grasses",
+        "C": "Maize",
+        "D": "Cassava"
+      },
+      "correct_option": "A",
+      "explanation": "Budding is a vegetative propagation method used widely for citrus plants.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG067",
+      "subject": "Agricultural Science",
+      "topic": "Agricultural Economics",
+      "question": "Scarcity in agriculture refers to:",
+      "options": {
+        "A": "Limited resources available",
+        "B": "Abundant rainfall",
+        "C": "Excess farm labour",
+        "D": "Surplus production"
+      },
+      "correct_option": "A",
+      "explanation": "Scarcity means resources such as land and capital are limited compared to needs.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG068",
+      "subject": "Agricultural Science",
+      "topic": "Farm Power",
+      "question": "Which animal is commonly used for farm power?",
+      "options": {
+        "A": "Oxen",
+        "B": "Pigs",
+        "C": "Dogs",
+        "D": "Cats"
+      },
+      "correct_option": "A",
+      "explanation": "Oxen are strong draft animals used for ploughing and pulling implements.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG069",
+      "subject": "Agricultural Science",
+      "topic": "Soil Science",
+      "question": "Organic matter improves soil by:",
+      "options": {
+        "A": "Increasing fertility and structure",
+        "B": "Reducing nutrients",
+        "C": "Increasing soil acidity only",
+        "D": "Reducing water retention"
+      },
+      "correct_option": "A",
+      "explanation": "Organic matter enhances soil structure, fertility, and moisture retention.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG070",
+      "subject": "Agricultural Science",
+      "topic": "Animal Feeding",
+      "question": "Roughages are characterized by:",
+      "options": {
+        "A": "High fibre content",
+        "B": "Low fibre content",
+        "C": "High fat",
+        "D": "High sugar"
+      },
+      "correct_option": "A",
+      "explanation": "Roughages such as grasses contain high fibre and aid digestion in ruminants.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG071",
+      "subject": "Agricultural Science",
+      "topic": "Crop Husbandry",
+      "question": "Thinning in crop production is done to:",
+      "options": {
+        "A": "Reduce overcrowding of seedlings",
+        "B": "Increase weed growth",
+        "C": "Attract pests",
+        "D": "Decrease plant vigor"
+      },
+      "correct_option": "A",
+      "explanation": "Thinning ensures adequate spacing for optimal crop growth.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG072",
+      "subject": "Agricultural Science",
+      "topic": "Animal Husbandry",
+      "question": "Culling is the removal of:",
+      "options": {
+        "A": "Unproductive animals",
+        "B": "Healthy animals",
+        "C": "Eggs",
+        "D": "Weeds"
+      },
+      "correct_option": "A",
+      "explanation": "Culling eliminates unproductive or diseased animals from the herd.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG073",
+      "subject": "Agricultural Science",
+      "topic": "Farm Management",
+      "question": "A farm budget helps a farmer to:",
+      "options": {
+        "A": "Plan income and expenses",
+        "B": "Predict rainfall",
+        "C": "Select seed varieties only",
+        "D": "Operate machines"
+      },
+      "correct_option": "A",
+      "explanation": "Farm budgets project costs and expected returns to guide decisions.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG074",
+      "subject": "Agricultural Science",
+      "topic": "Pest Control",
+      "question": "Biological control involves using:",
+      "options": {
+        "A": "Natural enemies of pests",
+        "B": "Manure",
+        "C": "Irrigation",
+        "D": "Mulching"
+      },
+      "correct_option": "A",
+      "explanation": "Biological control reduces pests using predators, parasites, or pathogens.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG075",
+      "subject": "Agricultural Science",
+      "topic": "Crop Improvement",
+      "question": "The process of selecting the best plants for seed is called:",
+      "options": {
+        "A": "Plant breeding",
+        "B": "Irrigation",
+        "C": "Land clearing",
+        "D": "Harvesting"
+      },
+      "correct_option": "A",
+      "explanation": "Plant breeding enhances desirable traits by selecting superior plants.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG076",
+      "subject": "Agricultural Science",
+      "topic": "Farm Mechanization",
+      "question": "A disc plough is used for:",
+      "options": {
+        "A": "Turning over soil",
+        "B": "Harvesting grains",
+        "C": "Spraying chemicals",
+        "D": "Pruning trees"
+      },
+      "correct_option": "A",
+      "explanation": "Disc ploughs cut, lift, and turn soil to prepare land for planting.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG077",
+      "subject": "Agricultural Science",
+      "topic": "Livestock",
+      "question": "Capon is a term used for:",
+      "options": {
+        "A": "A castrated male chicken",
+        "B": "A young pig",
+        "C": "A female goat",
+        "D": "A male sheep"
+      },
+      "correct_option": "A",
+      "explanation": "Caponization increases meat tenderness by castrating male chickens.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG078",
+      "subject": "Agricultural Science",
+      "topic": "Soil Fertility",
+      "question": "Green manure improves soil by:",
+      "options": {
+        "A": "Adding organic matter and nitrogen",
+        "B": "Destroying crops",
+        "C": "Increasing acidity",
+        "D": "Reducing drainage"
+      },
+      "correct_option": "A",
+      "explanation": "Green manure crops are ploughed into soil to add nutrients and organic matter.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG079",
+      "subject": "Agricultural Science",
+      "topic": "Crop Protection",
+      "question": "Physical pest control includes:",
+      "options": {
+        "A": "Handpicking pests",
+        "B": "Spraying herbicides",
+        "C": "Applying fertilizer",
+        "D": "Using pesticides"
+      },
+      "correct_option": "A",
+      "explanation": "Physical control involves manual or mechanical removal of pests.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG080",
+      "subject": "Agricultural Science",
+      "topic": "Animal Feeding",
+      "question": "A balanced diet for livestock contains:",
+      "options": {
+        "A": "All essential nutrients in the right proportion",
+        "B": "Only carbohydrates",
+        "C": "Only minerals",
+        "D": "Only vitamins"
+      },
+      "correct_option": "A",
+      "explanation": "Livestock require a mix of carbohydrates, proteins, minerals, vitamins, and water.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG081",
+      "subject": "Agricultural Science",
+      "topic": "Farm Management",
+      "question": "Farm inventory includes:",
+      "options": {
+        "A": "Record of farm assets",
+        "B": "Daily rainfall",
+        "C": "Temperature data",
+        "D": "Soil texture"
+      },
+      "correct_option": "A",
+      "explanation": "Farm inventory records all assets like tools, machines, livestock, and seeds.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG082",
+      "subject": "Agricultural Science",
+      "topic": "Crop Growth",
+      "question": "Photosynthesis requires:",
+      "options": {
+        "A": "Sunlight, water, and carbon dioxide",
+        "B": "Fertilizer only",
+        "C": "Darkness and heat",
+        "D": "Soil and manure only"
+      },
+      "correct_option": "A",
+      "explanation": "Photosynthesis uses sunlight, CO₂, and water to produce food.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG083",
+      "subject": "Agricultural Science",
+      "topic": "Farm Tools",
+      "question": "A hoe is used for:",
+      "options": {
+        "A": "Weeding and making ridges",
+        "B": "Plucking fruits",
+        "C": "Storing grains",
+        "D": "Breeding animals"
+      },
+      "correct_option": "A",
+      "explanation": "The hoe is a versatile hand tool used mainly for weeding and ridge-making.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG084",
+      "subject": "Agricultural Science",
+      "topic": "Livestock",
+      "question": "Shearing in sheep is done to remove:",
+      "options": {
+        "A": "Wool",
+        "B": "Milk",
+        "C": "Skin",
+        "D": "Meat"
+      },
+      "correct_option": "A",
+      "explanation": "Shearing removes wool to prevent heat stress and produce fiber.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG085",
+      "subject": "Agricultural Science",
+      "topic": "Plant Diseases",
+      "question": "Rust disease is caused by:",
+      "options": {
+        "A": "Fungi",
+        "B": "Bacteria",
+        "C": "Nematodes",
+        "D": "Viruses"
+      },
+      "correct_option": "A",
+      "explanation": "Rust diseases are fungal infections producing reddish-brown spots on leaves.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG086",
+      "subject": "Agricultural Science",
+      "topic": "Farm Planning",
+      "question": "Farm layout is important because it:",
+      "options": {
+        "A": "Ensures efficient use of land and resources",
+        "B": "Prevents photosynthesis",
+        "C": "Reduces soil nutrients",
+        "D": "Stops animal breeding"
+      },
+      "correct_option": "A",
+      "explanation": "Proper layout provides accessibility and efficiency in farm operations.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG087",
+      "subject": "Agricultural Science",
+      "topic": "Soil",
+      "question": "Leaching occurs when:",
+      "options": {
+        "A": "Nutrients are washed deep into the soil",
+        "B": "Roots absorb nutrients",
+        "C": "Soil is mixed",
+        "D": "Crops germinate"
+      },
+      "correct_option": "A",
+      "explanation": "Leaching removes nutrients from the topsoil, reducing fertility.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG088",
+      "subject": "Agricultural Science",
+      "topic": "Animal Housing",
+      "question": "A piggery is designed mainly to:",
+      "options": {
+        "A": "House pigs",
+        "B": "Store grains",
+        "C": "Process milk",
+        "D": "Raise fish"
+      },
+      "correct_option": "A",
+      "explanation": "A piggery provides shelter and feeding space for pigs.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG089",
+      "subject": "Agricultural Science",
+      "topic": "Farm Machines",
+      "question": "Which machine is used for harvesting cereals?",
+      "options": {
+        "A": "Combine harvester",
+        "B": "Tractor plough",
+        "C": "Seed drill",
+        "D": "Hay baler"
+      },
+      "correct_option": "A",
+      "explanation": "A combine harvester cuts, threshes, and cleans grain in one operation.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG090",
+      "subject": "Agricultural Science",
+      "topic": "Animal Nutrition",
+      "question": "Proteins in animal feed help in:",
+      "options": {
+        "A": "Growth and repair of tissues",
+        "B": "Providing minerals",
+        "C": "Water absorption",
+        "D": "Fat digestion"
+      },
+      "correct_option": "A",
+      "explanation": "Proteins are essential for building and repairing body tissues.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG091",
+      "subject": "Agricultural Science",
+      "topic": "Pests",
+      "question": "Rodents are controlled using:",
+      "options": {
+        "A": "Rodenticides",
+        "B": "Herbicides",
+        "C": "Insecticides",
+        "D": "Fungicides"
+      },
+      "correct_option": "A",
+      "explanation": "Rodenticides are chemicals designed to kill rats and mice.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG092",
+      "subject": "Agricultural Science",
+      "topic": "Crop Production",
+      "question": "Ridging is commonly used for:",
+      "options": {
+        "A": "Yam and potatoes",
+        "B": "Rice",
+        "C": "Palm trees",
+        "D": "Pineapple"
+      },
+      "correct_option": "A",
+      "explanation": "Ridging improves drainage and tuber development in crops like yam.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG093",
+      "subject": "Agricultural Science",
+      "topic": "Agric Economics",
+      "question": "Demand refers to:",
+      "options": {
+        "A": "Quantity of goods consumers are willing and able to buy",
+        "B": "Farm size",
+        "C": "Soil structure",
+        "D": "Plant growth"
+      },
+      "correct_option": "A",
+      "explanation": "Demand is a key economic concept involving willingness and purchasing power.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG094",
+      "subject": "Agricultural Science",
+      "topic": "Livestock Management",
+      "question": "Brooding in poultry refers to:",
+      "options": {
+        "A": "Providing heat to young chicks",
+        "B": "Feather removal",
+        "C": "Vaccinating hens",
+        "D": "Feeding growers"
+      },
+      "correct_option": "A",
+      "explanation": "Brooding ensures newly hatched chicks receive warmth until they develop feathers.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG095",
+      "subject": "Agricultural Science",
+      "topic": "Soil Fertility",
+      "question": "Crop rotation improves soil by:",
+      "options": {
+        "A": "Breaking pest cycles and improving nutrient balance",
+        "B": "Increasing erosion",
+        "C": "Decreasing water retention",
+        "D": "Killing beneficial organisms"
+      },
+      "correct_option": "A",
+      "explanation": "Rotation prevents pest buildup and replenishes nutrients naturally.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG096",
+      "subject": "Agricultural Science",
+      "topic": "Water Management",
+      "question": "Waterlogging occurs due to:",
+      "options": {
+        "A": "Excess water in soil",
+        "B": "Dry conditions",
+        "C": "High sand content",
+        "D": "Deep ploughing"
+      },
+      "correct_option": "A",
+      "explanation": "Waterlogging deprives roots of oxygen and lowers productivity.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG097",
+      "subject": "Agricultural Science",
+      "topic": "Farm Tools",
+      "question": "The cutlass is used for:",
+      "options": {
+        "A": "Clearing bushes",
+        "B": "Harvesting fruits",
+        "C": "Measuring land",
+        "D": "Spraying pesticides"
+      },
+      "correct_option": "A",
+      "explanation": "The cutlass is a multipurpose tool used for bush clearing and pruning.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG098",
+      "subject": "Agricultural Science",
+      "topic": "Livestock",
+      "question": "Heat period in animals refers to:",
+      "options": {
+        "A": "The period a female is receptive to mating",
+        "B": "The dry season",
+        "C": "Disease outbreak",
+        "D": "Fat deposition"
+      },
+      "correct_option": "A",
+      "explanation": "Heat period indicates readiness for reproduction in females.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG099",
+      "subject": "Agricultural Science",
+      "topic": "Crop Diseases",
+      "question": "Bacterial wilt affects:",
+      "options": {
+        "A": "Tomatoes",
+        "B": "Millet",
+        "C": "Sorghum",
+        "D": "Cocoa"
+      },
+      "correct_option": "A",
+      "explanation": "Bacterial wilt causes rapid wilting in tomatoes and other solanaceous crops.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG100",
+      "subject": "Agricultural Science",
+      "topic": "Extension Services",
+      "question": "Agricultural extension helps farmers by:",
+      "options": {
+        "A": "Providing information and training",
+        "B": "Producing seeds only",
+        "C": "Building roads",
+        "D": "Fixing market prices"
+      },
+      "correct_option": "A",
+      "explanation": "Extension agents educate farmers on improved practices and technologies.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG101",
+      "subject": "Agricultural Science",
+      "topic": "Soil Science",
+      "question": "Which soil type has the highest water-holding capacity?",
+      "options": {
+        "A": "Sandy soil",
+        "B": "Clay soil",
+        "C": "Loamy soil",
+        "D": "Silty soil"
+      },
+      "correct_option": "B",
+      "explanation": "Clay soils have very fine particles that hold water tightly, giving them the highest water-holding capacity.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG102",
+      "subject": "Agricultural Science",
+      "topic": "Animal Nutrition",
+      "question": "Roughages in animal feed are mainly used to provide:",
+      "options": {
+        "A": "Energy",
+        "B": "Protein",
+        "C": "Fibre",
+        "D": "Minerals"
+      },
+      "correct_option": "C",
+      "explanation": "Roughages are fibrous feeds that aid in digestion and maintain gut health in ruminants.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG103",
+      "subject": "Agricultural Science",
+      "topic": "Crop Production",
+      "question": "Staking is commonly practiced in the cultivation of:",
+      "options": {
+        "A": "Yam",
+        "B": "Maize",
+        "C": "Groundnut",
+        "D": "Rice"
+      },
+      "correct_option": "A",
+      "explanation": "Climbing crops like yam require staking to support their growth and prevent lodging.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG104",
+      "subject": "Agricultural Science",
+      "topic": "Pest Control",
+      "question": "Biological control of pests involves:",
+      "options": {
+        "A": "Using chemical sprays",
+        "B": "Introducing natural predators",
+        "C": "Fertilizer application",
+        "D": "Irrigation"
+      },
+      "correct_option": "B",
+      "explanation": "Biological control uses predators, parasites, or pathogens to reduce pest populations naturally.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG105",
+      "subject": "Agricultural Science",
+      "topic": "Agricultural Economics",
+      "question": "The difference between total revenue and total cost is called:",
+      "options": {
+        "A": "Profit",
+        "B": "Gross margin",
+        "C": "Depreciation",
+        "D": "Liability"
+      },
+      "correct_option": "A",
+      "explanation": "Profit is the financial gain calculated as total revenue minus total cost.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG106",
+      "subject": "Agricultural Science",
+      "topic": "Animal Husbandry",
+      "question": "Debeaking in poultry is done to prevent:",
+      "options": {
+        "A": "Cannibalism",
+        "B": "Egg breakage",
+        "C": "Feather loss",
+        "D": "Disease"
+      },
+      "correct_option": "A",
+      "explanation": "Debeaking reduces aggressive pecking among birds that can lead to cannibalism.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG107",
+      "subject": "Agricultural Science",
+      "topic": "Crop Weeds",
+      "question": "Which of the following is a parasitic weed?",
+      "options": {
+        "A": "Striga",
+        "B": "Nut grass",
+        "C": "Spear grass",
+        "D": "Waterleaf"
+      },
+      "correct_option": "A",
+      "explanation": "Striga attaches to the roots of crops, extracting water and nutrients, which classifies it as a parasitic weed.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG108",
+      "subject": "Agricultural Science",
+      "topic": "Soil Fertility",
+      "question": "Green manures are used to:",
+      "options": {
+        "A": "Add organic matter to the soil",
+        "B": "Kill pests",
+        "C": "Increase soil acidity",
+        "D": "Improve sunlight absorption"
+      },
+      "correct_option": "A",
+      "explanation": "Green manures are grown and ploughed into the soil to improve organic content and fertility.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG109",
+      "subject": "Agricultural Science",
+      "topic": "Farm Management",
+      "question": "The ability of a farmer to combine resources effectively is called:",
+      "options": {
+        "A": "Management",
+        "B": "Marketing",
+        "C": "Budgeting",
+        "D": "Storage"
+      },
+      "correct_option": "A",
+      "explanation": "Farm management involves organizing and using resources efficiently to achieve production goals.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG110",
+      "subject": "Agricultural Science",
+      "topic": "Plant Physiology",
+      "question": "Transpiration in plants occurs mainly through:",
+      "options": {
+        "A": "Stomata",
+        "B": "Roots",
+        "C": "Flowers",
+        "D": "Stem"
+      },
+      "correct_option": "A",
+      "explanation": "Stomata are tiny pores in leaves that allow water vapor to escape during transpiration.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG111",
+      "subject": "Agricultural Science",
+      "topic": "Animal Feeding",
+      "question": "Feeds high in protein are classified as:",
+      "options": {
+        "A": "Concentrates",
+        "B": "Roughages",
+        "C": "Vitamin supplements",
+        "D": "Energy feeds"
+      },
+      "correct_option": "A",
+      "explanation": "Concentrates such as groundnut cake are high in protein and provide essential nutrients for growth.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG112",
+      "subject": "Agricultural Science",
+      "topic": "Farm Power",
+      "question": "The main advantage of using tractors on farms is:",
+      "options": {
+        "A": "High work efficiency",
+        "B": "Low initial cost",
+        "C": "Manual operation",
+        "D": "Reduces soil fertility"
+      },
+      "correct_option": "A",
+      "explanation": "Tractors increase the speed and efficiency of farm operations such as ploughing and transportation.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG113",
+      "subject": "Agricultural Science",
+      "topic": "Crop Protection",
+      "question": "Which insect is a common vector of plant diseases?",
+      "options": {
+        "A": "Aphid",
+        "B": "Earthworm",
+        "C": "Slug",
+        "D": "Grasshopper"
+      },
+      "correct_option": "A",
+      "explanation": "Aphids transmit viral diseases when they feed on the sap of infected plants.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG114",
+      "subject": "Agricultural Science",
+      "topic": "Animal Diseases",
+      "question": "Rinderpest primarily affects:",
+      "options": {
+        "A": "Cattle",
+        "B": "Goats",
+        "C": "Poultry",
+        "D": "Sheep"
+      },
+      "correct_option": "A",
+      "explanation": "Rinderpest is a viral disease that affects cattle and has been eradicated globally.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG115",
+      "subject": "Agricultural Science",
+      "topic": "Soil Conservation",
+      "question": "Planting trees to reduce wind speed is known as:",
+      "options": {
+        "A": "Windbreak",
+        "B": "Mulching",
+        "C": "Terracing",
+        "D": "Fallowing"
+      },
+      "correct_option": "A",
+      "explanation": "Windbreaks reduce wind velocity and help prevent soil erosion in farms.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG116",
+      "subject": "Agricultural Science",
+      "topic": "Fisheries",
+      "question": "Fingerlings are:",
+      "options": {
+        "A": "Young fish",
+        "B": "Adult fish",
+        "C": "Fish eggs",
+        "D": "Fish feed"
+      },
+      "correct_option": "A",
+      "explanation": "Fingerlings are juvenile fish used for stocking ponds or cages for aquaculture.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG117",
+      "subject": "Agricultural Science",
+      "topic": "Crop Production",
+      "question": "Ridging is done to:",
+      "options": {
+        "A": "Improve drainage",
+        "B": "Increase pests",
+        "C": "Compact soil",
+        "D": "Reduce fertility"
+      },
+      "correct_option": "A",
+      "explanation": "Ridging lifts the soil and enhances drainage for crops like yam and cassava.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG118",
+      "subject": "Agricultural Science",
+      "topic": "Animal Husbandry",
+      "question": "Which livestock is primarily reared for wool?",
+      "options": {
+        "A": "Sheep",
+        "B": "Goat",
+        "C": "Cattle",
+        "D": "Pig"
+      },
+      "correct_option": "A",
+      "explanation": "Sheep breeds such as Merino are raised for wool production.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG119",
+      "subject": "Agricultural Science",
+      "topic": "Fertilizers",
+      "question": "Nitrogen deficiency in plants causes:",
+      "options": {
+        "A": "Yellowing of leaves",
+        "B": "Purple leaves",
+        "C": "Root rot",
+        "D": "Flower drop"
+      },
+      "correct_option": "A",
+      "explanation": "Nitrogen is essential for chlorophyll formation; deficiency leads to chlorosis (yellowing).",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG120",
+      "subject": "Agricultural Science",
+      "topic": "Agricultural Finance",
+      "question": "Collateral is required by banks to:",
+      "options": {
+        "A": "Secure a loan",
+        "B": "Increase interest",
+        "C": "Reduce investment",
+        "D": "Increase savings"
+      },
+      "correct_option": "A",
+      "explanation": "Collateral provides security to lenders that a loan will be repaid.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG121",
+      "subject": "Agricultural Science",
+      "topic": "Soil Science",
+      "question": "The most fertile soil type is:",
+      "options": {
+        "A": "Loamy soil",
+        "B": "Clay soil",
+        "C": "Sandy soil",
+        "D": "Rocky soil"
+      },
+      "correct_option": "A",
+      "explanation": "Loamy soil has balanced sand, silt, and clay, making it highly fertile.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG122",
+      "subject": "Agricultural Science",
+      "topic": "Animal Nutrition",
+      "question": "Urea is a good source of:",
+      "options": {
+        "A": "Non-protein nitrogen",
+        "B": "Vitamin A",
+        "C": "Roughage",
+        "D": "Minerals"
+      },
+      "correct_option": "A",
+      "explanation": "Urea provides non-protein nitrogen used by rumen microbes to synthesize protein.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG123",
+      "subject": "Agricultural Science",
+      "topic": "Farm Tools",
+      "question": "A dibber is used for:",
+      "options": {
+        "A": "Making planting holes",
+        "B": "Weeding",
+        "C": "Harvesting crops",
+        "D": "Spraying chemicals"
+      },
+      "correct_option": "A",
+      "explanation": "A dibber is a pointed tool for creating holes for seeds or seedlings.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG124",
+      "subject": "Agricultural Science",
+      "topic": "Crop Diseases",
+      "question": "Powdery mildew commonly affects which crop?",
+      "options": {
+        "A": "Cucumber",
+        "B": "Maize",
+        "C": "Cassava",
+        "D": "Yam"
+      },
+      "correct_option": "A",
+      "explanation": "Powdery mildew is a fungal disease that causes white powdery growth on leaves of cucurbits.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG125",
+      "subject": "Agricultural Science",
+      "topic": "Farm Records",
+      "question": "Recording farm activities helps to:",
+      "options": {
+        "A": "Monitor productivity and costs",
+        "B": "Control pests",
+        "C": "Increase rainfall",
+        "D": "Fertilize soil"
+      },
+      "correct_option": "A",
+      "explanation": "Farm records allow the farmer to track input usage, output, and financial performance.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG126",
+      "subject": "Agricultural Science",
+      "topic": "Soil Conservation",
+      "question": "Terracing is mainly used to prevent:",
+      "options": {
+        "A": "Soil erosion",
+        "B": "Weed growth",
+        "C": "Pest infestation",
+        "D": "Excess moisture"
+      },
+      "correct_option": "A",
+      "explanation": "Terracing reduces the speed of water runoff on slopes, preventing soil erosion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG127",
+      "subject": "Agricultural Science",
+      "topic": "Animal Reproduction",
+      "question": "Artificial insemination is used to:",
+      "options": {
+        "A": "Improve genetic quality",
+        "B": "Feed animals",
+        "C": "Control parasites",
+        "D": "Reduce disease"
+      },
+      "correct_option": "A",
+      "explanation": "Artificial insemination allows farmers to breed animals with superior genetics efficiently.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG128",
+      "subject": "Agricultural Science",
+      "topic": "Crop Production",
+      "question": "Which practice prevents waterlogging in crops?",
+      "options": {
+        "A": "Raised beds",
+        "B": "Over-irrigation",
+        "C": "Broadcasting seeds",
+        "D": "Mulching only"
+      },
+      "correct_option": "A",
+      "explanation": "Raised beds elevate crops above water level, preventing waterlogging and root rot.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG129",
+      "subject": "Agricultural Science",
+      "topic": "Animal Diseases",
+      "question": "Mastitis affects:",
+      "options": {
+        "A": "Cows’ udders",
+        "B": "Sheep wool",
+        "C": "Pigs’ ears",
+        "D": "Goats’ hooves"
+      },
+      "correct_option": "A",
+      "explanation": "Mastitis is an infection of the mammary glands causing swelling and reduced milk production.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG130",
+      "subject": "Agricultural Science",
+      "topic": "Crop Nutrition",
+      "question": "Calcium deficiency in plants leads to:",
+      "options": {
+        "A": "Blossom end rot",
+        "B": "Leaf curl",
+        "C": "Wilting due to drought",
+        "D": "Chlorosis"
+      },
+      "correct_option": "A",
+      "explanation": "Calcium is essential for cell wall formation; deficiency causes blossom-end rot in fruits.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG131",
+      "subject": "Agricultural Science",
+      "topic": "Farm Structures",
+      "question": "Silos are used to:",
+      "options": {
+        "A": "Store grains",
+        "B": "House animals",
+        "C": "Plant seedlings",
+        "D": "Compost farm waste"
+      },
+      "correct_option": "A",
+      "explanation": "Silos provide safe, dry storage for grains and prevent spoilage.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG132",
+      "subject": "Agricultural Science",
+      "topic": "Pest Control",
+      "question": "Which of the following is a mechanical method of pest control?",
+      "options": {
+        "A": "Handpicking insects",
+        "B": "Spraying insecticides",
+        "C": "Biological control",
+        "D": "Using resistant varieties"
+      },
+      "correct_option": "A",
+      "explanation": "Handpicking physically removes pests from crops and is an environmentally friendly method.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG133",
+      "subject": "Agricultural Science",
+      "topic": "Animal Feeding",
+      "question": "Pasture feeding is mainly classified as:",
+      "options": {
+        "A": "Roughage feeding",
+        "B": "Energy concentrate",
+        "C": "Mineral supplement",
+        "D": "Vitamin supplement"
+      },
+      "correct_option": "A",
+      "explanation": "Pastures provide fibrous material necessary for ruminant digestion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG134",
+      "subject": "Agricultural Science",
+      "topic": "Crop Harvesting",
+      "question": "Winnowing is done to:",
+      "options": {
+        "A": "Separate grain from chaff",
+        "B": "Dry crops",
+        "C": "Remove pests",
+        "D": "Store grains"
+      },
+      "correct_option": "A",
+      "explanation": "Winnowing uses wind or air to remove lighter chaff from heavier grains.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG135",
+      "subject": "Agricultural Science",
+      "topic": "Soil Fertility",
+      "question": "Which fertilizer is rich in phosphorus?",
+      "options": {
+        "A": "Single superphosphate",
+        "B": "Urea",
+        "C": "Muriate of potash",
+        "D": "Compost"
+      },
+      "correct_option": "A",
+      "explanation": "Single superphosphate supplies phosphorus, essential for root and flower development.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG136",
+      "subject": "Agricultural Science",
+      "topic": "Animal Housing",
+      "question": "Deep litter system is commonly used in:",
+      "options": {
+        "A": "Poultry houses",
+        "B": "Goat pens",
+        "C": "Cattle barns",
+        "D": "Pigsties"
+      },
+      "correct_option": "A",
+      "explanation": "Deep litter provides bedding material that absorbs droppings and reduces cleaning frequency in poultry.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG137",
+      "subject": "Agricultural Science",
+      "topic": "Crop Production",
+      "question": "Crop rotation helps to:",
+      "options": {
+        "A": "Improve soil fertility and reduce pests",
+        "B": "Increase weeds",
+        "C": "Reduce soil moisture",
+        "D": "Encourage disease"
+      },
+      "correct_option": "A",
+      "explanation": "Rotating crops prevents nutrient depletion and breaks pest and disease cycles.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG138",
+      "subject": "Agricultural Science",
+      "topic": "Animal Diseases",
+      "question": "Anthrax affects mainly:",
+      "options": {
+        "A": "Cattle",
+        "B": "Poultry",
+        "C": "Goats",
+        "D": "Fish"
+      },
+      "correct_option": "A",
+      "explanation": "Anthrax is a bacterial disease causing sudden death in cattle and other livestock.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG139",
+      "subject": "Agricultural Science",
+      "topic": "Farm Tools",
+      "question": "A hoe is primarily used for:",
+      "options": {
+        "A": "Weeding and soil cultivation",
+        "B": "Harvesting crops",
+        "C": "Planting seeds",
+        "D": "Irrigation"
+      },
+      "correct_option": "A",
+      "explanation": "Hoes loosen soil and remove weeds efficiently in crop fields.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG140",
+      "subject": "Agricultural Science",
+      "topic": "Animal Reproduction",
+      "question": "Heat detection in animals helps to:",
+      "options": {
+        "A": "Time breeding accurately",
+        "B": "Feed animals",
+        "C": "Prevent disease",
+        "D": "Increase fat"
+      },
+      "correct_option": "A",
+      "explanation": "Detecting estrus ensures successful artificial or natural mating for reproduction.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG141",
+      "subject": "Agricultural Science",
+      "topic": "Fisheries",
+      "question": "Aeration in fish ponds is important to:",
+      "options": {
+        "A": "Increase oxygen levels",
+        "B": "Remove predators",
+        "C": "Provide feed",
+        "D": "Control weeds"
+      },
+      "correct_option": "A",
+      "explanation": "Aeration maintains dissolved oxygen in water necessary for fish survival.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG142",
+      "subject": "Agricultural Science",
+      "topic": "Crop Nutrition",
+      "question": "Magnesium deficiency in plants causes:",
+      "options": {
+        "A": "Interveinal chlorosis",
+        "B": "Root rot",
+        "C": "Poor flowering",
+        "D": "Wilting only"
+      },
+      "correct_option": "A",
+      "explanation": "Magnesium is part of chlorophyll; deficiency causes yellowing between leaf veins.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG143",
+      "subject": "Agricultural Science",
+      "topic": "Farm Management",
+      "question": "Budgeting on a farm helps to:",
+      "options": {
+        "A": "Plan and control expenditure",
+        "B": "Increase rainfall",
+        "C": "Reduce pests",
+        "D": "Improve soil fertility"
+      },
+      "correct_option": "A",
+      "explanation": "Budgets guide farmers to allocate resources efficiently and monitor costs.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG144",
+      "subject": "Agricultural Science",
+      "topic": "Crop Protection",
+      "question": "Chemical control of weeds involves:",
+      "options": {
+        "A": "Using herbicides",
+        "B": "Handpicking",
+        "C": "Mulching",
+        "D": "Crop rotation"
+      },
+      "correct_option": "A",
+      "explanation": "Herbicides are chemicals applied to kill or inhibit weeds.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG145",
+      "subject": "Agricultural Science",
+      "topic": "Animal Nutrition",
+      "question": "Salt licks are provided to animals to supply:",
+      "options": {
+        "A": "Minerals",
+        "B": "Protein",
+        "C": "Energy",
+        "D": "Vitamins"
+      },
+      "correct_option": "A",
+      "explanation": "Salt licks provide essential minerals such as sodium and chlorine for livestock health.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG146",
+      "subject": "Agricultural Science",
+      "topic": "Soil Science",
+      "question": "Leaching of soil nutrients is caused by:",
+      "options": {
+        "A": "Excessive rainfall",
+        "B": "Drought",
+        "C": "Mulching",
+        "D": "Irrigation"
+      },
+      "correct_option": "A",
+      "explanation": "Heavy rainfall washes away soluble nutrients from the soil, reducing fertility.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG147",
+      "subject": "Agricultural Science",
+      "topic": "Animal Diseases",
+      "question": "Coccidiosis mainly affects:",
+      "options": {
+        "A": "Poultry",
+        "B": "Cattle",
+        "C": "Goats",
+        "D": "Fish"
+      },
+      "correct_option": "A",
+      "explanation": "Coccidiosis is a parasitic disease causing diarrhea and poor growth in young birds.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG148",
+      "subject": "Agricultural Science",
+      "topic": "Crop Production",
+      "question": "Spacing of crops helps to:",
+      "options": {
+        "A": "Reduce competition for nutrients",
+        "B": "Increase pests",
+        "C": "Compact soil",
+        "D": "Reduce sunlight"
+      },
+      "correct_option": "A",
+      "explanation": "Proper spacing ensures each plant receives adequate nutrients, water, and sunlight.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG149",
+      "subject": "Agricultural Science",
+      "topic": "Farm Power",
+      "question": "Animal power is commonly used for:",
+      "options": {
+        "A": "Ploughing",
+        "B": "Irrigation",
+        "C": "Spraying pesticides",
+        "D": "Harvesting rice only"
+      },
+      "correct_option": "A",
+      "explanation": "Animals like oxen and horses are used to pull ploughs for soil preparation.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG150",
+      "subject": "Agricultural Science",
+      "topic": "Fertilizers",
+      "question": "Potassium in plants mainly helps in:",
+      "options": {
+        "A": "Water regulation and enzyme activation",
+        "B": "Nitrogen fixation",
+        "C": "Root elongation only",
+        "D": "Chlorophyll formation"
+      },
+      "correct_option": "A",
+      "explanation": "Potassium is vital for water balance, enzyme activation, and overall plant health.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG151",
+      "subject": "Agricultural Science",
+      "topic": "Crop Storage",
+      "question": "Grain moisture content should be reduced before storage to prevent:",
+      "options": {
+        "A": "Fungal growth",
+        "B": "Fertilizer loss",
+        "C": "Animal growth",
+        "D": "Soil erosion"
+      },
+      "correct_option": "A",
+      "explanation": "High moisture in stored grains encourages fungal growth, reducing quality and yield.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG152",
+      "subject": "Agricultural Science",
+      "topic": "Soil Science",
+      "question": "Soil pH measures the:",
+      "options": {
+        "A": "Acidity or alkalinity of soil",
+        "B": "Water content",
+        "C": "Nitrogen content",
+        "D": "Texture"
+      },
+      "correct_option": "A",
+      "explanation": "Soil pH indicates how acidic or alkaline the soil is, which affects nutrient availability.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG153",
+      "subject": "Agricultural Science",
+      "topic": "Plant Propagation",
+      "question": "Grafting is a method of:",
+      "options": {
+        "A": "Asexual propagation",
+        "B": "Sexual propagation",
+        "C": "Seed propagation",
+        "D": "Natural propagation"
+      },
+      "correct_option": "A",
+      "explanation": "Grafting combines parts of two plants to produce a new plant genetically identical to the parent.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG154",
+      "subject": "Agricultural Science",
+      "topic": "Animal Reproduction",
+      "question": "Gestation period refers to the:",
+      "options": {
+        "A": "Time between fertilization and birth",
+        "B": "Time between weaning",
+        "C": "Time between feeding",
+        "D": "Time of pasture rotation"
+      },
+      "correct_option": "A",
+      "explanation": "Gestation period is the length of pregnancy in animals from fertilization to birth.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG155",
+      "subject": "Agricultural Science",
+      "topic": "Crop Diseases",
+      "question": "Late blight commonly affects which crop?",
+      "options": {
+        "A": "Potatoes",
+        "B": "Maize",
+        "C": "Sorghum",
+        "D": "Rice"
+      },
+      "correct_option": "A",
+      "explanation": "Late blight, caused by Phytophthora infestans, is a serious disease of potato and tomato crops.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG156",
+      "subject": "Agricultural Science",
+      "topic": "Soil Fertility",
+      "question": "Leguminous plants improve soil by:",
+      "options": {
+        "A": "Fixing nitrogen",
+        "B": "Removing nitrogen",
+        "C": "Increasing acidity",
+        "D": "Decreasing organic matter"
+      },
+      "correct_option": "A",
+      "explanation": "Legumes have symbiotic bacteria in root nodules that fix atmospheric nitrogen into the soil.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG157",
+      "subject": "Agricultural Science",
+      "topic": "Livestock Management",
+      "question": "Deworming animals prevents:",
+      "options": {
+        "A": "Internal parasite infestation",
+        "B": "Fungal infections",
+        "C": "External parasites",
+        "D": "Lameness"
+      },
+      "correct_option": "A",
+      "explanation": "Deworming kills intestinal worms, which can reduce growth and productivity in livestock.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG158",
+      "subject": "Agricultural Science",
+      "topic": "Farm Tools",
+      "question": "A sickle is used for:",
+      "options": {
+        "A": "Cutting crops",
+        "B": "Ploughing soil",
+        "C": "Weeding",
+        "D": "Harvesting roots only"
+      },
+      "correct_option": "A",
+      "explanation": "A sickle is a curved hand tool used for cutting crops like grass or cereal crops.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG159",
+      "subject": "Agricultural Science",
+      "topic": "Animal Feeding",
+      "question": "Concentrates are fed to animals to:",
+      "options": {
+        "A": "Provide energy and protein",
+        "B": "Increase roughage",
+        "C": "Reduce fat",
+        "D": "Provide only minerals"
+      },
+      "correct_option": "A",
+      "explanation": "Concentrates are nutrient-dense feeds high in energy and protein for growth and production.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG160",
+      "subject": "Agricultural Science",
+      "topic": "Crop Harvesting",
+      "question": "Threshing is the process of:",
+      "options": {
+        "A": "Separating grain from the chaff",
+        "B": "Planting seeds",
+        "C": "Irrigation",
+        "D": "Pest control"
+      },
+      "correct_option": "A",
+      "explanation": "Threshing separates edible grains from the husks or chaff after harvest.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG161",
+      "subject": "Agricultural Science",
+      "topic": "Soil Conservation",
+      "question": "Contour farming helps to:",
+      "options": {
+        "A": "Reduce soil erosion",
+        "B": "Increase water loss",
+        "C": "Increase runoff",
+        "D": "Reduce soil fertility"
+      },
+      "correct_option": "A",
+      "explanation": "Planting along natural contours reduces water runoff and soil erosion.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG162",
+      "subject": "Agricultural Science",
+      "topic": "Crop Nutrition",
+      "question": "Potassium deficiency in plants causes:",
+      "options": {
+        "A": "Chlorosis and weak stems",
+        "B": "Overgrowth",
+        "C": "Excess leaves",
+        "D": "Flower failure only"
+      },
+      "correct_option": "A",
+      "explanation": "Potassium is vital for enzyme activation and water regulation; its deficiency causes weak stems and yellowing.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG163",
+      "subject": "Agricultural Science",
+      "topic": "Animal Diseases",
+      "question": "Newcastle disease affects:",
+      "options": {
+        "A": "Poultry",
+        "B": "Cattle",
+        "C": "Goats",
+        "D": "Sheep"
+      },
+      "correct_option": "A",
+      "explanation": "Newcastle disease is a viral infection that causes high mortality in poultry.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG164",
+      "subject": "Agricultural Science",
+      "topic": "Crop Protection",
+      "question": "Mulching helps to:",
+      "options": {
+        "A": "Conserve soil moisture",
+        "B": "Increase pests",
+        "C": "Remove nutrients",
+        "D": "Reduce fertility"
+      },
+      "correct_option": "A",
+      "explanation": "Mulching with plant material reduces evaporation and maintains soil moisture.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG165",
+      "subject": "Agricultural Science",
+      "topic": "Farm Structures",
+      "question": "A greenhouse is used for:",
+      "options": {
+        "A": "Controlled crop production",
+        "B": "Animal housing",
+        "C": "Storing grains",
+        "D": "Composting"
+      },
+      "correct_option": "A",
+      "explanation": "Greenhouses create controlled environments for growing plants irrespective of external climate.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG166",
+      "subject": "Agricultural Science",
+      "topic": "Fisheries",
+      "question": "Fish fry are:",
+      "options": {
+        "A": "Young fish",
+        "B": "Adult fish",
+        "C": "Eggs",
+        "D": "Fish feed"
+      },
+      "correct_option": "A",
+      "explanation": "Fish fry are newly hatched fish used to stock ponds or cages.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG167",
+      "subject": "Agricultural Science",
+      "topic": "Crop Pests",
+      "question": "Locusts damage crops by:",
+      "options": {
+        "A": "Chewing leaves and stems",
+        "B": "Sucking sap",
+        "C": "Spreading fungi",
+        "D": "Root damage only"
+      },
+      "correct_option": "A",
+      "explanation": "Locusts are destructive insects that devour foliage and stems of crops.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG168",
+      "subject": "Agricultural Science",
+      "topic": "Animal Housing",
+      "question": "Ventilation in animal houses is important to:",
+      "options": {
+        "A": "Reduce heat and ammonia",
+        "B": "Increase disease",
+        "C": "Reduce growth",
+        "D": "Increase humidity"
+      },
+      "correct_option": "A",
+      "explanation": "Good ventilation removes excess heat, moisture, and harmful gases to improve animal health.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG169",
+      "subject": "Agricultural Science",
+      "topic": "Fertilizers",
+      "question": "Phosphorus deficiency causes:",
+      "options": {
+        "A": "Poor root development",
+        "B": "Yellowing of leaves",
+        "C": "Excess fruiting",
+        "D": "Leaf curling"
+      },
+      "correct_option": "A",
+      "explanation": "Phosphorus is essential for root development and energy transfer; deficiency stunts growth.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG170",
+      "subject": "Agricultural Science",
+      "topic": "Farm Records",
+      "question": "Labour records help the farmer to:",
+      "options": {
+        "A": "Track work and cost",
+        "B": "Predict rainfall",
+        "C": "Determine soil type",
+        "D": "Check disease"
+      },
+      "correct_option": "A",
+      "explanation": "Labour records monitor the workforce, hours worked, and associated costs for effective management.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG171",
+      "subject": "Agricultural Science",
+      "topic": "Crop Weeds",
+      "question": "Parasitic weeds get their nutrients from:",
+      "options": {
+        "A": "Host plants",
+        "B": "Soil only",
+        "C": "Sunlight only",
+        "D": "Air only"
+      },
+      "correct_option": "A",
+      "explanation": "Parasitic weeds like Striga attach to host roots to extract water and nutrients.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG172",
+      "subject": "Agricultural Science",
+      "topic": "Animal Nutrition",
+      "question": "Minerals in animal feed are important for:",
+      "options": {
+        "A": "Bone formation and metabolism",
+        "B": "Only growth",
+        "C": "Colour of feathers only",
+        "D": "Digestion only"
+      },
+      "correct_option": "A",
+      "explanation": "Minerals like calcium and phosphorus are vital for bones, teeth, and metabolic processes.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG173",
+      "subject": "Agricultural Science",
+      "topic": "Crop Production",
+      "question": "Earthing-up of crops like yam is done to:",
+      "options": {
+        "A": "Support stems and tubers",
+        "B": "Reduce soil moisture",
+        "C": "Remove weeds only",
+        "D": "Increase pests"
+      },
+      "correct_option": "A",
+      "explanation": "Earthing-up provides support, prevents tuber exposure, and controls weeds.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG174",
+      "subject": "Agricultural Science",
+      "topic": "Pest Control",
+      "question": "Rodent control in farms is important because rodents:",
+      "options": {
+        "A": "Destroy crops and stored products",
+        "B": "Improve soil",
+        "C": "Increase pollination",
+        "D": "Provide manure"
+      },
+      "correct_option": "A",
+      "explanation": "Rodents consume and contaminate stored grains and young crops, leading to losses.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG175",
+      "subject": "Agricultural Science",
+      "topic": "Livestock Management",
+      "question": "Supplementary feeding is provided to:",
+      "options": {
+        "A": "Enhance growth and production",
+        "B": "Reduce labour",
+        "C": "Increase disease",
+        "D": "Prevent mating"
+      },
+      "correct_option": "A",
+      "explanation": "Supplementary feeds provide additional nutrients not available in natural pastures.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG176",
+      "subject": "Agricultural Science",
+      "topic": "Animal Husbandry",
+      "question": "Castration in male animals is done to:",
+      "options": {
+        "A": "Control breeding and improve meat quality",
+        "B": "Increase milk yield",
+        "C": "Prevent disease",
+        "D": "Enhance growth hormone"
+      },
+      "correct_option": "A",
+      "explanation": "Castration prevents unwanted mating and often improves meat quality due to reduced aggressive behavior.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG177",
+      "subject": "Agricultural Science",
+      "topic": "Crop Storage",
+      "question": "Hermetic storage is used to:",
+      "options": {
+        "A": "Prevent pest infestation without chemicals",
+        "B": "Increase moisture content",
+        "C": "Improve soil fertility",
+        "D": "Accelerate fermentation"
+      },
+      "correct_option": "A",
+      "explanation": "Hermetic storage creates airtight conditions that kill insects and prevent fungal growth naturally.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG178",
+      "subject": "Agricultural Science",
+      "topic": "Fisheries",
+      "question": "Overstocking in fish ponds causes:",
+      "options": {
+        "A": "Low oxygen and poor growth",
+        "B": "Faster growth",
+        "C": "Increase fish size only",
+        "D": "Improved water quality"
+      },
+      "correct_option": "A",
+      "explanation": "Too many fish in a pond deplete oxygen, reduce growth, and increase disease susceptibility.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG179",
+      "subject": "Agricultural Science",
+      "topic": "Crop Production",
+      "question": "Broadcasting seeds refers to:",
+      "options": {
+        "A": "Scattering seeds uniformly on the soil",
+        "B": "Planting seeds in holes",
+        "C": "Using raised beds",
+        "D": "Transplanting seedlings"
+      },
+      "correct_option": "A",
+      "explanation": "Broadcasting spreads seeds evenly on the soil surface for germination, often used in cereals.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG180",
+      "subject": "Agricultural Science",
+      "topic": "Animal Nutrition",
+      "question": "Silage is prepared primarily for:",
+      "options": {
+        "A": "Ruminant feeding during dry season",
+        "B": "Poultry feeding",
+        "C": "Mineral supplementation",
+        "D": "Energy feeds only"
+      },
+      "correct_option": "A",
+      "explanation": "Silage is fermented forage stored to feed cattle and sheep when fresh pasture is unavailable.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG181",
+      "subject": "Agricultural Science",
+      "topic": "Soil Conservation",
+      "question": "Cover cropping is practiced to:",
+      "options": {
+        "A": "Protect soil from erosion",
+        "B": "Attract pests",
+        "C": "Increase salinity",
+        "D": "Reduce fertility"
+      },
+      "correct_option": "A",
+      "explanation": "Cover crops shield the soil from rain impact and wind, reducing erosion and maintaining structure.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG182",
+      "subject": "Agricultural Science",
+      "topic": "Farm Tools",
+      "question": "A spade is mainly used for:",
+      "options": {
+        "A": "Digging soil",
+        "B": "Cutting crops",
+        "C": "Irrigation",
+        "D": "Weeding"
+      },
+      "correct_option": "A",
+      "explanation": "Spades are used to dig and loosen soil for planting or landscaping purposes.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG183",
+      "subject": "Agricultural Science",
+      "topic": "Crop Diseases",
+      "question": "Cassava mosaic disease is caused by:",
+      "options": {
+        "A": "Virus",
+        "B": "Bacteria",
+        "C": "Fungus",
+        "D": "Nematode"
+      },
+      "correct_option": "A",
+      "explanation": "Cassava mosaic disease is viral and causes leaf distortion, reducing yield.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG184",
+      "subject": "Agricultural Science",
+      "topic": "Animal Reproduction",
+      "question": "Semen collection in artificial insemination is done using:",
+      "options": {
+        "A": "Artificial vagina",
+        "B": "Milking machine",
+        "C": "Feeding trough",
+        "D": "Incubator"
+      },
+      "correct_option": "A",
+      "explanation": "An artificial vagina collects semen from male animals for controlled breeding.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG185",
+      "subject": "Agricultural Science",
+      "topic": "Crop Protection",
+      "question": "Cultural control of weeds involves:",
+      "options": {
+        "A": "Crop rotation and timely weeding",
+        "B": "Herbicide application",
+        "C": "Biological agents",
+        "D": "Irrigation only"
+      },
+      "correct_option": "A",
+      "explanation": "Cultural methods manipulate farming practices to reduce weed infestation.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG186",
+      "subject": "Agricultural Science",
+      "topic": "Livestock Management",
+      "question": "Farrowing refers to:",
+      "options": {
+        "A": "Giving birth in pigs",
+        "B": "Sheep shearing",
+        "C": "Calf feeding",
+        "D": "Cattle castration"
+      },
+      "correct_option": "A",
+      "explanation": "Farrowing is the process of sows giving birth to piglets.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG187",
+      "subject": "Agricultural Science",
+      "topic": "Soil Science",
+      "question": "Loam soil is ideal for agriculture because it:",
+      "options": {
+        "A": "Has good water retention and drainage",
+        "B": "Dries very quickly",
+        "C": "Is rocky",
+        "D": "Retains too much water"
+      },
+      "correct_option": "A",
+      "explanation": "Loam combines sand, silt, and clay, making it fertile with optimal drainage and moisture retention.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG188",
+      "subject": "Agricultural Science",
+      "topic": "Animal Nutrition",
+      "question": "Minerals like calcium and phosphorus are important for:",
+      "options": {
+        "A": "Bone and teeth formation",
+        "B": "Feather color",
+        "C": "Fur texture",
+        "D": "Digestive enzymes only"
+      },
+      "correct_option": "A",
+      "explanation": "Calcium and phosphorus are essential for skeletal development and maintenance in livestock.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG189",
+      "subject": "Agricultural Science",
+      "topic": "Crop Production",
+      "question": "Earthing-up of yam plants prevents:",
+      "options": {
+        "A": "Tubers exposure and pest attack",
+        "B": "Leaf yellowing",
+        "C": "Flower drop",
+        "D": "Root rot"
+      },
+      "correct_option": "A",
+      "explanation": "Covering the soil around yam stems protects tubers from sunlight, pests, and disease.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG190",
+      "subject": "Agricultural Science",
+      "topic": "Pest Control",
+      "question": "Mechanical pest control involves:",
+      "options": {
+        "A": "Traps, barriers, and handpicking",
+        "B": "Herbicides",
+        "C": "Fertilizers",
+        "D": "Biological agents"
+      },
+      "correct_option": "A",
+      "explanation": "Mechanical methods use physical means to remove or control pests without chemicals.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG191",
+      "subject": "Agricultural Science",
+      "topic": "Animal Diseases",
+      "question": "Foot and mouth disease affects:",
+      "options": {
+        "A": "Cattle, sheep, and goats",
+        "B": "Poultry",
+        "C": "Fish",
+        "D": "Insects"
+      },
+      "correct_option": "A",
+      "explanation": "Foot and mouth disease is a viral disease causing blisters on hooves and mouth of cloven-hoofed animals.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG192",
+      "subject": "Agricultural Science",
+      "topic": "Crop Storage",
+      "question": "Fumigation is done to:",
+      "options": {
+        "A": "Control storage pests",
+        "B": "Increase water content",
+        "C": "Improve taste",
+        "D": "Fertilize crops"
+      },
+      "correct_option": "A",
+      "explanation": "Fumigation uses chemical gases to kill insects and rodents in stored grains.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG193",
+      "subject": "Agricultural Science",
+      "topic": "Farm Management",
+      "question": "Diversification in farming reduces:",
+      "options": {
+        "A": "Risk of total loss",
+        "B": "Labour costs",
+        "C": "Soil fertility",
+        "D": "Irrigation needs"
+      },
+      "correct_option": "A",
+      "explanation": "Growing different crops and livestock reduces dependence on a single enterprise, lowering financial risk.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG194",
+      "subject": "Agricultural Science",
+      "topic": "Crop Nutrition",
+      "question": "Nitrogen is essential for plants because it:",
+      "options": {
+        "A": "Promotes leaf growth",
+        "B": "Increases root color",
+        "C": "Reduces flowering",
+        "D": "Prevents pests only"
+      },
+      "correct_option": "A",
+      "explanation": "Nitrogen is a key component of chlorophyll and proteins, promoting vegetative growth.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG195",
+      "subject": "Agricultural Science",
+      "topic": "Livestock Management",
+      "question": "Vaccination in animals is done to:",
+      "options": {
+        "A": "Prevent disease",
+        "B": "Increase growth only",
+        "C": "Control reproduction",
+        "D": "Improve milk taste"
+      },
+      "correct_option": "A",
+      "explanation": "Vaccines stimulate immunity to prevent outbreaks of infectious diseases.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG196",
+      "subject": "Agricultural Science",
+      "topic": "Crop Harvesting",
+      "question": "Threshing is done to:",
+      "options": {
+        "A": "Separate grain from stalk or chaff",
+        "B": "Plant seeds",
+        "C": "Irrigate crops",
+        "D": "Apply fertilizer"
+      },
+      "correct_option": "A",
+      "explanation": "Threshing loosens edible parts of crops like cereals from husks and stalks.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG197",
+      "subject": "Agricultural Science",
+      "topic": "Soil Science",
+      "question": "Soil texture is determined by:",
+      "options": {
+        "A": "Proportions of sand, silt, and clay",
+        "B": "Soil color",
+        "C": "Fertility only",
+        "D": "Soil depth"
+      },
+      "correct_option": "A",
+      "explanation": "Soil texture affects water retention, drainage, and nutrient availability.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG198",
+      "subject": "Agricultural Science",
+      "topic": "Crop Protection",
+      "question": "Trap crops are used to:",
+      "options": {
+        "A": "Attract pests away from main crops",
+        "B": "Improve soil fertility",
+        "C": "Increase yield directly",
+        "D": "Reduce water loss"
+      },
+      "correct_option": "A",
+      "explanation": "Trap crops lure pests, preventing them from attacking valuable main crops.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG199",
+      "subject": "Agricultural Science",
+      "topic": "Animal Housing",
+      "question": "Good drainage in animal houses prevents:",
+      "options": {
+        "A": "Ammonia buildup and diseases",
+        "B": "Feed spoilage",
+        "C": "Water contamination",
+        "D": "Feather loss"
+      },
+      "correct_option": "A",
+      "explanation": "Proper drainage removes urine and water, reducing ammonia and bacterial growth.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG200",
+      "subject": "Agricultural Science",
+      "topic": "Farm Tools",
+      "question": "A wheelbarrow is used for:",
+      "options": {
+        "A": "Transporting farm produce and materials",
+        "B": "Irrigating crops",
+        "C": "Cutting grass",
+        "D": "Mixing fertilizer only"
+      },
+      "correct_option": "A",
+      "explanation": "Wheelbarrows allow easy transportation of heavy materials such as soil, fertilizer, and harvested crops.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG201",
+      "subject": "Agricultural Science",
+      "topic": "Animal Nutrition",
+      "question": "Roughages are essential in ruminant diets to:",
+      "options": {
+        "A": "Aid digestion and stimulate chewing",
+        "B": "Provide vitamins only",
+        "C": "Prevent reproduction",
+        "D": "Increase disease susceptibility"
+      },
+      "correct_option": "A",
+      "explanation": "Roughages like hay provide fiber necessary for proper rumen function and chewing activity.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG202",
+      "subject": "Agricultural Science",
+      "topic": "Crop Production",
+      "question": "Intercropping is beneficial because it:",
+      "options": {
+        "A": "Reduces pest infestation and improves soil fertility",
+        "B": "Reduces crop diversity",
+        "C": "Increases soil erosion",
+        "D": "Limits sunlight"
+      },
+      "correct_option": "A",
+      "explanation": "Growing two or more crops together helps control pests and can enhance soil nutrients through complementary growth.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG203",
+      "subject": "Agricultural Science",
+      "topic": "Soil Fertility",
+      "question": "Organic fertilizers improve soil by:",
+      "options": {
+        "A": "Adding nutrients and improving structure",
+        "B": "Reducing microbial activity",
+        "C": "Increasing acidity only",
+        "D": "Decreasing water retention"
+      },
+      "correct_option": "A",
+      "explanation": "Compost and manure enrich the soil with nutrients and enhance its texture and water-holding capacity.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG204",
+      "subject": "Agricultural Science",
+      "topic": "Crop Diseases",
+      "question": "Late blight in tomatoes is caused by:",
+      "options": {
+        "A": "Fungus",
+        "B": "Virus",
+        "C": "Bacteria",
+        "D": "Nematode"
+      },
+      "correct_option": "A",
+      "explanation": "Late blight is a fungal disease that causes dark lesions on leaves, stems, and fruits, reducing yield.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG205",
+      "subject": "Agricultural Science",
+      "topic": "Animal Reproduction",
+      "question": "Estrus synchronization in livestock is done to:",
+      "options": {
+        "A": "Enable planned breeding",
+        "B": "Increase milk only",
+        "C": "Control feed intake",
+        "D": "Reduce diseases"
+      },
+      "correct_option": "A",
+      "explanation": "Synchronizing estrus allows farmers to breed animals at the same time for management efficiency.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG206",
+      "subject": "Agricultural Science",
+      "topic": "Crop Nutrition",
+      "question": "Deficiency of potassium in plants leads to:",
+      "options": {
+        "A": "Weak stems and leaf edge burn",
+        "B": "Excessive leaf growth",
+        "C": "Fungal resistance",
+        "D": "Poor root penetration only"
+      },
+      "correct_option": "A",
+      "explanation": "Potassium regulates water and enzyme activity; deficiency causes weak stems and leaf scorching.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG207",
+      "subject": "Agricultural Science",
+      "topic": "Farm Management",
+      "question": "Record keeping in farming helps to:",
+      "options": {
+        "A": "Assess farm performance and plan effectively",
+        "B": "Increase rainfall",
+        "C": "Reduce pests automatically",
+        "D": "Fertilize crops"
+      },
+      "correct_option": "A",
+      "explanation": "Keeping accurate records allows monitoring of inputs, outputs, and financial performance for better decisions.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG208",
+      "subject": "Agricultural Science",
+      "topic": "Animal Housing",
+      "question": "Ventilation in animal houses prevents:",
+      "options": {
+        "A": "Ammonia buildup and respiratory problems",
+        "B": "Feed shortage",
+        "C": "Water contamination",
+        "D": "Fertility issues"
+      },
+      "correct_option": "A",
+      "explanation": "Proper airflow removes harmful gases and reduces humidity, improving animal health.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG209",
+      "subject": "Agricultural Science",
+      "topic": "Crop Storage",
+      "question": "Sun drying is used for:",
+      "options": {
+        "A": "Reducing moisture content of grains",
+        "B": "Planting seeds",
+        "C": "Increasing grain weight",
+        "D": "Fertilizing crops"
+      },
+      "correct_option": "A",
+      "explanation": "Sun drying removes excess moisture, preventing mold and prolonging storage life.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG210",
+      "subject": "Agricultural Science",
+      "topic": "Pest Control",
+      "question": "Botanical pesticides are derived from:",
+      "options": {
+        "A": "Plants",
+        "B": "Minerals",
+        "C": "Chemicals only",
+        "D": "Water"
+      },
+      "correct_option": "A",
+      "explanation": "Botanical pesticides use plant extracts like neem to control pests naturally and safely.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG211",
+      "subject": "Agricultural Science",
+      "topic": "Animal Nutrition",
+      "question": "Legumes in livestock feed provide:",
+      "options": {
+        "A": "High protein content",
+        "B": "Energy only",
+        "C": "Vitamins exclusively",
+        "D": "Minerals exclusively"
+      },
+      "correct_option": "A",
+      "explanation": "Leguminous feeds such as soybean and groundnut cake supply protein necessary for growth and milk production.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG212",
+      "subject": "Agricultural Science",
+      "topic": "Crop Protection",
+      "question": "Mulching helps to:",
+      "options": {
+        "A": "Conserve soil moisture and suppress weeds",
+        "B": "Increase pest infestation",
+        "C": "Reduce soil fertility",
+        "D": "Increase rainfall only"
+      },
+      "correct_option": "A",
+      "explanation": "Covering soil with mulch reduces evaporation, controls weeds, and improves soil organic matter.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG213",
+      "subject": "Agricultural Science",
+      "topic": "Farm Power",
+      "question": "Using oxen for ploughing is classified as:",
+      "options": {
+        "A": "Animal power",
+        "B": "Mechanical power",
+        "C": "Manual power",
+        "D": "Solar power"
+      },
+      "correct_option": "A",
+      "explanation": "Oxen are draft animals used to pull ploughs and perform other farm tasks.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG214",
+      "subject": "Agricultural Science",
+      "topic": "Crop Diseases",
+      "question": "Maize streak virus causes:",
+      "options": {
+        "A": "Yellow streaks on leaves",
+        "B": "Root rot",
+        "C": "Stem breakage",
+        "D": "Flower loss"
+      },
+      "correct_option": "A",
+      "explanation": "Maize streak virus produces chlorotic streaks on leaves, reducing photosynthesis and yield.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG215",
+      "subject": "Agricultural Science",
+      "topic": "Animal Reproduction",
+      "question": "Parturition in livestock refers to:",
+      "options": {
+        "A": "Giving birth",
+        "B": "Milk production",
+        "C": "Castration",
+        "D": "Feeding"
+      },
+      "correct_option": "A",
+      "explanation": "Parturition is the process by which female animals deliver their young.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG216",
+      "subject": "Agricultural Science",
+      "topic": "Crop Nutrition",
+      "question": "Sulfur deficiency in plants causes:",
+      "options": {
+        "A": "Yellowing of young leaves",
+        "B": "Purple leaves",
+        "C": "Root swelling",
+        "D": "Stem rot"
+      },
+      "correct_option": "A",
+      "explanation": "Sulfur is required for chlorophyll formation; deficiency leads to chlorosis in young leaves.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG217",
+      "subject": "Agricultural Science",
+      "topic": "Crop Production",
+      "question": "Ridge planting is suitable for:",
+      "options": {
+        "A": "Tubers like yam and cassava",
+        "B": "Leafy vegetables only",
+        "C": "Rice paddies exclusively",
+        "D": "Maize alone"
+      },
+      "correct_option": "A",
+      "explanation": "Ridges allow proper drainage and tuber development for root crops.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG218",
+      "subject": "Agricultural Science",
+      "topic": "Livestock Management",
+      "question": "Silage feeding is important during:",
+      "options": {
+        "A": "Dry season when pasture is limited",
+        "B": "Rainy season only",
+        "C": "Breeding only",
+        "D": "Weaning only"
+      },
+      "correct_option": "A",
+      "explanation": "Stored silage provides feed when fresh pasture is unavailable during dry periods.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG219",
+      "subject": "Agricultural Science",
+      "topic": "Farm Management",
+      "question": "Crop rotation helps to:",
+      "options": {
+        "A": "Reduce soil depletion and pest cycles",
+        "B": "Increase weed growth",
+        "C": "Reduce rainfall",
+        "D": "Increase pest infestation"
+      },
+      "correct_option": "A",
+      "explanation": "Alternating crops improves soil fertility and breaks pest and disease life cycles.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG220",
+      "subject": "Agricultural Science",
+      "topic": "Animal Diseases",
+      "question": "Newcastle disease affects mainly:",
+      "options": {
+        "A": "Poultry",
+        "B": "Cattle",
+        "C": "Sheep",
+        "D": "Goats"
+      },
+      "correct_option": "A",
+      "explanation": "Newcastle disease is a viral infection causing respiratory, digestive, and nervous symptoms in birds.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG221",
+      "subject": "Agricultural Science",
+      "topic": "Crop Storage",
+      "question": "Proper ventilation in storage prevents:",
+      "options": {
+        "A": "Moisture buildup and mold",
+        "B": "Seed growth",
+        "C": "Rodent infestation",
+        "D": "Fertilizer loss"
+      },
+      "correct_option": "A",
+      "explanation": "Good airflow reduces humidity, preventing spoilage and fungal growth.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG222",
+      "subject": "Agricultural Science",
+      "topic": "Soil Fertility",
+      "question": "Leguminous crops improve soil fertility by:",
+      "options": {
+        "A": "Fixing atmospheric nitrogen",
+        "B": "Absorbing water",
+        "C": "Increasing acidity",
+        "D": "Reducing humus"
+      },
+      "correct_option": "A",
+      "explanation": "Legumes form symbiotic relationships with rhizobia bacteria to convert atmospheric nitrogen into usable forms.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG223",
+      "subject": "Agricultural Science",
+      "topic": "Crop Diseases",
+      "question": "Rust disease is caused by:",
+      "options": {
+        "A": "Fungi",
+        "B": "Bacteria",
+        "C": "Virus",
+        "D": "Nematodes"
+      },
+      "correct_option": "A",
+      "explanation": "Rust is a fungal disease that forms orange or brown pustules on leaves, reducing photosynthesis.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG224",
+      "subject": "Agricultural Science",
+      "topic": "Farm Tools",
+      "question": "A rake is used for:",
+      "options": {
+        "A": "Leveling soil and gathering debris",
+        "B": "Cutting grass",
+        "C": "Irrigating",
+        "D": "Weeding only"
+      },
+      "correct_option": "A",
+      "explanation": "Rakes are used to prepare seedbeds, level soil, and collect plant debris.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG225",
+      "subject": "Agricultural Science",
+      "topic": "Animal Nutrition",
+      "question": "Molasses in animal feed provides mainly:",
+      "options": {
+        "A": "Energy",
+        "B": "Protein",
+        "C": "Minerals",
+        "D": "Vitamins"
+      },
+      "correct_option": "A",
+      "explanation": "Molasses is high in sugar, providing a quick energy source for livestock.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG226",
+      "subject": "Agricultural Science",
+      "topic": "Crop Production",
+      "question": "Pruning of plants helps to:",
+      "options": {
+        "A": "Remove dead or excess branches and improve yield",
+        "B": "Increase pest attacks",
+        "C": "Reduce sunlight",
+        "D": "Compete with neighboring plants"
+      },
+      "correct_option": "A",
+      "explanation": "Pruning encourages healthy growth, improves air circulation, and increases fruit or flower production.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG227",
+      "subject": "Agricultural Science",
+      "topic": "Soil Conservation",
+      "question": "Contour farming helps to:",
+      "options": {
+        "A": "Reduce soil erosion on slopes",
+        "B": "Improve crop variety",
+        "C": "Increase fertilizer use",
+        "D": "Reduce rainfall"
+      },
+      "correct_option": "A",
+      "explanation": "Farming along natural contours slows water flow and prevents soil loss on hilly land.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG228",
+      "subject": "Agricultural Science",
+      "topic": "Animal Husbandry",
+      "question": "Weaning is done to:",
+      "options": {
+        "A": "Separate young animals from the mother",
+        "B": "Provide water",
+        "C": "Increase milk only",
+        "D": "Control disease"
+      },
+      "correct_option": "A",
+      "explanation": "Weaning gradually removes offspring from maternal feeding to transition them to solid feed.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG229",
+      "subject": "Agricultural Science",
+      "topic": "Fertilizers",
+      "question": "NPK fertilizer contains:",
+      "options": {
+        "A": "Nitrogen, Phosphorus, Potassium",
+        "B": "Nitrogen, Protein, Kelp",
+        "C": "Nitrogen, Phosphate only",
+        "D": "Potassium, Lime, Nitrogen"
+      },
+      "correct_option": "A",
+      "explanation": "NPK fertilizers provide the essential macronutrients nitrogen, phosphorus, and potassium for plant growth.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG230",
+      "subject": "Agricultural Science",
+      "topic": "Crop Protection",
+      "question": "Cultural control of pests involves:",
+      "options": {
+        "A": "Changing planting dates and crop rotation",
+        "B": "Spraying insecticides",
+        "C": "Applying fungicides only",
+        "D": "Mechanical trapping exclusively"
+      },
+      "correct_option": "A",
+      "explanation": "Adjusting planting times and rotating crops can naturally reduce pest populations.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG231",
+      "subject": "Agricultural Science",
+      "topic": "Animal Diseases",
+      "question": "Black quarter disease affects:",
+      "options": {
+        "A": "Cattle and sheep",
+        "B": "Poultry",
+        "C": "Fish",
+        "D": "Goats only"
+      },
+      "correct_option": "A",
+      "explanation": "Black quarter is a bacterial disease causing swelling, lameness, and sudden death in livestock.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG232",
+      "subject": "Agricultural Science",
+      "topic": "Crop Harvesting",
+      "question": "Sorting of crops during harvest is done to:",
+      "options": {
+        "A": "Separate good quality produce from poor quality",
+        "B": "Increase pest attacks",
+        "C": "Reduce soil fertility",
+        "D": "Fertilize crops"
+      },
+      "correct_option": "A",
+      "explanation": "Sorting ensures that only healthy and marketable crops are stored or sold.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG233",
+      "subject": "Agricultural Science",
+      "topic": "Farm Tools",
+      "question": "A sickle is used for:",
+      "options": {
+        "A": "Harvesting cereals and grass",
+        "B": "Digging soil",
+        "C": "Mixing fertilizer",
+        "D": "Transporting produce"
+      },
+      "correct_option": "A",
+      "explanation": "Sickles are handheld tools with curved blades used to cut crops and grasses efficiently.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG234",
+      "subject": "Agricultural Science",
+      "topic": "Livestock Management",
+      "question": "Pasture rotation helps to:",
+      "options": {
+        "A": "Prevent overgrazing",
+        "B": "Reduce milk production",
+        "C": "Increase disease incidence",
+        "D": "Decrease soil fertility"
+      },
+      "correct_option": "A",
+      "explanation": "Rotating animals between pastures allows grass to recover and prevents land degradation.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG235",
+      "subject": "Agricultural Science",
+      "topic": "Crop Production",
+      "question": "Seed dressing is done to:",
+      "options": {
+        "A": "Protect seeds from pests and diseases",
+        "B": "Improve soil fertility",
+        "C": "Increase rainfall",
+        "D": "Enhance growth only"
+      },
+      "correct_option": "A",
+      "explanation": "Treating seeds with chemicals before planting protects them from soil-borne pests and pathogens.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG236",
+      "subject": "Agricultural Science",
+      "topic": "Animal Nutrition",
+      "question": "Fodder crops are grown to:",
+      "options": {
+        "A": "Feed livestock",
+        "B": "Provide human food",
+        "C": "Improve soil acidity",
+        "D": "Control pests"
+      },
+      "correct_option": "A",
+      "explanation": "Fodder crops such as grasses and legumes are cultivated specifically to feed animals.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG237",
+      "subject": "Agricultural Science",
+      "topic": "Soil Conservation",
+      "question": "Terracing is suitable for:",
+      "options": {
+        "A": "Steep slopes",
+        "B": "Flat land",
+        "C": "Wetlands",
+        "D": "Sandy deserts"
+      },
+      "correct_option": "A",
+      "explanation": "Terraces reduce runoff and soil erosion on hilly or sloped farmland.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG238",
+      "subject": "Agricultural Science",
+      "topic": "Crop Nutrition",
+      "question": "Magnesium is needed for plants to:",
+      "options": {
+        "A": "Form chlorophyll",
+        "B": "Produce seeds only",
+        "C": "Absorb water",
+        "D": "Resist pests only"
+      },
+      "correct_option": "A",
+      "explanation": "Magnesium is a central element in chlorophyll, vital for photosynthesis.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG239",
+      "subject": "Agricultural Science",
+      "topic": "Animal Housing",
+      "question": "Deep litter system is used for:",
+      "options": {
+        "A": "Poultry housing",
+        "B": "Cattle only",
+        "C": "Sheep exclusively",
+        "D": "Pig breeding only"
+      },
+      "correct_option": "A",
+      "explanation": "The deep litter system uses bedding material in poultry houses to absorb droppings and maintain hygiene.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG240",
+      "subject": "Agricultural Science",
+      "topic": "Pest Control",
+      "question": "Rodenticides are chemicals used to:",
+      "options": {
+        "A": "Kill rodents",
+        "B": "Kill insects",
+        "C": "Kill weeds",
+        "D": "Improve soil"
+      },
+      "correct_option": "A",
+      "explanation": "Rodenticides are toxic compounds applied to control rats and mice in farms and storage facilities.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG241",
+      "subject": "Agricultural Science",
+      "topic": "Animal Diseases",
+      "question": "Anthrax primarily affects:",
+      "options": {
+        "A": "Cattle, sheep, and goats",
+        "B": "Poultry",
+        "C": "Fish",
+        "D": "Insects"
+      },
+      "correct_option": "A",
+      "explanation": "Anthrax is a bacterial disease causing sudden death in ruminants and can be zoonotic.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG242",
+      "subject": "Agricultural Science",
+      "topic": "Crop Harvesting",
+      "question": "Winnowing is used to:",
+      "options": {
+        "A": "Separate grain from chaff",
+        "B": "Plant seeds",
+        "C": "Irrigate fields",
+        "D": "Fertilize crops"
+      },
+      "correct_option": "A",
+      "explanation": "Winnowing uses wind or air flow to separate lighter chaff from heavier grains.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG243",
+      "subject": "Agricultural Science",
+      "topic": "Livestock Management",
+      "question": "Creep feeding is done to:",
+      "options": {
+        "A": "Provide supplementary feed to young animals",
+        "B": "Control adult weight",
+        "C": "Reduce water intake",
+        "D": "Control mating"
+      },
+      "correct_option": "A",
+      "explanation": "Creep feeding ensures that young animals get additional nutrients while separated from adult feed.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG244",
+      "subject": "Agricultural Science",
+      "topic": "Crop Production",
+      "question": "Staking of crops is done to:",
+      "options": {
+        "A": "Support climbing plants like tomatoes and beans",
+        "B": "Increase rainfall",
+        "C": "Prevent soil erosion",
+        "D": "Enhance root growth"
+      },
+      "correct_option": "A",
+      "explanation": "Stakes keep plants upright, prevent lodging, and allow better air circulation.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG245",
+      "subject": "Agricultural Science",
+      "topic": "Farm Tools",
+      "question": "Hoe is primarily used for:",
+      "options": {
+        "A": "Weeding and soil cultivation",
+        "B": "Harvesting crops",
+        "C": "Transporting produce",
+        "D": "Irrigating fields"
+      },
+      "correct_option": "A",
+      "explanation": "Hoes are manual tools used to remove weeds, loosen soil, and prepare seedbeds.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG246",
+      "subject": "Agricultural Science",
+      "topic": "Soil Fertility",
+      "question": "Composting helps to:",
+      "options": {
+        "A": "Recycle organic waste into nutrient-rich fertilizer",
+        "B": "Increase pest attacks",
+        "C": "Reduce soil nutrients",
+        "D": "Dry soil completely"
+      },
+      "correct_option": "A",
+      "explanation": "Composting decomposes organic matter to produce a soil amendment rich in nutrients.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG247",
+      "subject": "Agricultural Science",
+      "topic": "Crop Diseases",
+      "question": "Bacterial wilt affects mainly:",
+      "options": {
+        "A": "Tomatoes, potatoes, and cucurbits",
+        "B": "Cereal crops",
+        "C": "Legumes only",
+        "D": "Grasslands exclusively"
+      },
+      "correct_option": "A",
+      "explanation": "Bacterial wilt causes plant wilting and death, severely affecting vegetable crops.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG248",
+      "subject": "Agricultural Science",
+      "topic": "Animal Nutrition",
+      "question": "Vitamin A deficiency in livestock leads to:",
+      "options": {
+        "A": "Blindness and poor growth",
+        "B": "Excessive milk production",
+        "C": "Strong bones",
+        "D": "Normal reproduction"
+      },
+      "correct_option": "A",
+      "explanation": "Vitamin A is essential for vision, growth, and reproduction; deficiency causes night blindness and stunted growth.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG249",
+      "subject": "Agricultural Science",
+      "topic": "Livestock Management",
+      "question": "Dipping of animals is done to:",
+      "options": {
+        "A": "Control external parasites",
+        "B": "Provide drinking water",
+        "C": "Enhance reproduction",
+        "D": "Increase feed intake"
+      },
+      "correct_option": "A",
+      "explanation": "Animals are immersed in chemical dips to kill ticks and other external parasites.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG250",
+      "subject": "Agricultural Science",
+      "topic": "Crop Production",
+      "question": "Thinning of crops is done to:",
+      "options": {
+        "A": "Reduce overcrowding and improve yield",
+        "B": "Increase pest attacks",
+        "C": "Reduce sunlight",
+        "D": "Remove soil nutrients"
+      },
+      "correct_option": "A",
+      "explanation": "Thinning removes excess seedlings, allowing remaining plants more space, sunlight, and nutrients to grow properly.",
+      "reveal_after_session": true
+    },
+    {
+      "id": "AG251",
+      "subject": "Agricultural Science",
+      "topic": "Soil Permeability Test",
+      "question": "Study the diagram provided. In which of the following stages is the filtration process best represented for separating soil particles from water?",
+      "options": {
+        "A": "Stage I",
+        "B": "Stage II",
+        "C": "Stage III",
+        "D": "All stages show equal filtration"
+      },
+      "correct_option": "C",
+      "explanation": "Stage III represents the filtration process where the soil particles are fully separated from the water using cotton wool to filter out finer particles, which is the correct representation of filtration.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_251.jpeg",
+      "diagram_id": "AG_251",
+      "diagram_theme": "Soil filtration using a funnel and cotton wool"
+    },
+    {
+      "id": "AG329",
+      "subject": "Agricultural Science",
+      "topic": "Parasites in Livestock",
+      "question": "Study the diagram of the insect provided. Which of the following statements best describes the organism?",
+      "options": {
+        "A": "It is a tick that parasitizes cattle",
+        "B": "It is a louse that affects livestock",
+        "C": "It is a mite that causes skin irritation in livestock",
+        "D": "It is a fly that transmits diseases to cattle"
+      },
+      "correct_option": "B",
+      "explanation": "The diagram depicts a louse, specifically the cattle louse, which commonly infests livestock and causes irritation.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_329.jpg",
+      "diagram_id": "AG_329",
+      "diagram_theme": "Louse diagram for agricultural science"
+    },
+    {
+      "id": "AG331",
+      "subject": "Agricultural Science",
+      "topic": "Crop Fruits and Seeds",
+      "question": "Study the diagram of the three fruits provided. Which of the following fruits is classified as a drupe?",
+      "options": {
+        "A": "Cashew",
+        "B": "Oil Palm",
+        "C": "Okro",
+        "D": "Cucumber"
+      },
+      "correct_option": "B",
+      "explanation": "The oil palm fruit is classified as a drupe, which has a fleshy outer layer and a hard stone or seed inside.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_331.png",
+      "diagram_id": "AG_331",
+      "diagram_theme": "Cashew, Oil Palm, and Okro crop fruit diagrams"
+    },
+    {
+      "id": "AG332",
+      "subject": "Agricultural Science",
+      "topic": "Parts of a Maize Plant",
+      "question": "Study the diagram of the maize plant provided. Which part of the plant is labeled 'I' in the diagram?",
+      "options": {
+        "A": "Ear of maize",
+        "B": "Male inflorescence (Tassel)",
+        "C": "Stem",
+        "D": "Root"
+      },
+      "correct_option": "B",
+      "explanation": "The part labeled 'I' represents the male inflorescence, also known as the tassel, which produces pollen in maize plants.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_332.png",
+      "diagram_id": "AG_332",
+      "diagram_theme": "Maize Plant showing different parts labeled I, II, III, and Y"
+    },
+    {
+      "id": "AG333",
+      "subject": "Agricultural Science",
+      "topic": "Fishing Tools and Equipment",
+      "question": "Study the diagram of the fish hook provided. Which part of the fish hook is labeled 'IV' in the diagram?",
+      "options": {
+        "A": "Barb",
+        "B": "Shank",
+        "C": "Eye",
+        "D": "Point"
+      },
+      "correct_option": "A",
+      "explanation": "The part labeled 'IV' represents the barb, which is the sharp hook at the end of the fish hook designed to catch the fish.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_333.png",
+      "diagram_id": "AG_333",
+      "diagram_theme": "Fish Hook showing different parts labeled I, II, III, and IV"
+    },
+    {
+      "id": "AG334",
+      "subject": "Agricultural Science",
+      "topic": "Soil Analysis",
+      "question": "Study the diagram provided. Which of the following is the correct method for heating soil in a crucible as shown in the diagram?",
+      "options": {
+        "A": "Soil is heated directly over a flame without any support.",
+        "B": "The crucible is heated using a Bunsen burner under a metal stand with a flame.",
+        "C": "The soil is heated using sunlight, placed directly under the sun.",
+        "D": "The flame is applied directly to the soil without a crucible."
+      },
+      "correct_option": "B",
+      "explanation": "In the diagram, the soil is heated in a crucible placed on a wire gauze supported by a stand, with the flame from the Bunsen burner applied underneath the crucible.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_334.jpeg",
+      "diagram_id": "AG_334",
+      "diagram_theme": "Heating soil in a crucible setup"
+    },
+    {
+      "id": "AG335",
+      "subject": "Agricultural Science",
+      "topic": "Tools for Farming",
+      "question": "Study the diagram provided. Which of the following tools are used for watering plants and digging soil, as shown in the image?",
+      "options": {
+        "A": "The tool labeled 'I' is a watering can, and the tool labeled 'V' is a spade.",
+        "B": "The tool labeled 'II' is a rake, and the tool labeled 'IV' is a hoe.",
+        "C": "The tool labeled 'III' is a hoe, and the tool labeled 'I' is a watering can.",
+        "D": "The tool labeled 'II' is a watering can, and the tool labeled 'V' is a rake."
+      },
+      "correct_option": "A",
+      "explanation": "In the diagram, the tool labeled 'I' is a watering can used for watering plants, and the tool labeled 'V' is a spade used for digging soil.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_335.jpg",
+      "diagram_id": "AG_335",
+      "diagram_theme": "Watering can and spade for farming"
+    },
+    {
+      "id": "AG336",
+      "subject": "Agricultural Science",
+      "topic": "Experiments in Agriculture",
+      "question": "Study the experimental setup illustrated. The setup is designed to demonstrate which of the following processes?",
+      "options": {
+        "A": "Transpiration in plants",
+        "B": "Respiration in plants",
+        "C": "Photosynthesis in plants",
+        "D": "Soil erosion due to water"
+      },
+      "correct_option": "B",
+      "explanation": "The setup shown demonstrates respiration in plants. The conical flasks with moist soil and lime water are used to observe the release of carbon dioxide during respiration.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_336.png",
+      "diagram_id": "AG_336",
+      "diagram_theme": "Experimental setup for respiration in plants"
+    },
+    {
+      "id": "AG337",
+      "subject": "Agricultural Science",
+      "topic": "Agricultural Practices",
+      "question": "Study the illustrations of different farming tools and techniques provided. Which of the following options correctly matches each farming method to its description?",
+      "options": {
+        "A": "I - Manual labor, II - Animal traction, III - Tractor farming, IV - Solar energy",
+        "B": "I - Tractor farming, II - Manual labor, III - Solar energy, IV - Animal traction",
+        "C": "I - Animal traction, II - Tractor farming, III - Manual labor, IV - Solar energy",
+        "D": "I - Solar energy, II - Animal traction, III - Tractor farming, IV - Manual labor"
+      },
+      "correct_option": "A",
+      "explanation": "The diagram depicts four different agricultural methods: I - Manual labor (human-powered), II - Animal traction (using oxen or other animals), III - Tractor farming (mechanized farming), IV - Solar energy (used for powering equipment or enhancing farming processes).",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_337.jpeg",
+      "diagram_id": "AG_337",
+      "diagram_theme": "Different farming tools and techniques"
+    },
+    {
+      "id": "AG338",
+      "subject": "Agricultural Science",
+      "topic": "Digestive System in Animals",
+      "question": "Study the diagram showing the digestive system of a rabbit. Which of the following correctly identifies the labeled parts of the digestive system?",
+      "options": {
+        "A": "I - Stomach, II - Small intestine, III - Large intestine, IV - Cecum",
+        "B": "I - Cecum, II - Stomach, III - Small intestine, IV - Large intestine",
+        "C": "I - Stomach, II - Cecum, III - Small intestine, IV - Large intestine",
+        "D": "I - Large intestine, II - Cecum, III - Stomach, IV - Small intestine"
+      },
+      "correct_option": "A",
+      "explanation": "In the diagram, I corresponds to the stomach, II is the small intestine, III is the large intestine, and IV is the cecum in the rabbit's digestive system.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_338.jpg",
+      "diagram_id": "AG_338",
+      "diagram_theme": "Digestive system of a rabbit"
+    },
+    {
+      "id": "AG339",
+      "subject": "Agricultural Science",
+      "topic": "Digestive System in Animals",
+      "question": "Study the diagram showing the digestive system of a mammal. Which of the following correctly identifies the labeled parts of the digestive system?",
+      "options": {
+        "A": "I - Mouth, II - Stomach, III - Small intestine, IV - Large intestine, V - Anus, VI - Rectum, VII - Cecum",
+        "B": "I - Stomach, II - Mouth, III - Small intestine, IV - Large intestine, V - Rectum, VI - Anus, VII - Cecum",
+        "C": "I - Small intestine, II - Stomach, III - Large intestine, IV - Cecum, V - Rectum, VI - Anus, VII - Mouth",
+        "D": "I - Cecum, II - Mouth, III - Stomach, IV - Small intestine, V - Rectum, VI - Anus, VII - Large intestine"
+      },
+      "correct_option": "A",
+      "explanation": "In the diagram, I is the mouth, II is the stomach, III is the small intestine, IV is the large intestine, V is the anus, VI is the rectum, and VII is the cecum in the digestive system of a mammal.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_339.png",
+      "diagram_id": "AG_339",
+      "diagram_theme": "Digestive system of a mammal"
+    },
+    {
+      "id": "AG330",
+      "subject": "Agricultural Science",
+      "topic": "Tools and Implements in Agriculture",
+      "question": "Study the tools and implements illustrated above. Which of the following options correctly identifies the parts of the wheelbarrow in diagram B?",
+      "options": {
+        "A": "I - Handle, II - Wheel, III - Body, IV - Leg",
+        "B": "I - Body, II - Handle, III - Leg, IV - Wheel",
+        "C": "I - Leg, II - Body, III - Handle, IV - Wheel",
+        "D": "I - Wheel, II - Leg, III - Handle, IV - Body"
+      },
+      "correct_option": "A",
+      "explanation": "In diagram B, the wheelbarrow is labeled correctly with I being the handle, II the wheel, III the body, and IV the leg.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_330.png",
+      "diagram_id": "AG_330",
+      "diagram_theme": "Tools and implements in agriculture - Wheelbarrow"
+    },
+    {
+      "id": "AG531",
+      "subject": "Agricultural Science",
+      "topic": "Tools and Implements in Agriculture",
+      "question": "Study the tools illustrated in the diagram above. Which of the following tools corresponds to the one used for leveling soil in gardening?",
+      "options": {
+        "A": "Tool A",
+        "B": "Tool B",
+        "C": "Tool C"
+      },
+      "correct_option": "A",
+      "explanation": "Tool A is a rake, which is typically used for leveling soil and gathering debris. Tool B is a sieve used for sifting soil or separating materials, while Tool C is a spade used for digging.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_531.png",
+      "diagram_id": "AG_331",
+      "diagram_theme": "Tools for soil leveling and digging in agriculture"
+    },
+    {
+      "id": "AG332",
+      "subject": "Agricultural Science",
+      "topic": "External Features of a Fish",
+      "question": "Study the diagram of the external features of a fish. Which of the following correctly identifies the fin that helps the fish with steering and balancing?",
+      "options": {
+        "A": "Dorsal Fin",
+        "B": "Pelvic Fin",
+        "C": "Caudal Fin",
+        "D": "Pectoral Fin"
+      },
+      "correct_option": "B",
+      "explanation": "The pelvic fin, located on either side of the fish, helps with steering and balancing during swimming.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_332.jpeg",
+      "diagram_id": "AG_332",
+      "diagram_theme": "External features of a fish"
+    },
+    {
+      "id": "AG333",
+      "subject": "Agricultural Science",
+      "topic": "Farm Tools",
+      "question": "Study the image of the farm tool provided. What is the name of this tool and its primary use in farming?",
+      "options": {
+        "A": "Hoe, used for digging and tilling soil",
+        "B": "Spade, used for digging and lifting soil",
+        "C": "Rake, used for collecting hay and leaves",
+        "D": "Shovel, used for lifting and moving material"
+      },
+      "correct_option": "A",
+      "explanation": "The tool shown is a hoe, which is commonly used for digging, tilling, and breaking up soil in agricultural work.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_333.jpeg",
+      "diagram_id": "AG_333",
+      "diagram_theme": "Farm tool: Hoe"
+    },
+    {
+      "id": "AG334",
+      "subject": "Agricultural Science",
+      "topic": "Insect Anatomy",
+      "question": "Study the diagram of the insect (butterfly and fly) anatomy. Identify the labeled structures in the diagram of the butterfly (A) and the fly (B). What do the following labeled parts represent?",
+      "options": {
+        "A": "I: Antennae, II: Head, III: Thorax, IV: Abdomen, V: Wing",
+        "B": "VII: Antennae, VIII: Eye, IX: Thorax, X: Abdomen"
+      },
+      "correct_option": "A",
+      "explanation": "Insect anatomy includes the head, thorax, abdomen, antennae, wings, and other parts. The butterfly labeled parts are consistent with the typical insect structure.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_334.png",
+      "diagram_id": "AG_334"
+    },
+    {
+      "id": "AG335",
+      "subject": "Agricultural Science",
+      "topic": "Nitrogen Cycle",
+      "question": "Study the diagram of the Nitrogen Cycle. Which of the following steps in the cycle directly contributes to the conversion of nitrogen gas (N₂) in the atmosphere to a form usable by plants?",
+      "options": {
+        "A": "Nitrification",
+        "B": "Denitrification",
+        "C": "Nitrogen fixation",
+        "D": "Assimilation"
+      },
+      "correct_option": "C",
+      "explanation": "Nitrogen fixation is the process through which nitrogen gas from the atmosphere is converted into ammonia (NH₃), a form that plants can utilize.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_335.jpeg"
+    },
+    {
+      "id": "AG336",
+      "subject": "Agricultural Science",
+      "topic": "Energy Flow in Ecosystems",
+      "question": "Study the diagram provided and choose the correct answer. In the energy flow model of the ecosystem shown, which of the following organisms is directly responsible for converting solar energy into chemical energy?",
+      "options": {
+        "A": "Producer",
+        "B": "Consumer",
+        "C": "Decomposer",
+        "D": "Grass-eating animal"
+      },
+      "correct_option": "A",
+      "explanation": "Producers (such as plants) are responsible for converting solar energy into chemical energy through photosynthesis. This energy is then passed along the food chain.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_336.jpeg"
+    },
+    {
+      "id": "AG537",
+      "subject": "Agricultural Science",
+      "topic": "Earthworm in Soil Fertility",
+      "question": "Study the image provided and choose the correct answer. The organism in the image plays an important role in soil fertility. What is the primary function of this organism in the soil?",
+      "options": {
+        "A": "Breaking down organic matter",
+        "B": "Producing nitrogen compounds",
+        "C": "Converting sunlight into energy",
+        "D": "Absorbing water from the soil"
+      },
+      "correct_option": "A",
+      "explanation": "Earthworms break down organic matter and recycle nutrients, which improves soil fertility by increasing the availability of nutrients to plants.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_537.jpeg"
+    },
+    {
+      "id": "AG338",
+      "subject": "Agricultural Science",
+      "topic": "Role of Millipedes in Soil Health",
+      "question": "Study the image provided and choose the correct answer. The organism in the image plays an important role in the ecosystem. What is the primary function of millipedes in the soil?",
+      "options": {
+        "A": "Breaking down decaying organic matter",
+        "B": "Producing nitrogen compounds",
+        "C": "Inhabiting plant roots for water absorption",
+        "D": "Converting sunlight into energy"
+      },
+      "correct_option": "A",
+      "explanation": "Millipedes feed on decaying organic material, breaking it down into nutrients that are then returned to the soil, thus playing an important role in soil health and fertility.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_338.jpeg"
+    },
+    {
+      "id": "AG340",
+      "subject": "Agricultural Science",
+      "topic": "Pests and Beneficial Animals in Agriculture",
+      "question": "Study the organisms shown in the diagram. Which of the following organisms is most likely to be a pest that directly damages crops by feeding on plant material?",
+      "options": {
+        "A": "Grasshopper",
+        "B": "Weevil",
+        "C": "Aphid",
+        "D": "Bird"
+      },
+      "correct_option": "A",
+      "explanation": "Grasshoppers are known to be pests that directly damage crops by feeding on the leaves and stems of plants. Both weevils and aphids can also harm crops, but the grasshopper is particularly recognized for its large-scale destructive feeding habits.",
+      "reveal_after_session": true,
+      "diagram_url": "/images/agriculture/AG_340.png"
+    }
+  ]
+}
