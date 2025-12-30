@@ -19,7 +19,7 @@ export default function SubjectList() {
             <div className="gridContainer">
                 <div className="necoHeading">
                 <h2>Select a Subject</h2>
-                <h2>Waec Cbt</h2>
+                <h2>Neco Cbt</h2>
                 </div>
                 {subjects.map((s) => (
                     <div key={s} className="gridList">

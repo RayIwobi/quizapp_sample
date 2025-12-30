@@ -9,7 +9,7 @@ function Contact() {
             <div className='bodycontent'>
                 <div className='bodyinner'>
                     <img src={waeclogo} alt='waeclogo' className='waecimage'/>
-                    <div>West African Examination Council CBT</div>
+                    <div>National Examination Council CBT</div>
                 </div>
                 <p>For more information or any other assistance please contact the following numbers.</p>
                 <div>07060758339, <br/> 07048491622, <br/>Email: rayicon@gmail.com</div><br/><br/>

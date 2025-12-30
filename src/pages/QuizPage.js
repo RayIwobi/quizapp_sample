@@ -139,7 +139,7 @@ export default function QuizPage() {
   return (
     <div className="mainquizpage">
     <div className="quizContainer">
-      <h3 className="waecHeading">West African Examination Council Cbt</h3>
+      <h3 className="waecHeading">National Examination Council Cbt</h3>
       <div className="quiz-header" style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
         <div>
           <h2>{subject} — Quiz</h2>

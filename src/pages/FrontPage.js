@@ -9,9 +9,9 @@ function FrontPage() {
             <div className='bodycontent'>
                 <div className='bodyinner'>
                     <img src={waeclogo} alt='waeclogo' className='waecimage'/>
-                    <div>West African Examination Council CBT</div>
+                    <div>National Examination Council CBT</div>
                 </div>
-                <p>This application has been designed to help you prepare for the WAEC examination.
+                <p>This application has been designed to help you prepare for the NECO examination.
                     It is packed with thousands of questions and answers with explanation to help you understand
                     even the unfamiliar questions. It is also packed with clear diagrams to help you remember. This application will
                     also help you learn new things apart from testing your current ability.</p>
